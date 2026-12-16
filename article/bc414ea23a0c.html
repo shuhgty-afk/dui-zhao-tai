@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛</h1>
+<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p>IT之家 12 月 14 日消息，豆包手机助手团队今天在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和 努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。 博主 @白徵明 今日发文，分享了豆包系统级智能体服务下线的补偿方案： Navi X Ultra 用户补偿（不用退手机）：努比亚 M153 16GB+512GB 一台 / 努比亚平板 Pro 12GB+256GB 一台 / 豆包加强版会员 1 年（三选一）； M153 用户补偿：补偿一台 U30 Pro 随身 WiFi。 该博主提到，社群运营表示，只是 GUI Agent 暂时下架， 系统还</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/491.htm" target="_blank" rel="noopener noreferrer">豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛|https://www.ithome.com/1/041/491.htm";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>

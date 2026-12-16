@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外</h1>
+<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p>2026 年临近尾声，做 AI 视频的人反而患上了选择困难症。</p>
+<p>过去一年，AI 视频模型的竞争从字节跳动领跑，逐渐演变为多方角力。尤其是到了年底，随着 MAGI-2 和 HappyWan 先后在 LibTV 首发，创作者手中的工具箱也变得愈发丰富。</p>
+<p>图｜ https://www.libtv.com/arena</p>
+<p>就在刚刚，LibTV 正式上线视频模型竞技场「LibTV Arena」，启动公开试运行（Public Beta），并公布首期评测榜单。</p>
+<p>谁家的 AI 更会拍片，不妨听听每天与这些模型打交道的人怎么说。</p>
+<p>200 位专业创作者，给 AI 视频模型当考官</p>
+<p>放眼全球，从第三方评测机构 Artificial Analysis、凭借大语言模型竞技场走红的 Arena.ai，到海外 AI 视频创作平台 Higgsfield，都在尝试通过人类偏好评测为视频模型建立排行榜。</p>
+<p>但视频创作涉及大量难以量化的专业判断。</p>
+<p>比如，一段人物哭泣的镜头，眼泪流得足够逼真，却未必能让观众感受到悲伤；一场动作戏即使没有出现明显的物理错误，镜头调度不当，也可能让整场戏失去紧张感。</p>
+<p>传统技术指标能够检验视频生成的基本功，却很难完整衡量一段影像的艺术表现力。</p>
+<p>除了考察模型能否准确执行指令、维持画面稳定以及遵守物理规律，评测体系也涉及影视制作中的审美、表演、声音和镜头调度等能力。</p>
+<p>具体而言，整套体系包含画质与美感、提示词遵循、运动物理、画面一致性、参考保持、表演效果、声音效果、特效动画质量（VFX）、纹理与真实感、镜头与运镜十个维度，并为每项能力制定了详细的评价标准。</p>
+<p>例如，评价一段人物表演时，评审需要留意呼吸、微表情与肢体动作之间的配合，以及人物情绪是否具有合理的变化过程；评价镜头表现时，则需要考虑景别选择、焦点变化和剪辑节奏与叙事内容的关系。</p>
+<p>根据首轮测试安排，每位专业评审会随机分到 20 道题目，在互不干扰的情况下完成评价。整个评审团预计产生 4000 人次评测记录，相当于每道题平均获得 10 人次的专业判断。</p>
+<p>值得注意的是，LibTV 并没有自研视频生成模型，参与竞争的模型均通过各厂商提供的原生 API 接入，并在相同的评价规则下接受考察。</p>
+<p>为了避免模型在一套固定试卷上反复练习，LibTV Arena 还引入了 Dynamic Benchmark（动态基准测试）机制，后续将不断纳入新的创作任务，并结合评审数据与行业反馈，检验和改进评分规则及统计方法。</p>
+<p>为了感受这套评测体系与普通视频盲测有什么区别，我也体验了一番 LibTV Arena。</p>
+<p>比如其中一道考题要求制作一条 15 秒的东方美学创意短片，以一镜到底的方式，完成从纸质隧道、朱砂锦鲤到卷轴展厅、纸页山河的一系列场景转换。</p>
+<p>整段视频既要严格遵循分镜的时间安排，又要保持统一的宣纸材质和暖米色调，避免出现金属反光、塑料质感及背景音乐，最终以大面积留白结束。</p>
+<p>正式观看视频之前，系统会展示生成提示词、相关参考素材和需要重点留意的评测考点。</p>
+<p>随后，两款身份未知的模型生成的视频出现在屏幕两侧，支持同步播放，方便观察同一创作任务下的表现差异。</p>
+<p>面对两段风格相近的作品，我需要仔细比较运镜是否连贯、纸张的质感是否自然，以及场景转换有没有偏离原本的设计，再分别标记两条视频的优势，作出最终选择。</p>
+<p>即便其中一段视频看起来更加惊艳，只要擅自改变了分镜顺序，或者破坏了既定的美术风格，也很难说它完成了一次成功的创作。</p>
+<p>评测结束后，系统会展示本次测试结果，我提交的打分数据也将在经过系统核验与校对后，进入榜单数据库，成为后续模型排名的参考样本。</p>
+<p>看完 LibTV Arena 榜单，才发现选模型也是一门学问</p>
+<p>这场匿名盲测，让人想起半个世纪前的「巴黎审判」。</p>
+<p>1976 年 5 月 24 日，英国葡萄酒商 Steven Spurrier 在巴黎组织了一场葡萄酒盲品比赛。</p>
+<p>来自美国加州的葡萄酒，与享誉全球的法国波尔多、勃艮第葡萄酒同台竞技。9 位法国葡萄酒专家在不知道酒款身份的情况下打分。</p>
+<p>结果震惊当时的行业：按平均分统计，美国加州葡萄酒拿下红、白葡萄酒两个组别的冠军。</p>
+<p>后来，人们将这场比赛称为「巴黎审判」。</p>
+<p>它打破了法国名酒长期以来的声望优势，也让世界重新认识了美国葡萄酒的实力。半个世纪后，AI 视频领域的匿名盲测，同样得出了一些出人意料的结果。</p>
+<p>LibTV Arena 首期榜单纳入了 HappyWan、Seedance 2.5、MAGI-2、Seedance 2.0、Wan 3.0、Kling 4.0、MiniMax H3 和 Seedance 2.5 Flash 等 8 款视频模型。</p>
+<p>在累计获得 2343 票的阶段性榜单中，阿里的 HappyWan 以 1125.5 分、67.4% 的胜率拿下总榜冠军，Seedance 2.5 和 MAGI-2 紧随其后。</p>
+<p>但到了文生视频榜单，HappyWan 却以 41.2% 的胜率排名垫底，Seedance 2.5 则以 1122.4 分、66.3% 的胜率登顶。</p>
+<p>换到参考生视频榜单，HappyWan 又以 1162.8 分、71.7% 的胜率重新夺回榜首。同一款模型在两类创作任务中的胜率，竟然相差了 30.5 个百分点。</p>
+<p>仅凭文字描述生成视频，考验模型对创作意图的理解和自主发挥能力；而在提供人物、场景、声音等参考素材的情况下，能否准确利用已有素材，并按照要求组织镜头，则变得更加重要。</p>
+<p>两份榜单的排名反差，也解释了为什么 LibTV Arena 要将评测结果进一步细分。</p>
+<p>在创作表现力榜单中，除了查看模型的整体成绩，创作者还可以通过分项排名、两两对战胜率以及能力雷达图，了解各款模型的具体特长。</p>
+<p>假设一部短剧已经完成了角色设定和分镜设计，创作者就可以结合参考生视频榜单，重点考察模型对角色特征和人物表演的处理能力，为不同镜头搭配合适的生成工具。</p>
+<p>当然，商业创作还得考虑投入产出比。</p>
+<p>以参考生视频榜单为例，排名榜首的 HappyWan 每秒生成价格为 0.6 元，排名次席的 Seedance 2.5 为 1.51 元，排名第四的 MAGI-2 则为 0.5 元。</p>
+<p>按照页面标价计算，同样生成 1000 秒视频素材，三款模型对应的费用分别为 600 元、1510 元和 500 元。</p>
+<p>随着评测样本增加，首期榜单的分数和排名还将不断变化，LibTV Arena 也希望吸纳更多来自不同创作领域的评价意见。</p>
+<p>目前，专业评审团已经启动全球招募，申请者需要接受专业背景、过往作品和实际创作能力等方面的审核，并遵守匿名及保密规定。</p>
+<p>与此同时，大众评审也将同步开放，所有用户均可参与在线视频盲测和打分，其评审结果将作为榜单的参考依据。</p>
+<p>从专业创作者到普通用户，每个人都有机会参与定义 AI 视频模型的 SOTA。</p>
+<p>当 AI 视频进入多强时代，LibTV Arena 重新定义「好学生」</p>
+<p>连续参与 MAGI-2 和 HappyWan 的首发，再到如今推出 LibTV Arena，LibTV 的平台价值正在从提供创作工具延伸至帮助创作者进行模型选型。</p>
+<p>类似的产业演变，在近百年前的消费市场中早已有迹可循。</p>
+<p>1936 年，伴随着工业化生产和大众消费市场的发展，美国非营利组织 Consumers Union 成立，并推出后来广为人知的《消费者报告》（Consumer Reports）。</p>
+<p>通过独立实验、横向比较和公开评测结果，《消费者报告》为消费者提供了一套区别于厂商宣传的购买依据，逐渐成为美国消费市场具有影响力的第三方评测机构。</p>
+<p>每当一个行业的产品供给足够丰富，评价体系本身就会成为一种新的基础设施。</p>
+<p>九十年前，琳琅满目的工业消费品催生了《消费者报告》；九十年后，层出不穷的 AI 模型，同样需要有人帮助用户弄清楚，哪些技术能力值得付费，哪些产品真正适合自己的需求。</p>
+<p>而在视频创作领域，评价体系还有可能反过来影响技术创新的方向。</p>
+<p>过去几年，AI 行业习惯用综合排名衡量模型的智商，各家厂商都在努力培养十项全能的「优等生」。 但 AI 视频行业或许更需要一群才华横溢的「偏科生」。</p>
+<p>有的擅长细腻的人物表演，有的精通复杂的镜头语言，有的能够创造天马行空的视觉奇观。那些在综合排名中容易被忽略的特长，恰恰可能成为一部作品最出彩的地方。</p>
+<p>LibTV Arena 最大的价值并不是给视频模型排座次，在于让每一种技术优势都有被发现、被认可、被使用的机会，让模型厂商看到综合排名之外的创新方向。</p>
+<p>对于一个以创造力为生的行业而言，拥有一百个各有所长的模型，可能比拥有一百个争夺满分的模型更有价值。 技术的多样性，终将成为人类表达的多样性。</p>
+<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1700917?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外|https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>
