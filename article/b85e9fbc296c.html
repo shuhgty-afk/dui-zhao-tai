@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Token效率那点事">
+<meta name="description" content="本文来自微信公众号： 腾讯科技 ，作者：吴梓豪（蓉和半导体咨询CEO），编辑：苏扬，题图来自：腾讯科技 最近一个多月，问我算力是不是要过剩的人，比过去两年加起来都多。 首先，北美几家云厂商单季度的资本开支加起来两千亿美元，同比翻了一倍还多，但谷歌财报当天股价跌了12%，因为自由现">
 <title>一个必答题：2027年，还缺算力吗？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -36,11 +37,12 @@ main p{margin:0 0 .9em;word-break:break-word}
 <article>
 <h1>一个必答题：2027年，还缺算力吗？</h1>
 <p class="meta">2026-12-14 · 虎嗅 · 单源未证实</p>
-<p>Token效率那点事</p>
+<p>本文来自微信公众号： 腾讯科技 ，作者：吴梓豪（蓉和半导体咨询CEO），编辑：苏扬，题图来自：腾讯科技 最近一个多月，问我算力是不是要过剩的人，比过去两年加起来都多。 首先，北美几家云厂商单季度的资本开支加起来两千亿美元，同比翻了一倍还多，但谷歌财报当天股价跌了12%，因为自由现金流连续两个季度为负。同时，OpenAI的年化收入两个月停留在500亿美元，再加上英伟达这一个多月又风波不断。 在这里，我先抛一个观点： 算力没有到头，2027年依然短缺，但缺的东西在变。 如果我们回头看，过去两年大家比的是谁抢到的卡多，从明年开始，大家将更聚焦于同样一度电、同样一块钱，谁能产出更多的token。事实上，今年就已经有这个苗头了，token经济</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>虎嗅 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%99%8E%E5%97%85%E7%BD%91+%E4%B8%80%E4%B8%AA%E5%BF%85%E7%AD%94%E9%A2%98%EF%BC%9A2027%E5%B9%B4%EF%BC%8C%E8%BF%98%E7%BC%BA%E7%AE%97%E5%8A%9B%E5%90%97%EF%BC%9F" target="_blank" rel="noopener noreferrer">一个必答题：2027年，还缺算力吗？</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="一个必答题：2027年，还缺算力吗？|http://weixin.sogou.com/weixin?type=2&query=%E8%99%8E%E5%97%85%E7%BD%91+%E4%B8%80%E4%B8%AA%E5%BF%85%E7%AD%94%E9%A2%98%EF%BC%9A2027%E5%B9%B4%EF%BC%8C%E8%BF%98%E7%BC%BA%E7%AE%97%E5%8A%9B%E5%90%97%EF%BC%9F";
@@ -58,7 +60,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>

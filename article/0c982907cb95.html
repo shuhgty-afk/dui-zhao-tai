@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -67,6 +68,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <div class="links"><div class="meta">原文链接：</div><ul><li>华尔街见闻 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+%E7%9C%9F%E5%8A%9F%E5%A4%AB%E9%80%A0%E5%A5%BD%E8%BD%A6%EF%BC%8C%E5%AE%9D%E9%A9%AC%E6%96%B0%E4%B8%96%E4%BB%A3%E4%BA%AE%E5%87%BA%E4%BD%93%E7%B3%BB%E5%BA%95%E6%B0%94" target="_blank" rel="noopener noreferrer">真功夫造好车，宝马新世代亮出体系底气</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="真功夫造好车，宝马新世代亮出体系底气|http://weixin.sogou.com/weixin?type=2&query=%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+%E7%9C%9F%E5%8A%9F%E5%A4%AB%E9%80%A0%E5%A5%BD%E8%BD%A6%EF%BC%8C%E5%AE%9D%E9%A9%AC%E6%96%B0%E4%B8%96%E4%BB%A3%E4%BA%AE%E5%87%BA%E4%BD%93%E7%B3%BB%E5%BA%95%E6%B0%94";
@@ -84,7 +86,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>

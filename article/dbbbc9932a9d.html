@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -56,6 +57,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <div class="links"><div class="meta">原文链接：</div><ul><li>财新微信 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%B4%A2%E6%96%B0%E7%BD%91+%E6%9C%80%E6%96%B0%E5%91%A8%E5%88%8A%E5%AF%BC%E6%92%AD%EF%BD%9C%E9%87%91%E8%9E%8D%E9%BB%91%E5%AE%A2%E9%A3%8E%E6%9A%B4%E3%80%81%E5%B8%8C%E8%85%8A%E6%B8%85%E6%AC%A0%E3%80%81%E7%AE%97%E5%8A%9B%E6%8A%95%E8%B5%84%E5%8F%98%E5%B1%80" target="_blank" rel="noopener noreferrer">最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局|http://weixin.sogou.com/weixin?type=2&query=%E8%B4%A2%E6%96%B0%E7%BD%91+%E6%9C%80%E6%96%B0%E5%91%A8%E5%88%8A%E5%AF%BC%E6%92%AD%EF%BD%9C%E9%87%91%E8%9E%8D%E9%BB%91%E5%AE%A2%E9%A3%8E%E6%9A%B4%E3%80%81%E5%B8%8C%E8%85%8A%E6%B8%85%E6%AC%A0%E3%80%81%E7%AE%97%E5%8A%9B%E6%8A%95%E8%B5%84%E5%8F%98%E5%B1%80";
@@ -73,7 +75,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>

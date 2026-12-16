@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -59,6 +60,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <div class="links"><div class="meta">原文链接：</div><ul><li>乐居 2026-12-14 <a href="https://www.leju.com/nanjing/news/7538166818100934128/" target="_blank" rel="noopener noreferrer">央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%</a></li><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748535.shtml" target="_blank" rel="noopener noreferrer">11月末中国社会融资规模存量超470万亿元</a></li><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748508.shtml" target="_blank" rel="noopener noreferrer">11月末中国M2余额超360万亿元 同比增7.1%</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%|https://www.leju.com/nanjing/news/7538166818100934128/";
@@ -76,7 +78,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>

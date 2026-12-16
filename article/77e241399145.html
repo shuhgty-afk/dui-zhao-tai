@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -63,6 +64,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <div class="links"><div class="meta">原文链接：</div><ul><li>界面 2026-12-14 <a href="https://www.jiemian.com/article/15442476.html" target="_blank" rel="noopener noreferrer">坐飞机带充电宝要求再升级，明年仅有3C认证或不能登机</a></li><li>虎嗅 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%99%8E%E5%97%85%E7%BD%91+%E6%97%A9%E6%8A%A5%EF%BD%9CA%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4%E4%BB%8A%E6%97%A5%E8%B5%B7%E5%AE%9E%E6%96%BD%EF%BC%9B%E5%86%AF%E9%AA%A5%E8%AF%84GPT-6.3%E2%80%9C%E6%83%A8%E7%BB%9D%E4%BA%BA%E5%AF%B0%E2%80%9D%EF%BC%9B%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%EF%BC%9B%E6%9D%8E%E5%9C%A8%E9%95%9522%E5%B2%81%E5%A5%B3%E5%84%BF%E5%85%A5%E8%81%8C%E8%B0%B7%E6%AD%8C" target="_blank" rel="noopener noreferrer">早报｜A股重要调整今日起实施；冯骥评GPT-6.3“惨绝人寰”；坐飞机带充电宝要求再升级；李在镕22岁女儿入职谷歌</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="坐飞机带充电宝要求再升级，明年仅有3C认证或不能登机|https://www.jiemian.com/article/15442476.html";
@@ -80,7 +82,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>

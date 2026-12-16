@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱 #骑手 有博主发帖称“骑手表示以前扣几块钱，现在改扣总收入0.25%，超时多了踢出小队”，美团官方回应称“扣总收入0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。美团称，取消超时罚款后，只调整最">
+<meta name="description" content="相关议题： 就业, 灵活就业/零工经济/平台劳动">
 <title>网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -16,13 +16,14 @@ header,main{max-width:820px;margin:0 auto;padding:0 14px}
 .bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
 button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-#readBtn{margin-left:auto}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
 .meta{color:var(--mut);font-size:.78em;margin:6px 0}
 main p{margin:0 0 .9em;word-break:break-word}
 .links{font-size:.85em;margin:18px 0 32px}
 .links a,.meta a{color:var(--acc);word-break:break-all}
 .links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;bottom:18px;z-index:50;padding:10px 14px;font-weight:700;display:none}
 </style>
 </head>
 <body>
@@ -36,11 +37,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 <article>
 <h1>网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱</h1>
 <p class="meta">2026-12-09 · 工劳网 · 单源未证实</p>
-<p>网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱 #骑手 有博主发帖称“骑手表示以前扣几块钱，现在改扣总收入0.25%，超时多了踢出小队”，美团官方回应称“扣总收入0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。美团称，取消超时罚款后，只调整最大接单量，积分低于0分需参加培训，培……（来自 凤凰网科技 26/12/09） 阅读全文 原链接 备份1</p>
+<p>相关议题： 就业, 灵活就业/零工经济/平台劳动</p>
+<p>以上摘要由系统自动生成，仅供参考，若要使用需对照原文确认。</p>
+<p>凤凰网科技讯（编辑/云飞） 12月9日，针对12月8日有博主发帖称“骑手表示以前扣几块钱，现在改扣总收入0.25%，超时多了踢出小队”，美团官方账号“小团有话说”发文回应称，“扣总收入0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。</p>
+<p>美团称，广东广播电视台记者联系重庆美团骑手队长周队长，其表示骑手群正在讨论此事，“至少美团没这个情况，不知道是不是其他平台”。周队长介绍，美团实施超时免罚后只加减积分、调整最大接单量，骑手可参加培训，并不存在因配送超时扣减收入的情况。广州骑手队长张队长也给出同样回复：“没有这个说法。不扣钱，不影响收入。”</p>
+<p>美团同时重申12月2日已公开的规则细节：取消超时罚款后，不存在任何扣款和派单倾斜问题，只调整最大接单量，提供安全和跑单培训。骑手起始积分12分，跑单加分、超时扣分；积分在3至12分时不影响任何接单权益，平台只做安全提示和跑单指引；积分在0至3分区间内，平台会降低骑手最大接单量，骑手正常跑单后加分可恢复；积分低于0分需参加培训，培训后可加分恢复正常跑单。美团称，该方案借鉴驾驶证记分管理思路，以培训和引导为主，没有额外扣罚，也不会倾斜派单。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>工劳网 2026-12-09 <a href="https://search.laborinfocn2.com/articles/113582" target="_blank" rel="noopener noreferrer">网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱</a></li></ul></div>
 </article>
 </main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
 <script>
 "use strict";
 var RK="网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱|https://search.laborinfocn2.com/articles/113582";
@@ -58,7 +64,11 @@ paint();
 rb.onclick=function(){
  READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
- paint()};
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+window.addEventListener("scroll",function(){topBtn.style.display=window.scrollY>600?"block":"none"},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 </script>
 </body>
 </html>
