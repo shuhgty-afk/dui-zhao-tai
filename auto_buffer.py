@@ -51,7 +51,14 @@ def push():
     base_tree = commit["tree"]["sha"]
     tree = gh("get", f"/repos/{REPO}/git/trees/{base_tree}?recursive=1")
     remote = {x["path"]: x["sha"] for x in tree["tree"] if x["type"] == "blob"}
-    files = [HERE / "index.html"] + sorted((HERE / "article").glob("*.html"))
+    # 用户 2026-12-16 17:17 规则: 静态更新过就同步 GitHub——页面与部署文件一并推,
+    # 只推 index/article 会让仓库里的脚本与本地漂移。data.json 全量数据不上传。
+    deploy = ["build.py", "auto_buffer.py", "buffer_refill.py", "quality.py",
+              "extract_v2.py", "README.md",
+              "duizhaotai-buffer.service", "duizhaotai-buffer.timer"]
+    files = ([HERE / "index.html"]
+             + [HERE / n for n in deploy if (HERE / n).exists()]
+             + sorted((HERE / "article").glob("*.html")))
     changed = []
     for f in files:
         rel = str(f.relative_to(HERE))
