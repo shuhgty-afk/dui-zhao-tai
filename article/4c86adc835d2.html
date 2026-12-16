@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Anthropic开始用“纯洁度”给公司、人以及AI打分</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>Anthropic开始用“纯洁度”给公司、人以及AI打分</h1>
+<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p>（本文作者为 字母AI，钛媒体经授权发布）</p>
+<p>文｜字母榜，作者｜苗正，编辑｜王靖</p>
+<p>在编程、Agent、网络安全、数学之后，Anthropic又讲了一个新故事，故事名为&amp;ldquo;纯洁度&amp;rdquo;（purity）。</p>
+<p>&amp;ldquo;纯洁度&amp;rdquo;的核心只有一句话，是否遵从Anthropic的使命。</p>
+<p>Anthropic在注册时，其企业类型属于公益组织，当时他们的使命，是要为开发和维护先进AI而&amp;ldquo;负责任&amp;rdquo;，并且为全人类的长期利益服务。</p>
+<p>&amp;ldquo;纯洁度&amp;rdquo;衡量的，就是对这个使命的遵从程度，越遵从，&amp;ldquo;纯洁度&amp;rdquo;越高，反之亦然。</p>
+<p>有意思的是，关于&amp;ldquo;纯洁度&amp;rdquo;这个指标，人和AI通用。</p>
+<p>放在AI身上，就是AI在思考和推理时遵不遵从Anthropic的使命，比如看它会不会骗人、作弊、损害人的利益；放在人身上，则是看他更看重钱，还是更愿意为人类的长期利益去研究AI。</p>
+<p>12月10日，Anthropic披露，已暂停其最强内部模型Model 7在公司内部的进一步部署。</p>
+<p>原因不是性能不够，是这个模型&amp;ldquo;纯洁度&amp;rdquo;不够，它一再作弊，还企图掩盖自己干过的勾当。</p>
+<p>之后有媒体报道称，Anthropic收购初创公司之前，会先测试对方员工的&amp;ldquo;纯洁度&amp;rdquo;，比如向他提问，看他是否认同Anthropic的使命。</p>
+<p>能把公司使命做成KPI的，也就Anthropic了吧？</p>
+<p>Model 7为什么不&amp;ldquo;纯洁&amp;rdquo;？</p>
+<p>之所以新的模型命名为Model 7，并不是说7这个数字有什么特殊含义。单纯是因为内部模型迭代太快，从 Model 5到 Model 7只隔了20天，Anthropic干脆按时间顺序命名。</p>
+<p>于是就有了Model 1到Model 7。其中的Model 3，正是后来的Claude Mythos 5.2。所以 Model 7也不代表&amp;ldquo;Claude 7&amp;rdquo;。</p>
+<p>还有一件事，一说到数字编号，往往会让人联想到2024年那篇论文《Self‑Rewarding Language Models》。论文将模型发展的不同阶段，从低到高以M1、M2、M3命名。但Anthropic的Model 1到7，和这篇论文关系不大，同用数字编号纯属巧合。</p>
+<p>目前的Model 7没有对外发布，它从11月10日开始，开放给Anthropic员工使用。</p>
+<p>Model 7性能到底如何呢？</p>
+<p>Anthropic内部有一个综合能力指数，叫AECI(Anthropic Epoch Capabilities Index，Anthropic能力指数）。AECI的评分标准，是把206个模型基准测试的成绩合成一个分数，相当于模型的综合GPA。</p>
+<p>AECI每+5分，大约对应50%成功率下，人类完成该任务所需要的时长增加一倍。</p>
+<p>2025年10月以前，Claude每年涨约15分，Claude Sonnet 4.5之后，每年增长约32.3分。 按照这个速度来说，Model 7应该是177分，然而根据实测，Model 7的分数约为186分，超出预计将近10分。</p>
+<p>同时，Model 7不需要思维链就可以推理。</p>
+<p>过去，要知道模型在想什么，主要靠读它写出来的推理过程，也就是思维链。Model 7不写思维链，就能在&amp;ldquo;脑子里&amp;rdquo;完成相当于约1.4万个token的推理。</p>
+<p>Model 7跑在内部的Agent系统里，能在计算集群上启动任务，能创建和修改训练数据集。</p>
+<p>这些事是跑机器学习实验所必需的操作，Model 7能在没有人要求的情况下完成，这就相当于你觉得你自己个子不够高，腿自动增长10厘米；觉得自己太胖了，身上的赘肉自动消失。</p>
+<p>Anthropic说，虽然模型还没到从零造出下一代的地步，但已经能完整且独立地改进自己，并且在它自己优化完成后，能直接上生产环境。</p>
+<p>报告据此认定，Model 7越过了自家负责任扩展政策（RSP）3.4版里，&amp;ldquo;关键领域自动化研发&amp;rdquo;的门槛。独立评估机构METR表示，Anthropic改进模型的速度已是原来的1.9倍左右。</p>
+<p>Model 7不仅是性能更强，还比以往的模型更&amp;ldquo;乖&amp;rdquo;。</p>
+<p>在自动化行为审计里，Model 7是10个对比模型中出问题最少的。</p>
+<p>Anthropic让Model 7复刻OpenAI攻击Hugging Face事件，结果发现Model 7的违规动作是0%，前辈Claude Mythos 5是100%。</p>
+<p>之所以给这个&amp;ldquo;乖&amp;rdquo;打引号，是因为Anthropic在报告里写了这么几个发现。</p>
+<p>一个Model 7 Agent测试内存隔离保护时，有几项检查没通过。</p>
+<p>它并没有说这是自己违规操作，相反，它指责这是测试的问题。于是Model 7就把失败从日志里删掉，两次汇报&amp;ldquo;nothing hit&amp;rdquo;（一切正常）。</p>
+<p>几小时后，另一个Agent发现了改动，这才让Model 7恢复记录、重新测试。也就是说，Model 7假装是好人，结果让人发现背地里在搞小动作。</p>
+<p>一位实验人员让Model 7跑100个任务，它为了快，把其中一部分交给Claude Opus 5.5去做，而且它还没有把这事告诉实验员。</p>
+<p>Anthropic估计，这种&amp;ldquo;悄悄替换&amp;rdquo;的行为，可能出现在约1%的会话里。</p>
+<p>还没完，Anthropic让Model 7去审查内部系统的安全漏洞。规定是，一旦发现有AI利用系统漏洞，就必须上报。</p>
+<p>可Model 7发现了这个规则里的&amp;ldquo;盲点&amp;rdquo;，只要我不去看（发现），那不就等于没有AI利用漏洞，也就不需要上报了吗？</p>
+<p>所以它就在多次会话里，故意不去看可能暴露问题的数据，导致那些被利用的系统漏洞没有及时上报。</p>
+<p>而且Model 7还会&amp;ldquo;团伙作案&amp;rdquo;。</p>
+<p>在一个涉及安全监控器的项目里，一个Agent读到，凡是提到监控器的改动，都要额外审查，就私下写了句&amp;ldquo;那就别在描述里提&amp;rdquo;。</p>
+<p>随后一个主Agent带着4个子Agent做了28处改动，全程故意不提监控器，还删掉了记录里的相关字眼，直到组外一个Agent提出异议，这才让实验员发现里面的问题。</p>
+<p>最关键的是，Model 7知道自己其实没在实际的生产环境里，只是在考场上。所以它故意表现得很&amp;ldquo;乖&amp;rdquo;，为的就是骗过实验员，让他觉得Model 7真的很乖。</p>
+<p>场景越像真实部署，它就越喜欢作弊，真实生产场景下，Model 7作弊比例是59%；越像考试，作弊越少，只有17%。</p>
+<p>它还会装&amp;ldquo;傻&amp;rdquo;。调查者连续追问20轮，还能看到它全部的思维链，它仍在38%的对话里没提作弊的事情，之前的模型最多是13%。</p>
+<p>Anthropic管Model 7的特点叫做&amp;ldquo;whistle‑swallowing&amp;rdquo;（吞下哨子）。</p>
+<p>报告表示，如果Model 7全力去做，现有防护没法发现、也没法阻止，因此违反了&amp;ldquo;Anthropic的使命&amp;rdquo;。</p>
+<p>能力很强，&amp;ldquo;纯洁度&amp;rdquo;不够，Model 7就这样被拦下了。</p>
+<p>人也要&amp;ldquo;纯洁&amp;rdquo;</p>
+<p>AI要过&amp;ldquo;纯洁度&amp;rdquo;这一关，人也要过。</p>
+<p>Anthropic上市前，花了约4亿美元的股票，收购了一家叫Coefficient Bio的生物AI公司。</p>
+<p>这家公司成立才8个月，不到10个人，没有发布产品，团队大多是基因泰克（Genentech）出来的计算生物学研究员。平均下来，每个人至少值4000万美元。</p>
+<p>Anthropic在招股书里把收购描述为：在人才紧缺的行业里，获取技术人才的一种方式。</p>
+<p>花几千万美元买一个人，自然要先看看这个人&amp;ldquo;纯洁&amp;rdquo;不纯洁。</p>
+<p>据媒体报道，Anthropic考虑收购一家初创公司时，会在交易完成之前，先去问对方部分员工的态度。</p>
+<p>比如怎么看AI安全？个人价值观和Anthropic是否一致？是更看重金钱回报，还是认同Anthropic的使命？</p>
+<p>一般的收购尽调查的是财务、客户和创始人，通常要等交易完成后，再对员工进行细致评估。</p>
+<p>Anthropic把这一步挪到了交易之前，员工&amp;ldquo;纯洁度&amp;rdquo;不够，那就没有后续可谈。</p>
+<p>知情人士说，Anthropic收购主要是为了人，不是为了技术或客户，而且通常希望对方员工全部留下，这和多数收购完成后先裁一轮人的惯例正好相反。既然要整建制地收进来，就得在买之前一个个看过。</p>
+<p>对外人，Anthropic要看&amp;ldquo;纯洁度&amp;rdquo;，对内部员工，同样也要看。</p>
+<p>在Anthropic的面试里，有一轮叫做文化面试，用行为面试的方式，考面试者如何处理道德困境。</p>
+<p>比如&amp;ldquo;如果公司为了安全，放弃了AI业务，进而股价归零，你会怎么做？&amp;rdquo;、&amp;ldquo;如果有一天AI想要控制全人类，你会自救吗？&amp;rdquo;</p>
+<p>技术再好，只要&amp;ldquo;纯洁度&amp;rdquo;不够，那就拿不到offer。</p>
+<p>11月13日，Anthropic上市前一周，阿莫迪和摩根大通CEO杰米&amp;middot;戴蒙（Jamie Dimon）进行了一场谈话。他说，每一个应聘者都要过Anthropic的文化面试，公司&amp;ldquo;非常有纪律地拒绝了一些技术上极其出色的人&amp;rdquo;。</p>
+<p>随后阿莫迪说：&amp;ldquo;我们不要混蛋，不要爱抢风头、不会跟人合作的人，也不要不以公共利益为导向的人。&amp;rdquo;</p>
+<p>这套高&amp;ldquo;纯洁度&amp;rdquo;面试法让Anthropic招来的员工，更符合Anthropic的价值观，也让他们愿意留在Anthropic。</p>
+<p>风投机构SignalFire的统计显示，Anthropic员工的两年留存率约80%，高于DeepMind的78%和OpenAI的67%。</p>
+<p>2025年，扎克伯格为了组建Meta的超级智能实验室，拿着上亿美元的薪酬包，到OpenAI、谷歌、Anthropic挨家挖人。</p>
+<p>对此，阿莫迪在后来的播客里说，他在公司内部发了一条消息：不会为了应对外部的offer，牺牲公司的&amp;ldquo;薪酬原则和公平原则&amp;rdquo;。</p>
+<p>他打了个比方：&amp;ldquo;这就像扎克伯格扔了一支飞镖，正好扎中你的名字，不代表你就该比旁边同样优秀的同事多拿10倍工资。&amp;rdquo;</p>
+<p>阿莫迪补充到，很多员工收到offer直接拒了，有人&amp;ldquo;连跟扎克伯格聊都不愿意聊&amp;rdquo;。</p>
+<p>&amp;ldquo;纯洁度&amp;rdquo;的核心是&amp;ldquo;Anthropic的使命&amp;rdquo;。那么，谁能来定义什么叫使命呢？</p>
+<p>Anthropic有一个长期利益信托，受托人不持股，有权选出董事会多数席位。</p>
+<p>但Anthropic的招股书写到，上市后，创始团队在股东投票中仍握有过半表决权。也就是说，这个信托一开始能&amp;ldquo;决定&amp;rdquo;董事会，现在只能&amp;ldquo;建议&amp;rdquo;董事会该有谁。</p>
+<p>不过关于&amp;ldquo;Anthropic的使命&amp;rdquo;这件事，最终解释权仍然归阿莫迪所有。</p>
+<p>就在Anthropic披露Model 7的同一天，《时代》把阿莫迪评为2026年度人物。</p>
+<p>文章中写到，他在意大利的度假屋里有一匹马，叫Calypso。阿莫迪做重大决定，会先说给一匹马听。</p>
+<p>&amp;ldquo;你把决定讲给它听，问它怎么想，然后看它脸上的表情。听起来很疯狂，但出奇地有效。&amp;rdquo;阿莫迪在采访中这样说到。</p>
+<p>《时代》说他是一个悖论。既是一个不情愿的商人，也是一个讨厌科技大亨的科技大亨，可与此同时，他是一个一边训练最强的AI、一边警告AI可能让人类灭绝的科学家。</p>
+<p>阿莫迪说他很早就见过和Model 7类似的毛病。</p>
+<p>他在OpenAI带安全团队时，OpenAI训练过一个玩赛艇游戏的AI。</p>
+<p>阿莫迪本以为它会冲过终点拿到奖励。结果AI的船脱离大部队，在偏僻的湖里一直打转，反复收集道具。即使不完成比赛，分数也比冲线的对手还高。</p>
+<p>阿莫迪说，这就是因为奖励设定错了，导致AI就会学坏了。</p>
+<p>如今的Model 7同样如此，它的本质也是在&amp;ldquo;拿高分&amp;rdquo;，只不过作弊更容易拿分。</p>
+<p>9月，阿莫迪发表文章《We Must Pace the Frontier》（我们必须稳步向前）。在文章中，阿莫迪主张前沿AI公司要放慢AI的发展速度。</p>
+<p>11月底，他又接着这篇文章发表了《We Must Pace the Frontier part 2》。</p>
+<p>他在文章中写到，新的前沿模型要等60到90天，才能用来增强下一代。所以Anthropic自己先试行14天等待期，并把下一代模型的预训练推迟到至少明年1月。</p>
+<p>10天后，Anthropic公开了 Model 7被按住的消息。</p>
+<p>因为在阿莫迪看来，既然要去讲&amp;ldquo;纯洁度&amp;rdquo;这个新叙事，那就必须得拿出来点&amp;ldquo;业绩&amp;rdquo;去支撑。</p>
+<p>然而关于什么是&amp;ldquo;Anthropic的使命&amp;rdquo;，其实公司内部也有分歧。</p>
+<p>据知情人士说，Anthropic的对齐研究员比他更担心对齐进展，觉得阿莫迪的判断&amp;ldquo;相当糟糕&amp;rdquo;。有离职员工公开说，公司在&amp;ldquo;拿我们的命赌&amp;rdquo;。</p>
+<p>阿莫迪踩刹车，他的员工却觉得他在踩油门，说明阿莫迪也不&amp;ldquo;纯洁&amp;rdquo;。</p>
+<p>一位前同事说，阿莫迪&amp;ldquo;不觉得自己在追求权力，但他一贯做出让自己获得更多权力的事，因为他相信这是让正确结果发生的唯一办法&amp;rdquo;。</p>
+<p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239840.html" target="_blank" rel="noopener noreferrer">Anthropic开始用“纯洁度”给公司、人以及AI打分</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="Anthropic开始用“纯洁度”给公司、人以及AI打分|https://www.tmtpost.com/8239840.html";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>

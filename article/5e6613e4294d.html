@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价</h1>
+<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p>IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息， 台积电下季度成熟制程价格涨幅约一成 ，部分 IC 设计公司为转移成本，也将对客户调价，瑞昱即为代表厂商之一。 报道称台积电向来不评论价格问题，先前已强调定价始终以策略导向，而非以机会导向，持续与客户紧密合作以提供价值。 瑞昱也不评论价格议题。该公司先前在业绩说明会提到，晶圆代工与委外封测的成本仍处于波动状态，将采取审慎的定价策略，而非仅为了拉高毛利率而调涨价格，目前正与供应链伙伴及客户合作，寻求双方都能接受的方案以因应成本压力。 IT之家注意到，有 IC 设计公司高管指出，今年涨过一次价，只有部分较低端产品的订单流失，明年 1 月起芯片要启动第二次涨价，“ 没有打</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/729.htm" target="_blank" rel="noopener noreferrer">消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价|https://www.ithome.com/1/041/729.htm";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>19.9 元：宏碁推出掠夺者 UP300 系列 USB3.2 U 盘，16GB</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>19.9 元：宏碁推出掠夺者 UP300 系列 USB3.2 U 盘，16GB</h1>
+<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p>IT之家 12 月 14 日消息，宏碁掠夺者现已推出掠夺者 UP300 系列 U 盘， 售价 19.9 元 。该产品提供 16GB 容量，采用 USB Type-A 接口。 IT之家了解到，该产品采用高品质闪存颗粒，号称使用寿命更久更有保障。搭载 USB 3.2 接口，读取速度可达 120MB/s，外壳为 ABS 材质，单面凹凸条纹帮助用户区分 USB 接口正反面。 同时，该产品采用分离式盖帽设计，尾部留有钥匙扣孔位。兼容手机、电脑、平板、相机等主流设备，以及各种操作系统，官方提供五年质保。 目前该产品已在京东开售，售价 19.9 元。 京东 宏碁掠夺者（PREDATOR）宏碁 16GB U 盘 19.9 元 直达链接</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/776.htm" target="_blank" rel="noopener noreferrer">19.9 元：宏碁推出掠夺者 UP300 系列 USB3.2 U 盘，16GB</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="19.9 元：宏碁推出掠夺者 UP300 系列 USB3.2 U 盘，16GB|https://www.ithome.com/1/041/776.htm";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>

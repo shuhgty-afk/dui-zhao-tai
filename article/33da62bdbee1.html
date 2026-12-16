@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI编程赛道，正在向头部集中</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>AI编程赛道，正在向头部集中</h1>
+<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p>作者 | 硅谷Tech news，编辑 | 林深</p>
+<p>&amp;ldquo;我们做出了一个艰难的决定，Anything将转向新的方向，不再是一个AI应用构建工具&amp;rdquo;。此前盛极一时的AI应用生成平台Anything就此宣布关闭。</p>
+<p>去年8月7日，Anything上线，与GPT-5同一天。公司在后来的一篇融资公告中用&amp;ldquo;Goes viral&amp;rdquo;形容那波传播，据媒体报道，上线72小时内平台获得约320万次浏览、3万名新注册用户，两周注册用户超过70万，公司称年化收入达到200万美元。它当时提供的服务在同类产品中少见，把前端、后端、数据库、支付、登录、托管和一键提交应用商店打包进一套系统，不依赖Supabase这类第三方后端，用户描述需求就能生成可以直接上线的移动和网页应用。</p>
+<p>创始人的说法是想做应用领域的Shopify，让没有编程经验的人在平台上做出能赚钱的应用。公司当时披露过几个案例，洛杉矶一名房地产经纪人利用它做AI培训门户实现按月收费，日本一名金融从业者卖AI工具赚了3.4万美元，一名医学生做CPR培训应用每月收85美元。</p>
+<p>同年9月它以1亿美元估值完成1100万美元A轮融资，彼时的领投方Footwork一年前曾拒绝过这支团队；同年12月公司又花200万美元买下Anything.com域名，公开数据显示彼时社区中开发者有150万名。</p>
+<p>12月11日，Anything编辑器先行关闭，用户不能再修改已有应用，也不能新建项目。已经发布的应用还能访问一段时间，2027年1月4日托管停止后全部下线，以.created.app结尾的默认地址也可能随之失效；2027年3月4日之后，没有导出的代码、数据库、素材和密钥会被永久删除。</p>
+<p>不过，据了解，这次关停的是 AI应用构建与托管业务 ，这家位于旧金山公司并未在邮件中宣布公司倒闭，只说转向新的方向。</p>
+<p>公司给用户留了两条路， 迁往竞争对手Replit，或者把代码、数据库、资源文件和密钥打包成ZIP自行导出 ，并把通过Anything购买的域名转移到其他注册商。Anything做的迁移页面直接对接Replit，单个项目200MB以内的ZIP可以导入。</p>
+<p>Replit自己的导入指南也写明，环境变量值、自定义域名和已有数据库数据不会随ZIP带过去，需要用户在Replit Agent中粘贴Anything给的设定提示重新配置。域名转移的截止日比托管更早，免费转到name.com账号要在12月11日前提出，转到其他注册商最晚12月28日开始。</p>
+<p>Skydive是Anything在2026年8月推出的另一款产品，让企业部署能接入Slack、邮件等办公渠道的AI智能体，该产品则是2027年1月4日停止运行并退还未用积分，导出时间开放到3月5日，4月4日该产品将删除剩余数据。</p>
+<p>但冰火两重天，在Anything宣布关闭的同时，同处一条赛道的瑞典公司Lovable，估值却从66亿美元翻倍到133亿美元，2026年9月公布的年化收入约6亿美元。两家公司做事情都是让不会写代码的人用一句话做出一个应用，他们也都没有自己的大模型，在模型之上做了大量编排工作，核心能力来自Claude、GPT等第三方模型。</p>
+<p>用业内的话说，他们都是&amp;ldquo;套壳&amp;rdquo;。</p>
+<p>同样是&amp;ldquo;套壳&amp;rdquo;，同样依赖别人的大模型，为什么Lovable越来越大，Anything却倒了。</p>
+<p>公开信息显示，早在Anything之前，AI编程赛道就已经有同行倒下，今年年5月Anything刚接收了另一家倒闭同行Mocha的用户，到12月，它自己也宣布退出。11月底，印度同行Rocket宣布将在12月31日关停平台。</p>
+<p>赛道的分化已经无法只用一家公司的问题来解释，2026年行业中最流行的一种判断是， 模型厂商每往前走一步，留给中间层创业者的空间就少一分，中间层终将被模型公司吃掉。</p>
+<p>一门&amp;ldquo;批发转零售&amp;rdquo;的生意</p>
+<p>用户打开这类平台，用大白话描述需求，比如&amp;ldquo;帮我做一个美甲店的预约系统，要能在线付款&amp;rdquo;，几分钟后平台生成一个能用的应用，顺带搞定数据库、登录和上线。这种做法有个流行的名字，叫Vibe Coding（氛围编程）。它的用户主要是不会写代码的人，小老板、创业者、公司中的业务人员。以印度平台Emergent为例，约70%的用户没有编程经验，近40%是小企业。</p>
+<p>这些平台大多不造模型，用户每提一次需求，平台就要向OpenAI、Anthropic这样的模型公司付一次钱，从模型公司批发AI能力，打包成不会写代码的人也能用的产品，再加上托管服务零售出去。</p>
+<p>从模型公司批发AI能力再零售出去，这门生意天生带着两个结构性问题，用户用得越多，付给模型公司的钱就越多， 成本和收入同步上涨 。据一份2025年流传的融资材料，Lovable在2025年5月的毛利率只有36%，而传统软件公司通常在七八成，同一份材料把2026年下半年的毛利率目标定在65%，公司没有公开确认过这两个数字，目标是否达成外界也不清楚。</p>
+<p>另一个问题出在供应商一侧， 模型公司既能改动下游的成本结构，也能自己下场做产品 。</p>
+<p>Menlo Ventures在11月3日发布的年度估算中， 2026年企业在AI编程上约340亿美元的支出 ，Anthropic的Claude Code和OpenAI的Codex合计拿走 240亿美元，约占70% ，而上一年的合计规模约10亿美元；Menlo是Anthropic的投资方，报告也披露了这一点。</p>
+<p>6月OpenAI给Codex加上Sites功能，可以直接生成、部署和托管网站与应用，面向Business与Enterprise客户预览；11月25日Anthropic推出Install as app，用户用自然语言描述就能把工件安装成Mac、Windows或Linux上的桌面应用，目前正在全套餐测试版推出。</p>
+<p>供应商能做的事不止于推出同类产品，8月28日OpenAI宣布拟终止向Cursor供应模型，计划11月12日停止访问，理由是无法确信收购方会依照其服务条款使用相关技术；到12月2日，OpenAI撤销了这一计划，改为继续供模并扩大Astra访问，同时加强了模型和输出的保障条款，协议期限与财务条件都没有披露。</p>
+<p>模型公司对下游的供模安排，可以在几周内从断供威胁切换到有条件继续，而下游平台的成本结构随之改变。</p>
+<p>用户的流向也能看出同样的变化，开发者Denys Zaichenko在2026年11月发布的一份社区研究，分析了过去12个月445条Reddit相关讨论，其中 66名用户明确表示已经离开Lovable，25人转向Claude Code ，17人转向Cursor，7人转向Codex，转向其他应用构建平台的人相对少。样本不大，反复出现的离开原因却很具体，积分和价格、后端与数据库能力、应用复杂度提高后遇到的限制，以及用户希望自己掌握代码和基础设施。</p>
+<p>如果&amp;ldquo;套壳必死&amp;rdquo;，那么同样套壳的Lovable、估值90亿美元的Replit、估值一年内涨到15亿美元的Emergent，都不该越活越好，它们和Anything面对的是同样的上游、同样的竞争对手。</p>
+<p>个人用户做的项目，很多是一次性的，做完一个个人网站、一个小工具，就不再回来。Bolt的首席执行官在2025年承认，所有同行的用户流失率都非常高；流失高就只能不停花钱买新用户，获客成本降不下来。Anything瞄准的正是个人用户，创始人Dhruv Amin想做&amp;ldquo;应用领域的Shopify&amp;rdquo;，让普通人在他的平台上做出能赚钱的应用，他当时还批评同行， 还没有人在这些工具上建立起像样的生意。Anything想做第一个 ，最终也没能做到。</p>
+<p>活下来的公司都在想办法把用户变成企业客户，Lovable首席执行官Anton Osika曾表示，按账号算，大约一半用户来自企业，大多是员工个人先用起来再带进公司； 2025年11月Lovable披露的净收入留存率超过100%，老客户增加的花费超过流失的部分 。</p>
+<p>Replit的企业合同收入占比，从2025年的2%升到2026年的约15%，B2B收入已经超过一半。Lovable在2026年8月的C轮公告中还给出一组口径，上线第一年已触达财富500强中一半企业的员工，到2026年8月这一比例升至近三分之二。</p>
+<p>写代码只发生一次，应用跑起来之后的托管、数据库、权限管理、合规审计却要按使用时长持续计费，这部分收入不会随着模型调用量水涨船高，客户一旦把业务跑在上面，也很难迁走。</p>
+<p>Lovable在2026年10月密集推出了一批企业功能，10月12日的欧盟境内推理、10月14日把应用部署到客户自己的AWS账号、10月15日的Azure版本，以及10月20日汇总的Organizations、工作区策略与审批、Action center、Lovable API和审计日志导出，其中AWS与Azure部署、自带密钥仍处于私有预览。德国电信在10月把Lovable应用跑进了自己的AWS账号。</p>
+<p>Replit首席执行官Amjad Masad说，公司已连续一年多实现毛利为正， 企业单的毛利率能达到80%到90% 。</p>
+<p>把毛利做厚的另一层，是让平台自己决定用哪个模型，Lovable联合创始人兼首席技术官Fabian Hedin在11月28日的一场播客访谈中表示， Lovable不让用户选择模型，后台按任务难度调度，复杂的开发任务交给前沿模型，中等难度交给便宜一档，改一个按钮颜色这类小活直接用自己微调过的开源模型 。</p>
+<p>平台对每个在建项目免费安全扫描、自动升级依赖、用形式化方法验证数据库访问规则，并 派前置工程师帮大客户把权限模型映射到平台 。</p>
+<p>他披露的规模是约 400名全职员工、约80万付费客户、累计超过7000万个项目、每周新增约120万个，Lovable构建的应用每月获得逾10亿次访问 。12月3日的月度更新又补上了已发布应用的项目监控、聊天中的音频播放器、24个新连接器（其中10个与支付相关），以及ElevenLabs的语音和音乐能力。</p>
+<p>规模和供应商议价能力同样关键，8月Replit宣布与OpenAI合作，10月在一场行业大会上，Masad确认旗下AI Agent的默认模型已从Anthropic换成OpenAI，理由是性能、成本和合作关系，用户仍可自行选择Claude；他还透露Replit此前是Anthropic的前五大客户之一。</p>
+<p>一家公司的用量大到能让模型公司在意，才有了换供应商的底气，而Anything却没有这样的筹码，其针对企业级Skydive只有15人的团队完全撑不起这样的市场 。据Sacra估算，Replit 2025年的毛利率曾在36%和负14%之间大幅波动，2025年4月为负14%，7月回到23%，靠的正是认证、存储和已托管应用工作流带来的收入，头部公司也走过弯路，区别在于它们撑过去了。</p>
+<p>当然，Anything有一个别人没有的卖点，直接在iPhone上做原生iPhone应用，而这个卖点后来变成了卡点。</p>
+<p>苹果 从2025年底左右开始，以《App Store审核指南》第2.5.2条为由阻止Anything的iPhone应用更新，此前相关版本已经通过审核；这条规则针对的是能够下载或执行代码、从而引入新功能或改变自身及其他应用运行方式的软件。</p>
+<p>2026年3月，Replit、Vibecode、Rork、a0.dev等产品的iOS更新先后受阻，其中Rork停止iOS运营，a0.dev放弃苹果平台，Anything在3月26日被直接下架，4月3日短暂恢复上架后又被撤下。</p>
+<p>开发团队先后尝试四种不同的技术方案回应苹果的质疑，包括按苹果给同行的建议把预览改到外部浏览器打开，更新照样被拒，原有版本也被撤下。苹果同期也在把外部模型的编程能力接进自家开发工具Xcode，一边收紧应用内生成代码的边界，一边把AI编程能力放进官方工具链。Lovable在4月底上架了iOS和安卓应用，它的手机应用生成的是网页应用，只能在浏览器中预览，看起来并不触碰这条规定。</p>
+<p>苹果的规则卡住的正是Anything最独特的那个卖点，公司也在尝试绕过应用商店，包括通过iMessage帮助用户构建iPhone应用。Anything没有公布关停的原因，无法断定苹果起了多大作用，但被迫修改之后，它最大的差异化打了折扣， 只能回到和更大的对手正面竞争的位置上 。</p>
+<p>客户结构、收入结构和规则约束叠在一起，决定了这门生意前期必然烧钱，买用户要钱，算力要钱，客服也要钱，谁能持续融到钱撑到规模、把毛利做正，谁就能活下来，融资一断就是死亡。</p>
+<p>开头提到的那家倒闭同行叫Mocha，今年5月15日宣布8月1日关停，它直接言明，竞争推高了获客成本，产品对AI算力的消耗让单位经济很差，客服成本也高，几项叠加让这门生意极度烧钱，&amp;ldquo; 而我们没能融到足以长期支撑的资金 &amp;rdquo;。</p>
+<p>Mocha把用户交给官方迁移合作方Anything，迁移期间用户要重新配置Google登录、API密钥和域名，另有媒体报道，Anything的客服工作量涨到平时的三倍左右，但事实更为残酷，当时的接盘者自身也没能撑过这一年。</p>
+<p>另一家印度公司Rocket倒在融资的最后一步，它曾计划以约5亿美元估值融资4000万到5000万美元，360 One Asset准备领投2000万至2500万美元，Avataar等机构跟投，向投资人展示的年化收入约6000万美元，而安永的财务尽调认为实际只有个位数百万美元，相差近10倍，营销费用、发票和供应商付款也对不上。</p>
+<p>印度媒体引述七位知情人士披露此事后，这轮融资随之告吹。Rocket否认存在差异，称尽调因首席执行官9月下旬突发心脏疾病而未能完成，公司发言人还表示没有CEO就没法继续开发产品。</p>
+<p>头部这一侧， Lovable和Replit在2026年各自完成了4亿美元融资，Lovable的C轮在8月12日由Menlo Ventures与EQT管理的Scaleup Europe Fund联合领投，估值133亿美元；Replit的D轮在3月11日由Georgian领投，估值90亿美元，六个月内估值增至三倍 。</p>
+<p>模型公司也在挑选合作伙伴，OpenAI推出Codex Sites时提到的合作方包括Vercel、Wix、Base44、Replit、Lovable、Figma、Webflow和Emergent，都是各自领域的头部公司。两笔4亿美元融资、Codex Sites的八家合作方，加上Mocha与Anything先后交出的用户，陆续汇集到为数不多的几家平台。</p>
+<p>企业客户带来持续收入，持续收入和规模改善毛利，好看的毛利和留存数据帮助融资，融到的钱再换来更多客户，头部公司进入了这个正循环，Anything、Mocha和Rocket卡在了循环的起点。</p>
+<p>进入正循环之后风险并没有消失，模型公司正在进入头部公司业务的领域，&amp;ldquo;运行层&amp;rdquo;这道护城河也开始被同一批对手盯上，Codex Sites把生成结果直接托管成站点，Install as app把工件变成可安装的桌面应用，Grok Build把Cursor的智能体框架收进自己的品牌下，这些动作都落在&amp;ldquo;替你运行&amp;rdquo;这一层。</p>
+<p>行业中也有人质疑，按积分消耗换算出来的&amp;ldquo;年化收入&amp;rdquo;衡量的是活跃度，留存情况并不包含在内，Replit自己披露的收入数字同样需要审慎对待，公开口径从2026年3月融资前后的约1.5亿美元年化收入，到第三方估算的4月约5.25亿美元不等。</p>
+<p>二级市场的定价与一级市场融资轮也出现分歧，一处私人股权交易平台12月12日给出的Lovable指示价约合129.44美元每股，一年内下跌约60%，不过该平台自己也提到早期记录出现过跳变，可能与拆股或重置有关，与融资轮估值不宜直接比较。</p>
+<p>放眼整个AI编程赛道，中间层的最终结局大致有三种， Lovable和Replit还在往规模上走，前者11月收购了Radish AI团队、10月开出伦敦办公室，后者把Agent放进已有的云IDE与组织治理中 。</p>
+<p>另一边，Cursor的母公司Anysphere在8月14日被 SpaceX 以约600亿美元的全股票交易完成交割。到11月30日，交割108天后桌面应用更名 Grok Build，保留Cursor标志，官方体系内已不再有独立的Cursor团队 ，12月7日起Slack、GitHub、Linear和Jira中调用智能体需要把 @Cursor改成@Build ，命令行和API自动化不受影响。</p>
+<p>同样是卖掉，被 Wix以约8000万美元现金收购的Base44另有至2029年的业绩对赌 ，据报道其年化收入在2026年8月已超过2亿美元，12月8日仍在上新功能；Mocha和Anything已经退场，Rocket的推出也已定在12月31日。</p>
+<p>捷克平台Macaly在2025年12月并入泛欧中小企业服务商team.blue，后者在23个国家服务约340万客户。2026年9月16日推出的Macaly Cloud把Claude和ChatGPT接入自家基础设施，用户用已有的AI订阅描述需求，由模型写代码，平台负责数据库、预览、生产托管和域名，另有70余项技能处理支付、邮件、搜索优化与缺陷排查，账号与密钥也由平台承担。已发布的10万多个网站与应用托管在欧洲。</p>
+<p>Anything关停后，据媒体报道Macaly很快推出免费迁移方案并赠送1000万积分额度。</p>
+<p>大家都在&amp;ldquo;套壳&amp;rdquo;，区别在于壳中长出了什么，有没有拿到企业客户、托管服务、和供应商谈判的筹码，以及融资窗口关上之前拿到的那笔钱。平台能把模型能力批发进来，最后也要能把运行应用的责任长期承担下来。 （本文首发钛媒体APP）</p>
+<p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8240108.html" target="_blank" rel="noopener noreferrer">AI编程赛道，正在向头部集中</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="AI编程赛道，正在向头部集中|https://www.tmtpost.com/8240108.html";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>
