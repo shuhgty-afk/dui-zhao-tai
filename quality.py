@@ -5,6 +5,7 @@
 广告占比高、有效段不足、与标题无关的，判无全文移出缓冲顺位补抓。
 build.py / buffer_refill.py / auto_buffer.py 自检共用本模块，口径一致。
 """
+import collections
 import re
 
 # 强广告/推广/导航段特征（整段命中即广告段；新闻正文偶含单个词不误杀：
@@ -26,6 +27,10 @@ AD_HEAD = re.compile(
 # 串文/侧栏预告段特征（与标题无关时判串文）
 SIDEBAR = re.compile(r"资讯\s*\]|新车预告|上市/首发|本周将迎来|精彩内容|更多精彩|"
                      r"热门(文章|资讯|话题)|排行榜|点击排行")
+BOILER_PREFIX = re.compile(
+    r"^(?:分享|收藏|点赞|在看|阅读原文|责任编辑|责编|校对|来源|原标题|版权|免责|"
+    r"上一篇|下一篇|相关阅读|推荐阅读|延伸阅读|热门推荐|猜你喜欢|扫码|长按|关注|"
+    r"Copyright|©|All Rights Reserved)", re.I)
 URL_RE = re.compile(r"https?://|www\.\w+\.(com|cn|net|org)")
 PHONE_RE = re.compile(r"1[3-9]\d{9}|400[- ]?\d{3}[- ]?\d{4}")
 
@@ -64,55 +69,119 @@ def is_ad_para(p):
     return False
 
 
+def title_ok(title, text):
+    """标题相关度按长度自适应（马维斯2026-12-16）：短标题二元组少，
+    硬门槛 hit>=3 会误杀；长标题保留原口径 hit>=3 且 ratio>=0.09。"""
+    grams = _grams(title); n = len(grams)
+    if n == 0:
+        return True, 0, 0.0
+    hit = sum(1 for g in grams if g in (text or ""))
+    ratio = hit / n
+    if n <= 4:
+        return hit >= max(1, n // 2), hit, ratio
+    return (hit >= 3 and ratio >= 0.09), hit, ratio
+
+
+def garbled_ratio(text):
+    if not text:
+        return 1.0
+    bad = sum(1 for ch in text if ch == "\ufffd" or 0xE000 <= ord(ch) <= 0xF8FF)
+    return bad / len(text)
+
+
+def _clean_info(title, paras):
+    paras = [re.sub(r"[\s\u3000]+", " ", str(p)).strip() for p in (paras or [])]
+    paras = [p for p in paras if p]
+    info = {"total_chars": sum(len(p) for p in paras), "ad_chars": 0,
+            "dup_chars": 0, "boiler_chars": 0, "drop": []}
+    grams = _grams(title)
+    seen, clean = set(), []
+    for idx, p in enumerate(paras):
+        p = re.sub(r"^tag:[^ ]+ \d{4}-\d\d-\d\dT[^ ]+ \d{4}-\d\d-\d\dT[^ ]+ ", "", p)
+        key = re.sub(r"\s+", "", p)[:80]
+        if key in seen:  # 重复段单独计，不算广告（马维斯）
+            info["dup_chars"] += len(p); info["drop"].append((idx, "R_DUP", p[:24])); continue
+        seen.add(key)
+        if is_ad_para(p):
+            info["ad_chars"] += len(p); info["drop"].append((idx, "R_AD", p[:24])); continue
+        if len(p) <= 120 and BOILER_PREFIX.search(p):
+            info["boiler_chars"] += len(p); info["drop"].append((idx, "R_BOILER", p[:24])); continue
+        if len(p) >= 80 and SIDEBAR.search(p) and grams and not any(g in p for g in grams):
+            info["ad_chars"] += len(p); info["drop"].append((idx, "R_SIDEBAR", p[:24])); continue
+        clean.append(p)
+    return clean, info
+
+
 def clean_paras(title, paras):
     """去广告段/串文段/重复段，返回 (干净段, 广告字数, 总字数)。"""
-    paras = [str(p).strip() for p in (paras or []) if str(p).strip()]
-    total = sum(len(p) for p in paras)
-    grams = _grams(title)
-    seen, clean, ad_chars = set(), [], 0
-    for p in paras:
-        p = re.sub(r"^tag:[^ ]+ \d{4}-\d\d-\d\dT[^ ]+ \d{4}-\d\d-\d\dT[^ ]+ ", "", p)
-        if p in seen:
-            ad_chars += len(p)
-            continue
-        seen.add(p)
-        if is_ad_para(p):
-            ad_chars += len(p)
-            continue
-        # 串文段：长段与标题零相关且带侧栏预告特征
-        if len(p) >= 80 and SIDEBAR.search(p) and grams and \
-                not any(g in p for g in grams):
-            ad_chars += len(p)
-            continue
-        clean.append(p)
-    return clean, ad_chars, total
+    clean, info = _clean_info(title, paras)
+    return clean, info["ad_chars"], info["total_chars"]
+
+
+def _mixed_warn(paras):
+    """串文聚簇只作警告不作门：实测 Jaccard>=0.35 对前100真文误杀63/100
+    （同篇段落二元组重合本就低），故只记录 main_ratio 供复盘。"""
+    if len(paras) < 4:
+        return 1.0
+    def grams(t):
+        t = re.sub(r"[^0-9A-Za-z\u4e00-\u9fff]", "", t)
+        return {t[i:i+2] for i in range(len(t)-1)}
+    gs = [grams(p) for p in paras]
+    par = list(range(len(paras)))
+    def find(i):
+        while par[i] != i:
+            par[i] = par[par[i]]; i = par[i]
+        return i
+    for i in range(len(paras)):
+        for j in range(i+1, len(paras)):
+            if gs[i] and gs[j] and len(gs[i] & gs[j]) / max(len(gs[i] | gs[j]), 1) >= 0.35:
+                par[find(i)] = find(j)
+    sizes = collections.defaultdict(int)
+    for i, p in enumerate(paras):
+        sizes[find(i)] += len(p)
+    return round(max(sizes.values()) / max(sum(sizes.values()), 1), 3)
+
+
+def ad_threshold(total):
+    """广告占比阈值随长度分档（马维斯）：短稿天然高、长稿应更严。"""
+    return 0.35 if total < 600 else 0.25 if total < 2000 else 0.20
 
 
 def assess(title, paras):
-    """全文质量判定。ok=True 才算真全文进缓冲。"""
-    clean, ad_chars, total = clean_paras(title, paras)
+    """全文质量判定。ok=True 才算真全文进缓冲。codes 为可聚合 reason 码。"""
+    clean, info = _clean_info(title, paras)
     eff = [p for p in clean if len(p) >= 30]
     eff_chars = sum(len(p) for p in eff)
     clean_chars = sum(len(p) for p in clean)
-    ad_ratio = ad_chars / total if total else 1.0
-    hit, ratio = title_hit(title, "".join(clean))
-    reasons = []
-    if clean_chars < 300:
-        reasons.append(f"clean_chars={clean_chars}<300")
-    if eff_chars < 300:
-        reasons.append(f"eff_chars={eff_chars}<300")
+    total = info["total_chars"]
+    ad_ratio = info["ad_chars"] / total if total else 1.0
+    dup_ratio = info["dup_chars"] / total if total else 0.0
+    text = "\n".join(clean)  # 分隔拼接防跨段假二元组
+    ok_title, hit, ratio = title_ok(title, text)
+    garbled = garbled_ratio(text)
+    codes = []
+    if clean_chars < 240:
+        codes.append("R_SHORT")
+    elif eff_chars < 240:
+        codes.append("R_EFF_SHORT")
     if len(eff) < 2 and eff_chars < 400:
-        reasons.append(f"eff_paras={len(eff)}")
-    if ad_ratio > 0.25:
-        reasons.append(f"ad_ratio={ad_ratio:.2f}>0.25")
-    if hit < 3 or ratio < 0.09:
-        reasons.append(f"title_hit={hit}/{ratio:.2f}")
+        codes.append("R_FEW_PARA")
+    if ad_ratio > ad_threshold(total):
+        codes.append("R_AD_HIGH")
+    if dup_ratio > 0.20:
+        codes.append("R_DUP_HIGH")
+    if not ok_title:
+        codes.append("R_TITLE_LOW")
+    if garbled > 0.02:
+        codes.append("R_GARBLED")
     return {
-        "ok": not reasons, "reasons": reasons, "clean": clean,
+        "ok": not codes, "codes": codes, "reasons": codes, "clean": clean,
         "clean_chars": clean_chars, "eff_chars": eff_chars,
-        "eff_paras": len(eff), "ad_chars": ad_chars, "total_chars": total,
-        "ad_ratio": round(ad_ratio, 3), "title_hit": hit,
-        "title_ratio": round(ratio, 3),
+        "eff_paras": len(eff), "ad_chars": info["ad_chars"], "total_chars": total,
+        "ad_ratio": round(ad_ratio, 3), "dup_ratio": round(dup_ratio, 3),
+        "garbled": round(garbled, 4), "title_hit": hit,
+        "title_ratio": round(ratio, 3), "main_ratio": _mixed_warn(clean),
+        "drop": info["drop"],
     }
 
 

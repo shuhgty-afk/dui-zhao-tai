@@ -9,7 +9,10 @@
   - 补抓结果存 extra_bodies.json(按事件首链 norm 键), build.py 构建时叠加。
 用法: ~/workspace/scripts/venv/bin/python buffer_refill.py [--target 100] [--slack 30]
 """
-import argparse, json, re, sys, time
+import argparse, json, os, random, re, sys, time
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone
+from urllib.parse import urlsplit
 from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
@@ -18,66 +21,70 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from build import norm_link  # noqa: E402
 from quality import assess, clean_paras, valid_paras  # noqa: E402 共享质量门
+from extract_v2 import decode_html, extract_v2, blocks_to_paras  # noqa: E402 马维斯抽取v2
 
 UA = {"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
                     "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
       "Accept-Language": "zh-CN,zh;q=0.9"}
 
-def title_hit(title, text):
-    t = re.sub(r"[^0-9A-Za-z\u4e00-\u9fff]", "", title or "")
-    grams = {t[i:i+2] for i in range(len(t)-1)}
-    hit = sum(1 for g in grams if g in text)
-    return hit, hit / max(len(grams), 1)
-
-
 def extract(html_text, title=""):
-    soup = BeautifulSoup(html_text, "html.parser")
-    for tag in soup(["script", "style", "noscript", "nav", "header", "footer",
-                     "aside", "form", "iframe", "svg", "button"]):
-        tag.decompose()
-    # 候选容器: article/main 及含最多段落文本的 div/section
-    cands = soup.find_all(["article", "main"]) or []
-    best, best_len = None, 0
-    for c in cands + soup.find_all(["div", "section"]):
-        paras = [p.get_text(" ", strip=True) for p in c.find_all("p")]
-        total = sum(len(p) for p in paras if len(p) >= 20)
-        hit, ratio = title_hit(title, "".join(paras))
-        total = total * (0.2 + ratio) + hit * 200
-        if total > best_len:
-            best, best_len = c, total
-    if best is None:
-        paras = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
-    else:
-        paras = [p.get_text(" ", strip=True) for p in best.find_all("p")]
-    out, seen = [], set()
-    for p in paras:
-        p = re.sub(r"\s+", " ", p).strip()
-        if len(p) < 20 or p in seen:
-            continue
-        if re.search(r"^(分享|收藏|点赞|阅读原文|责任编辑|版权所有|Copyright|上一篇|下一篇|相关阅读|推荐阅读)", p):
-            continue
-        seen.add(p); out.append(p)
-    return clean_paras(title, out)[0]
+    """马维斯 extract_v2：文本/链接/标点密度选容器+内嵌JSON兜底+块级抽取。"""
+    return clean_paras(title, blocks_to_paras(extract_v2(html_text, title=title)))[0]
+
+
+RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 524}
+_host_next = {}
+
+
+def _retry_after(v):
+    if not v:
+        return None
+    v = str(v).strip()
+    if v.isdigit():
+        return min(float(v), 120.0)
+    try:
+        dt = parsedate_to_datetime(v)
+        if dt:
+            return min(max(0.0, (dt - datetime.now(timezone.utc)).total_seconds()), 120.0)
+    except Exception:
+        pass
+    return None
+
 
 def fetch(url, title=""):
+    """状态码分类+指数退避抖动+Retry-After+每域名最小间隔1.2s（马维斯）。"""
+    host = urlsplit(url).netloc
     last = None
-    for attempt, wait in enumerate((0, 2, 5, 12)):
-        if wait:
+    for attempt in range(4):
+        wait = _host_next.get(host, 0) - time.time()
+        if wait > 0:
             time.sleep(wait)
+        _host_next[host] = time.time() + 1.2
         try:
-            r = requests.get(url, headers=UA, timeout=12, allow_redirects=True)
-            if r.status_code in (403, 429, 503) and attempt < 3:
-                last = requests.HTTPError(f"{r.status_code} {url}")
-                continue
-            r.raise_for_status()
-            if not r.encoding or r.encoding.lower() in ("iso-8859-1",):
-                r.encoding = r.apparent_encoding or "utf-8"
-            return extract(r.text, title)
-        except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError) as ex:
+            r = requests.get(url, headers=UA, timeout=(5, 15), allow_redirects=True)
+        except (requests.ConnectionError, requests.Timeout,
+                requests.exceptions.ChunkedEncodingError) as ex:
             last = ex
             if attempt >= 3:
                 raise
+            time.sleep(min(30, 1.5 * 2 ** attempt) * (0.6 + 0.8 * random.random()))
+            continue
+        if r.status_code in RETRY_STATUS and attempt < 3:
+            last = requests.HTTPError(f"{r.status_code} {url}")
+            ra = _retry_after(r.headers.get("Retry-After"))
+            time.sleep(ra if ra is not None else
+                       min(30, 1.5 * 2 ** attempt) * (0.6 + 0.8 * random.random()))
+            continue
+        r.raise_for_status()  # 403/404等硬失败直接顺延下一链接
+        return extract(decode_html(r.content, r.headers.get("Content-Type", "")), title)
     raise last
+
+
+def atomic_write_json(path, obj, indent=None):
+    tmp = path.with_name(path.name + f".tmp{os.getpid()}")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=indent), encoding="utf-8")
+    os.replace(tmp, path)
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -106,10 +113,17 @@ def main():
     print(f"censored={len(censored)} with_body={have} target={args.target}+slack{args.slack} need={need}")
     if need <= 0:
         print("buffer full"); return
-    failed_recent = {x["u0"] for x in log if not x["ok"]}
-    queue = [e for e in censored if not has_body(e)
-             and (e["links"][0]["link"] if e.get("links") else "") not in failed_recent]
-    queue += [e for e in censored if not has_body(e) and e not in queue]
+    # 失败冷却（马维斯）：24h内失败的排尾，超24h恢复正常顺位，不永久垫底
+    now = time.time()
+    failed_recent = {x["u0"] for x in log if not x["ok"] and now - x.get("ts", 0) < 86400}
+    queue, tail, seen_ids = [], [], set()
+    for e in censored:
+        if has_body(e) or id(e) in seen_ids:
+            continue
+        seen_ids.add(id(e))
+        u0 = e["links"][0]["link"] if e.get("links") else ""
+        (tail if u0 in failed_recent else queue).append(e)
+    queue += tail
     # 头部串文强制重抓: 第一篇文章缓存正文以无关侧栏开头
     if censored and norm_link(censored[0]["links"][0]["link"]) not in extra:
         queue = [censored[0]] + [e for e in queue if e is not censored[0]]
@@ -129,7 +143,7 @@ def main():
                 paras = fetch(url, title)
                 chars = sum(len(p) for p in paras)
                 summary = (e.get("summary_zh") or e.get("summary") or "")
-                if valid_paras(title, paras) and chars > len(summary) * 1.2:
+                if valid_paras(title, paras) and chars >= 300 and (not summary or chars > len(summary) * 1.2):
                     got = {"title": title, "url": url, "source": l.get("source", ""),
                            "paragraphs": paras, "chars": chars}
                     break
@@ -143,10 +157,10 @@ def main():
         else:
             fail += 1
             print(f"FAIL {err} {title[:40]}")
-        log.append({"title": title, "u0": u0, "ok": bool(got), "err": err,
+        log.append({"ts": time.time(), "title": title, "u0": u0, "ok": bool(got), "err": err,
                     "chars": got["chars"] if got else 0})
-        extra_path.write_text(json.dumps(extra, ensure_ascii=False), encoding="utf-8")
-        log_path.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+        atomic_write_json(extra_path, extra)
+        atomic_write_json(log_path, log, indent=1)
         time.sleep(0.5)
     have2 = sum(1 for e in censored if has_body(e))
     print(f"done tried={tried} ok={ok} fail={fail} censored_with_body={have2}")
