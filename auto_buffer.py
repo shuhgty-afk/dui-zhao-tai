@@ -5,7 +5,7 @@
       -> GitHub API 推送变更文件 -> 公链实测第一条正文。失败跳过记日志不中断整轮。
 删旧增新: 已看完条目浏览器本机隐藏自动补位; 缓冲余量30条顶位, 本脚本顺位补新全文。
 定时: duizhaotai-buffer.timer 每天北京时间06:30一次(01:00-06:30休息窗后首点)。
-用法: python3 auto_buffer.py [--no-push]
+用法: ~/workspace/scripts/venv/bin/python auto_buffer.py [--no-push]
 """
 import hashlib, json, subprocess, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = "shuhgty-afk/dui-zhao-tai"
-CLIENT = Path("~/workspace/custom-connectors/custom.github-token/bin/github_api.py").expanduser()
+CLIENT = Path("~/workspace/custom-connectors/custom.github/bin/client.py").expanduser()
 LOG = HERE / "auto_buffer.log"
 PY = str(Path("~/workspace/scripts/venv/bin/python").expanduser())
 
@@ -32,10 +32,10 @@ def run(cmd, timeout=900):
 
 def gh(method, path, payload=None):
     tmp = HERE / ".gh_payload.json"
-    cmd = ["python3", str(CLIENT), method.upper(), path]
+    cmd = ["python3", str(CLIENT), method, path]
     if payload is not None:
         tmp.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
-        cmd += ["--body-file", str(tmp)]
+        cmd.append(str(tmp))
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
     if r.returncode != 0:
         raise RuntimeError(f"gh {method} {path}: {r.stderr[-300:]} {r.stdout[-300:]}")
