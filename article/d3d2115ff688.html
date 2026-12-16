@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</h1>
+<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p>过去这段时间，Vibe Coding 最流行的玩法是做网站、做应用、开发一些自己的小工具。</p>
+<p>从大模型的各种 3D 编程测试，到 Opus 5.5 生成的精美动态网页，我们也开始发现，代码能做的事情远不止开发软件。</p>
+<p>最近，我们发现了 Vibe Coding 一个更有意思的玩法，用代码做视频。不给 AI 任何图片和视频素材，也不让它直接调用视频生成模型，只给它一个创意，让它自己想办法用代码把这个创意变成一段视频。</p>
+<p>这段视频背后，用到的模型是商汤刚刚发布的多模态模型日日新 SenseNova 6.9 Flash。</p>
+<p>距离上一代模型发布仅一个月， 商汤这次把视觉创作的重点放在了三维空间和动态影像上 。</p>
+<p>根据 官方 信息，得益于理解生成统一架构的持续演进，SenseNova 6.9 Flash 能够更好地理解三维空间的结构、物体之间的相对位置，以及它们在不同视角下的动态变化。</p>
+<p>例如，给 AI 描述一座建筑，我们可以让它在 Blender 里搭建出完整的三维模型，也可以让摄影机在建筑中穿行，甚至亲自进入这个虚拟空间，自由探索其中的每一个角落。</p>
+<p>从生成一张好看的图片，到构建一个三维空间，再到用镜头讲述一个完整的故事，AI 能够参与的视觉创作环节越来越多了。</p>
+<p>SenseNova 6.9 Flash 还支持现在很火的代码生成视频（Code2Video）。进一步强化的交互设计能力，也给我们带来了不少新的玩法。</p>
+<p>根据评测显示，SenseNova 6.9 Flash 在多项基准测试中领先于参评的 1T 参数以内模型，在数据分析、办公和复杂工作流处理等方面，甚至可以比肩约 3T 参数规模的旗舰模型。</p>
+<p>我们提前拿到内测权限，重点体验了 SenseNova 6.9 Flash 用代码生成视频的能力，同时也准备了一些 3D 和交互设计的测试，看看这个 Flash 级别的模型，到底能把视觉创作玩出多少花样。</p>
+<p>写代码的 AI，也懂镜头语言了</p>
+<p>开头那段一滴水的视频，是利用了 SenseNova 6.9 Flash 最新的 Code2Video 功能。我们只需要输入自己的想法，或者一个简单的故事，模型就会自动安排好脚本、运镜等，自动调用对应的工具，来生成最终的视频。</p>
+<p>接着我们继续通过 SenseNova 6.9 Flash 的 Code2Video 功能，尝试制作了一部手摇发电手电筒的介绍短片。</p>
+<p>得益于 SenseNova 6.9 Flash 出色的 3D 能力，我们还能让 AI 用代码完成一次从二维到三维的转换，一座城市从一张平面的纸上拔地而起。也可以搭上一辆红色小火车，穿过春天的花田、夏天的海岸、秋天的树林和冬天的雪山。</p>
+<p>Code2Video 和我们熟悉的 AI 视频生成，其实是两条不太一样的技术路线。后者主要解决的是画面本身的生成问题，用代码制作动画，则更接近传统的计算机图形学创作。</p>
+<p>而且，代码本身也是可以修改的。如果我们对某个镜头不满意，可以单独调整摄影机的运动轨迹，或者让某一段动画持续得更久一些。</p>
+<p>这种可控性，在影视创作中也很有价值。 商汤旗下的 AI 视频创作平台 Seko 已经接入了 SenseNova 6.9 Flash ，其内测版 3D 导演台可以借助 Three.js，将剧本中的动作描述转化为三维白模动画。</p>
+<p>相当于我们可以先用代码把整场戏排练一遍，调整好人物走位、动作时序和镜头运动，再生成最终的写实视频。两种技术路线也可以在同一个创作工作流中配合使用。</p>
+<p>除了影视创作，用代码制作动画其实很适合一些需要精确呈现物体结构和运动过程的科普题材。</p>
+<p>就像这个模型生成的滑雪场，我们可以从不同的角度观察雪场全景，或是跟随缆车上行的角度，和山顶鸟瞰等，体验冬日滑雪。</p>
+<p>又或者是让它为一堂古诗文的语文课，制作一段古风的山中客栈视频。</p>
+<p>和开头一样采用了一镜到底的方式，摄影机从云端进入山水之间，穿过层层山峦、竹林和古桥，最终抵达一座隐藏在深山里的古代客栈。</p>
+<p>在这一轮 Code2Video 的体验中，我们比较喜欢 SenseNova 6.9 Flash 对不同美术风格的处理。从抽象艺术到中国传统的水墨山水画，模型都能用代码呈现出各自的视觉特点。</p>
+<p>三维能力也提供了足够大的创作空间，而模型对构图、色彩、镜头语言和叙事节奏的把控，则决定了这些场景能不能成为一段好看的视频。SenseNova 6.9 Flash 在这两方面都有着不错的表现。</p>
+<p>除了制作有趣的动画短片，产品演示、科普教学，甚至是自己的年度总结视频，都可以试试用这种方式来完成。</p>
+<p>如果说 Code2Video 是让我们欣赏 AI 创作的作品，交互设计则可以让我们真正参与到作品里面。</p>
+<p>例如我们先让它做了一个位于贵州的 FAST「中国天眼」射电望远镜。FAST 最有辨识度的地方，是它嵌在贵州喀斯特山谷里的巨大反射面，以及通过六座高塔和钢索悬吊在空中的馈源舱。</p>
+<p>SenseNova 6.9 Flash 一次性交付的版本，就把这些复杂的几何结构、不同的材质、机械联动，以及周围的喀斯特洼地地貌都渲染了出来。我们可以在这个交互式网页里自由地探索，了解 FAST 的结构细节。</p>
+<p>接着，我们又把测试对象换成了一辆行驶在香港街头的 3D 叮叮车。</p>
+<p>SenseNova 6.9 Flash 生成的交互式网页能让我们坐上叮叮车在香港的街头探索。</p>
+<p>此外，我们还尝试让 SenseNova 6.9 Flash 做了一个中文沉浸式滚动网页，名字叫《环湖见古｜太湖》。</p>
+<p>整个网页以「环湖行走」为主线，从太湖东岸的苏州平江水巷出发，沿着湖岸一路南下、西行、北上，依次经过多个景点。</p>
+<p>这个案例最有意思的地方，就是让「滚动页面」这件事本身，变成一次沿着太湖前进的旅行。我们每往下滚动一点，镜头就向前走一点，眼前的风景会随着滚动节奏依次进入画面。</p>
+<p>在制作交互设计内容上，SenseNova 6.9 Flash 比较厉害的地方，是能可以把内容、画面和用户的滚动行为组织成一次完整的浏览体验。</p>
+<p>一个 Flash 模型，开始干 Pro 的活</p>
+<p>前面这些视觉创作，其实也都在考验 SenseNova 6.9 Flash 的基础能力。我们用自然语言描述一个创作需求，AI 需要自己拆解任务、选择实现方式、编写代码、运行程序，再根据结果继续修改。</p>
+<p>这套能力放到日常办公中同样有用。尤其是在制作一些专业性比较强的演示材料时，AI 既要看懂我们提供的资料，还得想办法把里面的知识讲清楚。至于哪些内容适合用图表，哪些原理用一段动画来解释会更加直观，也可以交给模型来判断。</p>
+<p>例如，我们可以用 SenseNova 6.9 Flash 来制作动态海报，就像这张用笼热气腾腾的虾饺来祝贺中餐申遗成功。</p>
+<p>而在制作 PPT 时，我们在商汤小浣熊客户端使用 dynamic-motion-html 这个 skill，模型会调用小浣熊内置的生图和 Seko 做视频生成，让 AI 将页面排版、视觉设计和动态效果结合起来，制作一份具有连贯动效的演示文稿。</p>
+<p>这些内容涉及不同学科的专业知识，除了美术设计，模型还需要梳理信息之间的逻辑关系、安排阅读顺序，并将复杂的结构和数据转化为直观的画面。同样的一份内容，既可以用在课堂教学上，也可以嵌入网页、产品介绍和演示文稿中。</p>
+<p>更值得关注的是，前面这些案例，用到的都还是一个 Flash 级别的模型。当一个 Flash 模型也开始具备这些能力，我们就有了更多让 AI 进入工作流的机会。</p>
+<p>在模型能力提升的同时，商汤也在优化底层的训练和推理效率。</p>
+<p>目前，国产芯片已经参与 SenseNova 6.9 Flash 的训练，并承担线上推理任务。商汤针对摩尔线程 MTT S5000、寒武纪 MLU590、沐曦 C500 等国产芯片进行了专项适配，并采用 PD 分离的异构混推方案，进一步提高集群的吞吐量和算力利用率。</p>
+<p>最终，SenseNova 6.9 Flash 的 API 输入价格为 1 元/百万 Token，输出价格为 4 元/百万 Token，缓存命中的输入价格则只有 0.1 元/百万 Token。</p>
+<p>经过这一轮密集的测试，SenseNova 6.9 Flash 给我们留下比较深刻印象的，是它对整个作品的把控能力。</p>
+<p>从三维场景里的空间布局、光影和材质，到视频里的镜头运动、色彩搭配，再到网页里的动效和操作反馈，很多我们没有在 Prompt 里明确提出的设计细节，它也会主动考虑进去。</p>
+<p>尤其考虑到它是一个主打速度和性价比的 Flash 模型，能有这样的创作表现，确实挺难得的。</p>
+<p>随着模型能力的提升，我们开始 Vibe Everything，越来越多普通人也开始借助 AI 和代码来实现自己的创意。</p>
+<p>这种视觉创作，给编程模型提出了算法、软件工程之外的另一套评价标准。一个网页的代码没有报错，所有功能都能正常运行，但它依然可能是一个很难看的网站。一段动画里的所有元素都能按照预定的轨迹运动，但它也可能讲不好一个故事。</p>
+<p>这些问题很难通过代码的正确率来衡量，模型需要理解色彩、构图、空间关系，甚至知道什么时候应该让画面安静下来，给观众留一点时间。</p>
+<p>当 AI 开始构建三维空间，用动态影像讲述故事，审美也就有了比单张画面更丰富的内涵。</p>
+<p>从上个月 SenseNova 6.8 Flash ，到这次 6.9 Flash 进一步强化的三维建模、交互设计能力，我们看到商汤在视觉创作上的探索。</p>
+<p>视觉理解、空间构建和动态表达，这些能力可以共同服务于一个完整的创作过程。我们只需要有一个好的想法，就可以尝试用代码将它变成一座三维建筑、一段视频，或者一个可以与人交互的作品。</p>
+<p>AI 的视觉创作，正在从单一画面的生成，走向三维空间的构建和动态视觉叙事。</p>
+<p>目前，SenseNova 6.9 Flash 已经接入商汤小浣熊、Seko 等产品，并上架 SenseNova Token Plan，注册用户可以限时免费体验。</p>
+<p>*文章内视频可 点击链接 前往 APPSO 微信公众号播放*</p>
+<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1701221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片|https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>
