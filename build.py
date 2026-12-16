@@ -24,7 +24,7 @@ from urllib.parse import urlparse, parse_qsl, urlencode
 
 HERE = Path(__file__).resolve().parent
 DB = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(
-    "~/workspace/ts-spaces/mei-ri-xin-wen-kan-ban/app.db").expanduser()
+    "~/workspace/duizhaotai-site/app.db").expanduser()
 
 # 与 server/src/actions.ts 的 normLink 同口径：去跟踪参数/锚点/AMP/末尾斜杠，参数排序
 TRACKING = re.compile(
