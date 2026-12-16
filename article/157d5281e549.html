@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>人工智能热潮推动多国电脑价格创纪录上涨，相关涨幅创约十年来新高</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>人工智能热潮推动多国电脑价格创纪录上涨，相关涨幅创约十年来新高</h1>
+<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p>IT之家 12 月 14 日消息，据央视新闻总台环球资讯广播报道，人工智能数据中心对存储芯片的需求激增， 正推动电脑价格以有统计以来最快的速度上涨 。 英国《金融时报》分析数据显示，截至 11 月，美国电脑价格同比上涨 10.5％；截至 10 月，欧元区电脑价格同比上涨超过 13％，加拿大上涨 10.8％，英国上涨近 8％。尽管各个国家和地区统计机构对“电脑”的界定不尽相同， 但相关涨幅均创各自现行统计序列启动约十年来的新高 ，并达到当地整体通胀率的两倍以上。 报道提到，此轮存储芯片供应竞争的中心在韩国 —— 韩国拥有全球两大存储芯片制造商。韩国央行最新数据显示，截至 10 月，用于设备运行内存的 DRAM 芯片出口价格以美元计算同</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/482.htm" target="_blank" rel="noopener noreferrer">人工智能热潮推动多国电脑价格创纪录上涨，相关涨幅创约十年来新高</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="人工智能热潮推动多国电脑价格创纪录上涨，相关涨幅创约十年来新高|https://www.ithome.com/1/041/482.htm";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>
