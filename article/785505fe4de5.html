@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市</h1>
+<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p>IT之家 12 月 14 日消息，黑鲨外设官方今日宣布，为了更极致的听感与更稳定的游戏体验，决定将黑鲨凤鸣 BE32 电竞蓝牙耳机、黑鲨凤鸣头戴式游戏耳机 Ultra 延期上市。 官方表示，待产品上市时间确定后，将第一时间通过黑鲨官方账号公布。 IT之家注意到，这两款产品于 10 月 30 日在黑鲨 2026 年度秋季新品发布会上发布， 黑鲨凤鸣 BE32 电竞蓝牙耳机首发价 249 元 ， 黑鲨凤鸣头戴式游戏耳机 Ultra 首发价 479 元 。 凤鸣 BE32 蓝牙耳机电竞版自带 2.4G 接收器（支持 2.4G + 蓝牙双模连接），采用 10mm 镀钛振膜喇叭，提供混合式 ANC 主动降噪功能，降噪深度可达 -45dB。 黑</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/646.htm" target="_blank" rel="noopener noreferrer">黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市|https://www.ithome.com/1/041/646.htm";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>两部门：不断提升新时代全民国防教育的科学化、制度化、规范化水平</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</div></header>
+<main>
+<h1>两部门：不断提升新时代全民国防教育的科学化、制度化、规范化水平</h1>
+<div class="meta">2026-12-14 · 中新网、澎湃 · 两源报道</div>
+<p>近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》（以下简称《大纲》），中央宣传部、中央军委国防动员部负责人就《大纲》有关情况，回答了记者的提问。 问：请介绍一下修订《大纲》的背景和意义。 答： 全民国防教育是建设和巩固国防的基础，是社会主义精神文明建设的重要内容。党的十八大以来，以习近平同志为核心的党中央高度重视全民国防教育，将其作为一项战略任务来抓。习近平总书记围绕加强全民国防教育，发表一系列重要讲话、作出一系列重要指示批示。党的十八大、十九大明确要求加强全民国防教育，党的二十大进一步作出深化全民国防教育的战略部署。中共中央、国务院、中央军委印发《关于加强和改进新时代全民国防教育工作的意见》，全国人大常委</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>澎湃 2026-12-14 <a href="https://m.thepaper.cn/newsDetail_forward_34694505" target="_blank" rel="noopener noreferrer">两部门：不断提升新时代全民国防教育的科学化、制度化、规范化水平</a></li><li>中新网 2026-12-14 <a href="https://www.chinanews.com.cn/gn/2026/12-14/10748237.shtml" target="_blank" rel="noopener noreferrer">不断提升新时代全民国防教育的科学化、制度化、规范化水平——中央宣传部、中央军委国防动员部负责人就《新时代全民国防教育大纲》答记者问</a></li></ul></div>
+</main>
+<script>
+"use strict";
+var RK="两部门：不断提升新时代全民国防教育的科学化、制度化、规范化水平|https://m.thepaper.cn/newsDetail_forward_34694505";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+paint();
+rb.onclick=function(){
+ if(READ[RK])delete READ[RK];else READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ paint()};
+</script>
+</body>
+</html>
