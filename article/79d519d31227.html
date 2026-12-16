@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通">
 <title>海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。 据介绍，深算四号支持多层次的算力需求， 拓展了显存容量与显存带宽 ，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。依托海光 Hygon System Link（HSL）总线协议等互联技术，深算四号支持与海光 CPU 一致性互联，配合海光第二代 Scale-up 高速互连芯片，可支撑超节点产品设计方</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/745.htm" target="_blank" rel="noopener noreferrer">海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

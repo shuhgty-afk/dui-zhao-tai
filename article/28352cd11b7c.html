@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="特约评论员：鲍平山 “防民之口，甚于防川。川壅而溃，伤人必多。”一纸二审裁定落定，湖南株洲自媒体人尹建根，笔名笔耕，已然远赴阜阳监狱，开始两年三个月的刑期。这个常年为底层弱者执笔发声的写作者，从拒绝删帖那一刻起，命运便急转直下：跨省抓捕、久押看守所、一审定罪、二审维持，一篇替维权">
 <title>维权评论：笔底存公道，何罪之有？尹建根案留给法治的叩问</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>维权评论：笔底存公道，何罪之有？尹建根案留给法治的叩问</h1>
-<div class="meta">2026-11-02 · 维权网 · 单源未证实</div>
+<p class="meta">2026-11-02 · 维权网 · 单源未证实</p>
 <p>特约评论员：鲍平山 “防民之口，甚于防川。川壅而溃，伤人必多。”一纸二审裁定落定，湖南株洲自媒体人尹建根，笔名笔耕，已然远赴阜阳监狱，开始两年三个月的刑期。这个常年为底层弱者执笔发声的写作者，从拒绝删帖那一刻起，命运便急转直下：跨省抓捕、久押看守所、一审定罪、二审维持，一篇替维权群众陈情的文字，最终化作桎梏其身的枷锁。此案震荡人心，它叩问的，是一个不容回避的命题：民间仗义执言的监督，是否容不下一丝锋芒？ 尹建根落笔的源头，是安徽和县农妇陈德珍一桩积压经年的债务旧案。一桩陈年红砖货款纠纷，诉求多年悬而难决，当事人求助无门，才找到愿意替她整理材料、陈述委屈的尹建根。他运营公众号“笔耕下的阳光”，多年来所做之事，不过是承接普通人无处投递的</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>维权网 2026-11-02 <a href="https://www.blogger.com/feeds/751033951089627103/posts/default/3368144088501943210" target="_blank" rel="noopener noreferrer">维权评论：笔底存公道，何罪之有？尹建根案留给法治的叩问</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

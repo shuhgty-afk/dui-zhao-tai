@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月12日 12:41 来源： 第1眼TV-华龙网">
 <title>护航“双十二”！川渝联合曝光10起网络交易违法案件</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>护航“双十二”！川渝联合曝光10起网络交易违法案件</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月12日 12:41 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网（任璐瑶）12月12日，正值“双十二”网络集中促销高峰，重庆市市场监督管理局、四川省市场监督管理局联合公布10起川渝两地查处的网络交易违法典型案件，为“双十二”线上消费划出法律红线。</p>
 <p>本次公布的案件涉及直播营销人员身份信息未核验、网络销售侵权假冒商品、直播带货虚假宣传、网络交易平台未履行核验登记义务、直播营销价格欺诈等违法行为。旨在以案释法、以案示警，督促网络交易经营者在集中促销期间严守法律底线、依法合规经营；同时提醒广大消费者理性消费，增强风险防范意识，依法维护自身合法权益。</p>
@@ -69,6 +71,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>2026年3月，经综合裁量，成都市市场监督管理局依据《中华人民共和国价格法》《中华人民共和国反不正当竞争法》《中华人民共和国电子商务法》《价格违法行为行政处罚规定》等相关规定，依法责令当事人改正违法行为，并作出警告和罚款10万元的行政处罚。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581293612774985728.html" target="_blank" rel="noopener noreferrer">护航“双十二”！川渝联合曝光10起网络交易违法案件</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -82,10 +85,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

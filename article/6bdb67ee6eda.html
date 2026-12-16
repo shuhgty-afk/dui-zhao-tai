@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="CDT编辑注： 2026年12月8日，长期关注中国基层劳动者生存处境及劳工权益的独立媒体“工劳小报”宣布正式停刊。读者可前往 工劳小报官网 查看往期内容，或 点击这里 查阅中国数字时代收录的文章。工劳小报简介：“工劳”这个名字是工人和劳动的简称，同时也是“功劳”的谐音。我们想透过">
 <title>【重温】工劳小报｜2025劳动事件回顾：容易受伤的身体、修不好的劳动风险与压抑中的反抗</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【重温】工劳小报｜2025劳动事件回顾：容易受伤的身体、修不好的劳动风险与压抑中的反抗</h1>
-<div class="meta">2026-12-13 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-12-13 · 中国数字时代 · 单源未证实</p>
 <p>CDT编辑注： 2026年12月8日，长期关注中国基层劳动者生存处境及劳工权益的独立媒体“工劳小报”宣布正式停刊。读者可前往 工劳小报官网 查看往期内容，或 点击这里 查阅中国数字时代收录的文章。工劳小报简介：“工劳”这个名字是工人和劳动的简称，同时也是“功劳”的谐音。我们想透过“工劳”这个词来强调基层劳动者在维持中国社会运转中的贡献。但同时，工人也是社会不公的最大受剥削者，长期处于失语、不可见的无力处境。我们反对此种现状，希望提升劳动者的能见度，让我们彼此能看见、理解社会不同劳动者的处境，並期盼不同职业的、不同性别的、不同民族的劳动者能达成真正的团结。</p>
 <p>在工地、车间、马路和屏幕前，劳动者不断受伤、死去。爆炸、坠落、洪水、夜班、猝死，一次次被登记为工伤、工亡，像沉积物一样堆叠在这片由劳动支撑起来的土地上。它们往往被统称为“事故”，仿佛只是运气不好，仿佛只要避开那一次，就能全身而退。</p>
 <p>但现实并不平均。并不是所有劳动者，在工作中面对的是同样的风险。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>今年8月1日，新调整后的《职业病分类和目录》开始正式实施，其由原10大类132种职业病调整为12大类135种职业病（包括4项开放性条款）（ 来源 ）。目录新增2个职业病类别，分别为职业性肌肉骨骼疾病、职业性精神和行为障碍。每个类别中分别新增1种职业病。其中，前者新增腕管综合征（限于长时间腕部重复作业或用力作业的制造业工人），后者新增创伤后应激障碍（限于参与突发事件处置的人民警察、医疗卫生人员、消防救援等应急救援人员）（ 来源 ）。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-12-13 <a href="https://chinadigitaltimes.net/chinese/734948.html" target="_blank" rel="noopener noreferrer">【重温】工劳小报｜2025劳动事件回顾：容易受伤的身体、修不好的劳动风险与压抑中的反抗</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

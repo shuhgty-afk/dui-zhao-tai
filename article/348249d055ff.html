@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="追踪丨37岁工程师猝死认定工伤被拒，家属称其“隐形加班”，已提起行政诉讼 #工伤认定 张亮工作量增加，9至11月每月休息不超过3天，仅有的休息日也需在住处远程办公。事发当日虽为周六，公司要求其随叫随到、随时待岗。其妻申请工伤认定被拒，相关部门认为其死亡不符合工伤认定情形，家属已提">
 <title>追踪丨37岁工程师猝死认定工伤被拒，家属称其“隐形加班”，已提起行政诉讼</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>追踪丨37岁工程师猝死认定工伤被拒，家属称其“隐形加班”，已提起行政诉讼</h1>
-<div class="meta">2026-12-03 · 工劳网 · 单源未证实</div>
+<p class="meta">2026-12-03 · 工劳网 · 单源未证实</p>
 <p>追踪丨37岁工程师猝死认定工伤被拒，家属称其“隐形加班”，已提起行政诉讼 #工伤认定 张亮工作量增加，9至11月每月休息不超过3天，仅有的休息日也需在住处远程办公。事发当日虽为周六，公司要求其随叫随到、随时待岗。其妻申请工伤认定被拒，相关部门认为其死亡不符合工伤认定情形，家属已提起行政诉讼。（来自 腾讯网-界面新闻 26/12/03） 阅读全文 原链接 备份1</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>工劳网 2026-12-03 <a href="https://search.laborinfocn2.com/articles/113305" target="_blank" rel="noopener noreferrer">追踪丨37岁工程师猝死认定工伤被拒，家属称其“隐形加班”，已提起行政诉讼</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国ESG30人论坛 （简称ESG30）由财新智库发起，是国内首家成立并深具影响力的ESG专业交流平台和智库网络，旨在从 政策建言、学术研究、行业实践 和 国际交流 四个方面，推动中国ESG发展，助力中国经济高质量增长。 致力于探索ESG之于企业和经济社会发展的内在价值和实践路径">
 <title>推广 | 请查收高质量发展的ESG30解决方案</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>推广 | 请查收高质量发展的ESG30解决方案</h1>
-<div class="meta">2026-12-14 · 财新微信 · 单源未证实</div>
+<p class="meta">2026-12-14 · 财新微信 · 单源未证实</p>
 <p>中国ESG30人论坛 （简称ESG30）由财新智库发起，是国内首家成立并深具影响力的ESG专业交流平台和智库网络，旨在从 政策建言、学术研究、行业实践 和 国际交流 四个方面，推动中国ESG发展，助力中国经济高质量增长。 致力于探索ESG之于企业和经济社会发展的内在价值和实践路径，ESG30创新性提出 ESG2.0倡议 ，旨在为利益相关者经济转型提供思想理念、学术模型、行动框架和实践工具。 ▲ 点击了解详情 面向未来，ESG30将秉持一贯的专业水准，依托全方位、体系化、国际化的平台建设、内容能力和传播禀赋，以生态合力，推动中国ESG基础设施建设和生态繁荣发展，积极探索ESG助力高质量增长的有效路径。 ESG资讯速递 ESG30重点项</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>财新微信 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%B4%A2%E6%96%B0%E7%BD%91+%E6%8E%A8%E5%B9%BF%20%7C%20%E8%AF%B7%E6%9F%A5%E6%94%B6%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E7%9A%84ESG30%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88" target="_blank" rel="noopener noreferrer">推广 | 请查收高质量发展的ESG30解决方案</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据东莞阳光热线问政平台公开帖文，广东省东莞市石龙镇立港医疗器材有限公司员工反映，入职签订劳动合同后，公司将全部合同文本统一收回保管，不向员工交付原件，多次索要仍未提供。首次投诉于 2026 年 11 月 14 日发出，石龙人社分局回复称经协调、公司将通知有需要的员工到管理部领取合">
 <title>东莞石龙：立港医疗器材员工再投诉索取劳动合同无果，公司被指统一收走全体员工合同原件</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>东莞石龙：立港医疗器材员工再投诉索取劳动合同无果，公司被指统一收走全体员工合同原件</h1>
-<div class="meta">2026-11-23 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-23 · 明证中国 · 单源未证实</p>
 <p>据东莞阳光热线问政平台公开帖文，广东省东莞市石龙镇立港医疗器材有限公司员工反映，入职签订劳动合同后，公司将全部合同文本统一收回保管，不向员工交付原件，多次索要仍未提供。首次投诉于 2026 年 11 月 14 日发出，石龙人社分局回复称经协调、公司将通知有需要的员工到管理部领取合同原件，并称继续跟进；2026 年 11 月 22 日 18:31，该员工再次发帖称签约后索取本人劳动合同仍未拿到，新帖状态为已受理，等待官方回复。涉及人数不明，未查到实际签收记录。本记录定性为持续核实。[1][2]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-23 <a href="https://www.chinarightsrecord.org/article/dongguan-shilong-ligang-contract-withheld-2026" target="_blank" rel="noopener noreferrer">东莞石龙：立港医疗器材员工再投诉索取劳动合同无果，公司被指统一收走全体员工合同原件</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

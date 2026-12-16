@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="人生在世，有两样关键东西，都不是天生的，一是专业知识，二是人生阅历。这两样东西，都是要通过学习，通过亲身经历，才能学到手，一个人不管天生多聪明，如果不去学，不去经历，用聪明弥补不了专业知识的不足，更弥补不了人生阅历的欠缺。">
 <title>至暗时刻，如何躺平？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>至暗时刻，如何躺平？</h1>
-<div class="meta">2026-12-08 · 徒步的骑手、民生观察 · 两源报道</div>
+<p class="meta">2026-12-08 · 徒步的骑手、民生观察 · 两源报道</p>
 <p>人生在世，有两样关键东西，都不是天生的，一是专业知识，二是人生阅历。这两样东西，都是要通过学习，通过亲身经历，才能学到手，一个人不管天生多聪明，如果不去学，不去经历，用聪明弥补不了专业知识的不足，更弥补不了人生阅历的欠缺。</p>
 <p>庄子有句话，说“人生也有涯，知也无涯”，人生是有限的，大部分人活不过百岁，但知识是无限的，再勤奋，再虚心的人，也只能学到冰山一角，何况很多人既不勤奋，也不虚心。</p>
 <p>很多人离开学校，就停止了学习，活到退休，认知还停留在学生时代。很多人从小学就被家长、老师逼着做题、背答案，童年、少年就开始厌学，上大学除了很窄的专业技能，什么也没学到，因为对知识、对世界，甚至连对自己，都已经没了好奇心。</p>
@@ -48,6 +50,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>“该变的都没变”，这是它停滞的一面。但跟历史上停滞的帝国不一样，它还有另一面，就是“不该变的都变了”，维系道德人伦、礼义廉耻的传统规范，都被打碎了。社会处于失序状态，大部分人随波逐流，很多不愿随波逐流的人感到迷茫。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>徒步的骑手 2026-12-08 <a href="https://caminodetexas.substack.com/p/aa4" target="_blank" rel="noopener noreferrer">至暗时刻，如何躺平？</a></li><li>民生观察 2026-12-07 <a href="https://www.msguancha.com/a/lanmu2/2026/1207/26099.html" target="_blank" rel="noopener noreferrer">是AI产业，还是中共极权的至暗时刻？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -61,10 +64,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元， 涨幅达到 50% ">
 <title>内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元， 涨幅达到 50% 。 Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美元和 7500 美元对应的都是 128GB 配置。 像 HyperAccel 这样的企业体量较小，在与上游供应商的谈判中处于较不利位置，更难以应对存储器“超级周期”带来的 DRAM 成本上升。即使 Be</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/679.htm" target="_blank" rel="noopener noreferrer">内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026 年 11 月 22 日，河南郑州中牟县，郑州圣安德鲁斯高尔夫俱乐部的球童连续第二天聚集在门外讨薪，希望在球场关停拆除前拿到被长期拖欠的工资，俱乐部方面只答复“等到 12 月 31 日”。据当事人反映，俱乐部拖欠工资长达四年半，每名员工被欠三四万元至十几万元不等，关停后未">
 <title>郑州圣安德鲁斯高尔夫球场被拆除：球童讨要四年半欠薪无果，俱乐部只说“等到12月31日”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>郑州圣安德鲁斯高尔夫球场被拆除：球童讨要四年半欠薪无果，俱乐部只说“等到12月31日”</h1>
-<div class="meta">2026-11-24 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-24 · 明证中国 · 单源未证实</p>
 <p>2026 年 11 月 22 日，河南郑州中牟县，郑州圣安德鲁斯高尔夫俱乐部的球童连续第二天聚集在门外讨薪，希望在球场关停拆除前拿到被长期拖欠的工资，俱乐部方面只答复“等到 12 月 31 日”。据当事人反映，俱乐部拖欠工资长达四年半，每名员工被欠三四万元至十几万元不等，关停后未提供任何经济补偿。11 月 23 日，因被列入高尔夫球场清理整治“取缔类”名单，该球场已被拆除。郑州市及中牟县有关部门在实施清理整治过程中是否同步调查了企业欠薪情况、是否督促经营者结清工资，截至发稿未见公开回应。本记录定性为持续核实。[1][2]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-24 <a href="https://www.chinarightsrecord.org/article/zhengzhou-golf-caddies-wage-arrears-demolition-2026" target="_blank" rel="noopener noreferrer">郑州圣安德鲁斯高尔夫球场被拆除：球童讨要四年半欠薪无果，俱乐部只说“等到12月31日”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

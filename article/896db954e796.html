@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，据游戏媒体 EuroGamer 今天报道，卡普空制作人 大山直人最近表示，《识质存在》在开发过程中并不算顺利，早期玩家反馈最多的是“游戏不怎么好玩”。 大山直人透露，他们在最早的玩家测试中，收到的反馈大多集中于“不好玩”，就连他们自家内部的 QA">
 <title>从早期反馈“不好玩”到销量突破 270 万份，卡普空《识质存在》制作人回顾游戏开发历程</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>从早期反馈“不好玩”到销量突破 270 万份，卡普空《识质存在》制作人回顾游戏开发历程</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，据游戏媒体 EuroGamer 今天报道，卡普空制作人 大山直人最近表示，《识质存在》在开发过程中并不算顺利，早期玩家反馈最多的是“游戏不怎么好玩”。 大山直人透露，他们在最早的玩家测试中，收到的反馈大多集中于“不好玩”，就连他们自家内部的 QA 部门，都觉得游戏不好玩，还说了很多不客气的话。 IT之家了解到， 《识质存在》最初公布于 2020 年 6 月 ，原计划 2022 年发售，后来延期至 2023 年。到了 2023 年后期，本作再次宣布延期，最后才在 2026 年 4 月 17 日正式发售。 将玩家反馈转化为切实可行的改进方案需要时间，大山直人解释称：“面对‘不好玩’‘太难了’这样的评价，</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/775.htm" target="_blank" rel="noopener noreferrer">从早期反馈“不好玩”到销量突破 270 万份，卡普空《识质存在》制作人回顾游戏开发历程</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

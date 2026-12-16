@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="过去一周，有些事情被全世界看见，有些事情正在被努力抹去。中美元首握手的画面登上了所有头条，而在国内，一个被解救的女人再次失去了消息，一个帮别人转发微博的人被判了四年。被看见的和被遮蔽的，构成了我们这一期试图记录的两面。">
 <title>水瓶周报：习近平访美结束，场面盛大，各取所需；美华回家近一月，安置追责仍未明；英国成立“打击厌女”工作组，成效待检视；因转发讨薪微博，兰州农民工景树仁被判刑4年；北京无人机管制再升级，禁飞区覆盖周边省</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>水瓶周报：习近平访美结束，场面盛大，各取所需；美华回家近一月，安置追责仍未明；英国成立“打击厌女”工作组，成效待检视；因转发讨薪微博，兰州农民工景树仁被判刑4年；北京无人机管制再升级，禁飞区覆盖周边省</h1>
-<div class="meta">2026-09-28 · 水瓶纪元 · 单源未证实</div>
+<p class="meta">2026-09-28 · 水瓶纪元 · 单源未证实</p>
 <p>过去一周，有些事情被全世界看见，有些事情正在被努力抹去。中美元首握手的画面登上了所有头条，而在国内，一个被解救的女人再次失去了消息，一个帮别人转发微博的人被判了四年。被看见的和被遮蔽的，构成了我们这一期试图记录的两面。</p>
 <p>习近平访美结束，场面盛大，各取所需</p>
 <p>“在某种程度上，继续展开对话，就是此次访问的最佳成果。”——美国驻华大使庞德伟 （David Perdue）</p>
@@ -106,6 +108,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>我们会根据简历和作品进行了解，并与合适的申请者进一步沟通。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>水瓶纪元 2026-09-28 <a href="https://aquarianhq.substack.com/p/092026-newsletter-05" target="_blank" rel="noopener noreferrer">水瓶周报：习近平访美结束，场面盛大，各取所需；美华回家近一月，安置追责仍未明；英国成立“打击厌女”工作组，成效待检视；因转发讨薪微博，兰州农民工景树仁被判刑4年；北京无人机管制再升级，禁飞区覆盖周边省</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -119,10 +122,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

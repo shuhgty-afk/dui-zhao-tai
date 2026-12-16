@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="俄罗斯国防部14日宣布，从12月24日至2027年1月8日，将在特别军事行动的整条交火线上停火3次，每次持续2天。如乌克兰破坏停火，俄方将对等回应。 俄国防部当天通过社交媒体发布消息说，特别军事行动区域内的俄联合部队集群指挥部已下达命令，自莫斯科时间12月24日零时1分至12月2">
 <title>俄国防部宣布岁末年初俄乌交火线停火3次</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>俄国防部宣布岁末年初俄乌交火线停火3次</h1>
-<div class="meta">2026-12-14 · 澎湃 · 单源未证实</div>
+<p class="meta">2026-12-14 · 澎湃 · 单源未证实</p>
 <p>俄罗斯国防部14日宣布，从12月24日至2027年1月8日，将在特别军事行动的整条交火线上停火3次，每次持续2天。如乌克兰破坏停火，俄方将对等回应。 俄国防部当天通过社交媒体发布消息说，特别军事行动区域内的俄联合部队集群指挥部已下达命令，自莫斯科时间12月24日零时1分至12月26日零时1分、12月31日零时1分至2027年1月2日零时1分、2027年1月6日零时1分至1月8日零时1分，在特别军事行动的整条交火线上实施停火。在上述时段内，俄军炮兵、导弹兵、航空兵、各类远程高精度打击武器和无人机，将全面停止打击乌克兰全境。 俄国防部还表示，如果乌克兰武装力量在特别军事行动区域内破坏停火，或试图攻击俄境内居民区与设施，俄武装力量将予以对</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>澎湃 2026-12-14 <a href="https://m.thepaper.cn/newsDetail_forward_34698258" target="_blank" rel="noopener noreferrer">俄国防部宣布岁末年初俄乌交火线停火3次</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

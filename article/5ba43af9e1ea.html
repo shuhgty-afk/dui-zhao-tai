@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月14日，海淀区第十八届人民代表大会第一次会议开幕。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉， 该区正在谋划占地近80公顷的海淀公园西园（六郎庄公园二期），恢复稻田、御道、六郎庄风貌及马场南水系等历史景观。">
 <title>三山五园地区添新景！海淀公园将建西园，复原六郎庄水乡田园</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>三山五园地区添新景！海淀公园将建西园，复原六郎庄水乡田园</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>12月14日，海淀区第十八届人民代表大会第一次会议开幕。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉， 该区正在谋划占地近80公顷的海淀公园西园（六郎庄公园二期），恢复稻田、御道、六郎庄风貌及马场南水系等历史景观。</p>
 <p>海淀公园西园位于海淀镇核心区域，毗邻颐和园、海淀公园等特色公园，用地面积约76.96公顷，其中水域面积约13.67公顷、绿化用地面积约49.59公顷、景观稻田面积约5.17公顷。 作为三山五园重要节点，海淀公园西园将联动海淀公园、六郎庄公园，依托御道串联、历史节点织补，补齐田园休闲与文化体验功能。 依据北京城市总体规划及三山五园保护规划，该公园重点复原稻田、御道、六郎庄风貌及马场南水系，贯通区域水脉， 构建“山‑水‑田‑林”空间格局，打造服务市民及周边办公群体的近郊游憩片区。</p>
 <p>公园建设过程中将恢复颐和园东宫门至畅春园的御道骨架，建设一条长度约1042米的御道， 采用大树点植搭配草坪的布局形式，保证景观视线通透舒展。上层乔木选用垂柳、国槐，点缀马褂木、银杏等，下层以丹麦草地被打底，局部节点丰富假龙头、紫菀、白菀等宿根花卉，形成绿植层次清爽、四季有景的效果。公园还将分区塑造特色风貌，并结合主题特色，差异化配置植物，打造季相分明、意境各异的景观风貌。柳浪村舍区域，将复现“郊野田园、稻田抱拥、溪流环绕”的特色景观风貌，同时依托开阔平整的基底条件，结合场地文保、历史文化特色， 规划三大特色景观节点，分别为古庙楸影、花鸟香圃、清涟花园。 田园稻浪区域，将复现京西稻田、荷花塘的田园风光，并结合“火鳞片儿”历史要素，打造“火鳞稻浪”主题节点，再现六郎庄的农耕和民俗特色。该区域规模化成片栽植水稻及荷花，并推行水稻、油菜轮作种植模式。</p>
@@ -48,6 +50,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>以“人”为本，构建普惠活力公园体系，将不断完善全域公园游憩体系和全龄友好的服务体系，重点推进老旧公园“一园一策”更新改造 ，融入体育、文化、消费元素，丰富“公园+”场景，不断激发公园活力，让公园不仅是可观赏的亮丽风景，更是可复合利用的多元空间。（北京日报社原创新闻作品）</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fe331e4b039a8e2f4cd35" target="_blank" rel="noopener noreferrer">三山五园地区添新景！海淀公园将建西园，复原六郎庄水乡田园</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -61,10 +64,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月13日 21:23 来源： 第1眼TV-华龙网">
 <title>未来三天最低温降至-3℃以下 重庆发布最新低温健康风险提示</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>未来三天最低温降至-3℃以下 重庆发布最新低温健康风险提示</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月13日 21:23 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 唐雨）12月13日，重庆市疾病预防控制局、重庆市气象局联合发布低温健康风险提示称，受北方冷空气和西南暖湿气流共同影响，14日—16日我市有一次明显的降温降雨（雪）天气过程。</p>
 <p>其中，中东部海拔600米以上山区有雨夹雪或小到中雪；最强降雪时段为14日夜间至15日夜间，海拔600米以上局地大到暴雪，最低气温将降至-3℃以下，部分路段将有道路结冰，气温将刷新2026年下半年以来最低纪录。请公众密切关注最新天气预报和预警信息，合理调整出行规划，备好防寒物资和常用药品。</p>
@@ -50,6 +52,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>合理安排作业时间，尽量避开低温高峰时段，避免长时间暴露于寒风中，夜间作业确保照明充足。穿戴防寒、防水、防滑工作服及鞋具，配备必要的便携式取暖物品；熟悉周边救援资源，保持通讯畅通。掌握冻伤早期识别与处置知识。发生冻伤时，应用37℃-40℃温水缓慢复温，切勿直接用火烤、热水浸泡或用力搓擦。出现身体不适，应立即停止作业，进入温暖场所，必要时及时就医。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581784587989422080.html" target="_blank" rel="noopener noreferrer">未来三天最低温降至-3℃以下 重庆发布最新低温健康风险提示</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -63,10 +66,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

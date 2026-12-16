@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="全国，2026年11月。刘德华主演、邱礼涛执导的武汉抗疫题材电影《白衣逆行者》拍摄完成后积压约六年，2026年10月17日宣布定档11月6日；上映前夕票务平台购票入口消失、院线无正式排片、豆瓣档期改为“2027（未定）”，影片官方账号停更…">
 <title>刘德华主演《白衣逆行者》上映前夕撤档</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>刘德华主演《白衣逆行者》上映前夕撤档</h1>
-<div class="meta">2026-11-08 · 404抢救队 · 单源未证实</div>
+<p class="meta">2026-11-08 · 404抢救队 · 单源未证实</p>
 <p>全国，2026年11月。刘德华主演、邱礼涛执导的武汉抗疫题材电影《白衣逆行者》拍摄完成后积压约六年，2026年10月17日宣布定档11月6日；上映前夕票务平台购票入口消失、院线无正式排片、豆瓣档期改为“2027（未定）”，影片官方账号停更…</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>404抢救队 2026-11-08 <a href="https://www.404rescue.org/e/cn-2026-11-baiyi-nixingzhe" target="_blank" rel="noopener noreferrer">刘德华主演《白衣逆行者》上映前夕撤档</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

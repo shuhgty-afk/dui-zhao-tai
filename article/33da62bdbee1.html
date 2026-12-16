@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="作者 | 硅谷Tech news，编辑 | 林深">
 <title>AI编程赛道，正在向头部集中</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>AI编程赛道，正在向头部集中</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>作者 | 硅谷Tech news，编辑 | 林深</p>
 <p>&amp;ldquo;我们做出了一个艰难的决定，Anything将转向新的方向，不再是一个AI应用构建工具&amp;rdquo;。此前盛极一时的AI应用生成平台Anything就此宣布关闭。</p>
 <p>去年8月7日，Anything上线，与GPT-5同一天。公司在后来的一篇融资公告中用&amp;ldquo;Goes viral&amp;rdquo;形容那波传播，据媒体报道，上线72小时内平台获得约320万次浏览、3万名新注册用户，两周注册用户超过70万，公司称年化收入达到200万美元。它当时提供的服务在同类产品中少见，把前端、后端、数据库、支付、登录、托管和一键提交应用商店打包进一套系统，不依赖Supabase这类第三方后端，用户描述需求就能生成可以直接上线的移动和网页应用。</p>
@@ -96,6 +98,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8240108.html" target="_blank" rel="noopener noreferrer">AI编程赛道，正在向头部集中</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -109,10 +112,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

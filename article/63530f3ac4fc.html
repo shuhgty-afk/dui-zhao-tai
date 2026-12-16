@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>为生存而奔跑的外卖员，距离“体面劳动”还有多远？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>为生存而奔跑的外卖员，距离“体面劳动”还有多远？</h1>
-<div class="meta">2026-06-24 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-06-24 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>今年4月，中国《三联生活周刊》旗下的“三联生活实验室”推出 纪录短片《2026中国外卖员生存报告》 ，采访了穿梭于北京大街小巷的多名外卖员，记录当下这一群体的生存境况。随后，《生存报告》被勒令全网下架。</p>
 <p>外卖员是中国城市中再常见不过的群体——是什么让这样一个劳动群体的生活记录，在中国也变成了禁忌？6月12日，国际劳工组织通过了 全球首部有关平台经济体面劳动的公约 ，中国代表团投下了赞成票。在缺乏劳工对话机制的中国，这对中国外卖员的生存状况，会产生正面影响吗？</p>
@@ -106,6 +108,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-06-24 <a href="https://chinaunofficialarchives.substack.com/p/scbg" target="_blank" rel="noopener noreferrer">为生存而奔跑的外卖员，距离“体面劳动”还有多远？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -119,10 +122,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

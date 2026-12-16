@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据“昨天”项目 2026 年 11 月 26 日刊登的死者家属投稿，安徽省芜湖市翰隆纸业一名 47 岁员工 11 月 18 日凌晨 2 时在厂内猝死，此前长期每天上 12 小时以上夜班；家属称，事发至今工厂以“没钱”为由拒绝处理赔偿，并以死者有饮酒习惯为由拒绝认定工亡，遗体仍停放">
 <title>芜湖翰隆纸业员工长期上12小时夜班后凌晨猝死，家属称工厂以“没钱”、饮酒习惯为由拒绝赔偿</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>芜湖翰隆纸业员工长期上12小时夜班后凌晨猝死，家属称工厂以“没钱”、饮酒习惯为由拒绝赔偿</h1>
-<div class="meta">2026-11-27 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-27 · 明证中国 · 单源未证实</p>
 <p>据“昨天”项目 2026 年 11 月 26 日刊登的死者家属投稿，安徽省芜湖市翰隆纸业一名 47 岁员工 11 月 18 日凌晨 2 时在厂内猝死，此前长期每天上 12 小时以上夜班；家属称，事发至今工厂以“没钱”为由拒绝处理赔偿，并以死者有饮酒习惯为由拒绝认定工亡，遗体仍停放在殡仪馆。家属投稿附现场视频，显示家属手举“还我爸爸命来！！”横幅、抬着花圈在厂门外讨说法。本记录定性为持续核实。[1][2]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-27 <a href="https://www.chinarightsrecord.org/article/wuhu-hanlong-paper-worker-death-2026" target="_blank" rel="noopener noreferrer">芜湖翰隆纸业员工长期上12小时夜班后凌晨猝死，家属称工厂以“没钱”、饮酒习惯为由拒绝赔偿</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

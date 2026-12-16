@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中新网北京12月14日电 (记者 吕少威)北京市顺义区经营者吴女士近日仅用1天时间就走完了开办超市的全部审批流程，拿到了经营所需的全部资质。这是北京市深化开办超市、便利店“一件事”改革落地的首个案例。为充分发挥“高效办成一件事”牵引作用，持续优化政务服务，北京进一步深化开办超市、">
 <title>北京深化开办超市、便利店“一件事”改革 办结时限缩短近八成</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>北京深化开办超市、便利店“一件事”改革 办结时限缩短近八成</h1>
-<div class="meta">2026-12-14 · 中新网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中新网 · 单源未证实</p>
 <p>中新网北京12月14日电 (记者 吕少威)北京市顺义区经营者吴女士近日仅用1天时间就走完了开办超市的全部审批流程，拿到了经营所需的全部资质。这是北京市深化开办超市、便利店“一件事”改革落地的首个案例。为充分发挥“高效办成一件事”牵引作用，持续优化政务服务，北京进一步深化开办超市、便利店集成服务，推动经营主体开办从“多部门来回跑”向“一件事高效办”转变，持续擦亮“北京服务”品牌。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748263.shtml" target="_blank" rel="noopener noreferrer">北京深化开办超市、便利店“一件事”改革 办结时限缩短近八成</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

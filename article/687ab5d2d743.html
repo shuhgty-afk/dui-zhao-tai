@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="这周不少新闻令人悲痛。在福建一段起火的隧道里，一辆大巴上26名乘客未能及时逃离，不幸丧生，其中不少是返乡女工。在纽约地铁站台，一名下班回家的华人厨师被几个少年殴打，昏迷九天去世。还有令人发指的蔡天凤遭残杀案，虽然三名凶手被判终身监禁，但他们展现出的人性之恶，令人愤懑难平。">
 <title>水瓶周报｜福建高速隧道起火26人遇难；42岁华人厨师在纽约地铁遭未成年人殴打致死；黄仁勋国会作证被批“记忆障碍”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>水瓶周报｜福建高速隧道起火26人遇难；42岁华人厨师在纽约地铁遭未成年人殴打致死；黄仁勋国会作证被批“记忆障碍”</h1>
-<div class="meta">2026-12-07 · 中国数字时代·404文库、水瓶纪元、自由亚洲电台 · 多源一致报道</div>
+<p class="meta">2026-12-07 · 中国数字时代·404文库、水瓶纪元、自由亚洲电台 · 多源一致报道</p>
 <p>这周不少新闻令人悲痛。在福建一段起火的隧道里，一辆大巴上26名乘客未能及时逃离，不幸丧生，其中不少是返乡女工。在纽约地铁站台，一名下班回家的华人厨师被几个少年殴打，昏迷九天去世。还有令人发指的蔡天凤遭残杀案，虽然三名凶手被判终身监禁，但他们展现出的人性之恶，令人愤懑难平。</p>
 <p>黄仁勋国会作证，首度公开承认搭载英伟达芯片电脑走私到中国</p>
 <p>“我再问你，有一位比你小20岁、美貌的中国女商人，正在斥资数十亿美元购买英伟达的芯片和技术……她运营着主要客户是中国军工企业的数据中心，而她还想和你上床。这难道没让你觉得有什么不对劲吗？”——共和党参议员肯尼迪（John Kennedy）质问黄仁勋</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>然而，特朗普政府并未选择在委内瑞拉恢复民主制度，而是绕开反对派、与出手镇压反对派而被美、加和欧盟制裁的石油部长罗德里格斯领导的临时政府合作。军事行动当天，特朗普就公开质疑马查多能否领导委内瑞拉，称她在国内缺乏支持——尽管 民调 显示，67%的受访者希望马查多出任总统，远超罗德里格斯的25%。不过两国关系逐渐转向务实合作。今年1月，两国启动新的石油销售安排，美方经手出售委内瑞拉原油。2月，美国进一步放宽对委石油制裁，扩大能源合作。3月，两国恢复外交关系。4月，美国解除了对罗德里格斯个人的制裁。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>水瓶纪元 2026-12-07 <a href="https://aquarianhq.substack.com/p/122026-newsletter-01" target="_blank" rel="noopener noreferrer">水瓶周报｜福建高速隧道起火26人遇难；42岁华人厨师在纽约地铁遭未成年人殴打致死；黄仁勋国会作证被批“记忆障碍”</a></li><li>中国数字时代·404文库 2026-12-07 <a href="https://chinadigitaltimes.net/chinese/734709.html" target="_blank" rel="noopener noreferrer">【404文库】常识和洞见｜隧道火灾，谁锁住了绝境逃生的勇气？答案不是司机</a></li><li>自由亚洲电台 2026-12-05 <a href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/05/truck-fire-in-chinas-fujian-highway-tunnel-26-dead/" target="_blank" rel="noopener noreferrer">福建宁德隧道货车起火酿26人死</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

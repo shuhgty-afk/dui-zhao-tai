@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="最近这段时间，作为一个经常测试 AI 视频模型的编辑，我发现自己有点跟不上 AI 视频模型的更新速度了。">
 <title>AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」</h1>
-<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p class="meta">2026-12-14 · 爱范儿 · 单源未证实</p>
 <p>最近这段时间，作为一个经常测试 AI 视频模型的编辑，我发现自己有点跟不上 AI 视频模型的更新速度了。</p>
 <p>MAGI-2、HappyWan、可灵 4.5、Seedance 2.5……甚至还有 GPT-6.3 Astra 的加入，每次打开社交媒体，都能看到一个新的视频模型，以及一批看起来相当惊艳的视频。</p>
 <p>但真到了自己想做一个视频的时候，反而要纠结许久到底应该用哪个模型？</p>
@@ -86,6 +88,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1701115?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -99,10 +102,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

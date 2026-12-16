@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据卢昱宇“昨天”项目 2026 年 11 月 30 日刊登的现场视频，广东一天之内接连倒闭三家工厂并引发工人维权：广州白云区泰龙厂发薪日老板已失联三天，员工堵住园区大门；深圳龙岗区永易印刷厂老板欠薪跑路，工人堵了工厂大门；深圳宝安区银图电器经营近 40 年后突然宣布倒闭，两个月工">
 <title>广东一天三家工厂倒闭，工人集体讨薪堵门维权</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>广东一天三家工厂倒闭，工人集体讨薪堵门维权</h1>
-<div class="meta">2026-12-01 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-01 · 明证中国 · 单源未证实</p>
 <p>据卢昱宇“昨天”项目 2026 年 11 月 30 日刊登的现场视频，广东一天之内接连倒闭三家工厂并引发工人维权：广州白云区泰龙厂发薪日老板已失联三天，员工堵住园区大门；深圳龙岗区永易印刷厂老板欠薪跑路，工人堵了工厂大门；深圳宝安区银图电器经营近 40 年后突然宣布倒闭，两个月工资未结清且无赔偿方案，出面宣布倒闭的是政府人员和警察而非老板。三家工厂欠薪的具体金额与工人人数均未见披露。本记录定性为持续核实。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-01 <a href="https://www.chinarightsrecord.org/article/guangdong-three-factories-wage-protests-2026" target="_blank" rel="noopener noreferrer">广东一天三家工厂倒闭，工人集体讨薪堵门维权</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

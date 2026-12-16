@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="刚刚完成“系统性整修升级”、官方宣称能抵御汛期强降雨的六蓝水库，在台风“美莎克”带来的极端暴雨中，竟出现长达50米的坝体缺口。面对下游17万群众的生命财产安全，人们不禁要问：为何这座刚完成升级的中型水库，会在短短一年后发生严重险情？">
 <title>【404文库】“六蓝水库的缺口，不仅是洪水冲刷出的物理创伤，更是历史欠账、极端天气与系统性规划短板叠加的缩影”（外二篇）</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】“六蓝水库的缺口，不仅是洪水冲刷出的物理创伤，更是历史欠账、极端天气与系统性规划短板叠加的缩影”（外二篇）</h1>
-<div class="meta">2026-07-12 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-07-12 · 中国数字时代·404文库 · 单源未证实</p>
 <p>刚刚完成“系统性整修升级”、官方宣称能抵御汛期强降雨的六蓝水库，在台风“美莎克”带来的极端暴雨中，竟出现长达50米的坝体缺口。面对下游17万群众的生命财产安全，人们不禁要问：为何这座刚完成升级的中型水库，会在短短一年后发生严重险情？</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-07-12 <a href="https://chinadigitaltimes.net/chinese/729293.html" target="_blank" rel="noopener noreferrer">【404文库】“六蓝水库的缺口，不仅是洪水冲刷出的物理创伤，更是历史欠账、极端天气与系统性规划短板叠加的缩影”（外二篇）</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

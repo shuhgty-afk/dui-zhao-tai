@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="要闻重庆两江评区县 教育文艺健康财经问政生活汽车华龙直播政法">
 <title>350个共建成渝地区双城经济圈重点项目提前完成年度目标</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>350个共建成渝地区双城经济圈重点项目提前完成年度目标</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>要闻重庆两江评区县 教育文艺健康财经问政生活汽车华龙直播政法</p>
 <p>两江新区 万州 黔江 涪陵 渝中 大渡口 沙坪坝 九龙坡 南岸 北碚 巴南 长寿 江津 合川 永川 南川 綦江 大足 璧山 铜梁 潼南 荣昌 开州 梁平 武隆 城口 丰都 忠县 垫江 云阳 奉节 巫山 巫溪 石柱 秀山 酉阳 彭水 重庆高新区 万盛经开区 双桥经开区</p>
 <p>重庆 两江评 区县 鸣家 教育 文艺 史家 生活 问政 旅游 汽车 房产 健康 财经 政法 国企 专题 原创 视听 华龙直播 新闻发布</p>
@@ -45,6 +47,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>公共服务、生态环保项目完成投资173.9亿元，超时序进度10.79个百分点。中心城区城镇污水管道建设改造工程项目有序推进，重庆中医药职业学院项目进入收尾攻坚阶段，铜遂人才共育园项目冲刺年底交付。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1580987384251506688.html" target="_blank" rel="noopener noreferrer">350个共建成渝地区双城经济圈重点项目提前完成年度目标</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -58,10 +61,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

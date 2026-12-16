@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，摩托罗拉今天在社交媒体确认，将于 2027 年 1 月 6 日发布全新产品。从官方给出的暗示来看，这次要推出的新机将是 Razr Flex 27 宽折叠手机。 结合此前爆料，这款手机背面是布面质感，摄像头模组呈药丸形。最大的亮点是主屏支持手写笔，">
 <title>摩托罗拉 2027 年 1 月 6 日推出新品，预计为 Razr Flex 27 宽折叠手机</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>摩托罗拉 2027 年 1 月 6 日推出新品，预计为 Razr Flex 27 宽折叠手机</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，摩托罗拉今天在社交媒体确认，将于 2027 年 1 月 6 日发布全新产品。从官方给出的暗示来看，这次要推出的新机将是 Razr Flex 27 宽折叠手机。 结合此前爆料，这款手机背面是布面质感，摄像头模组呈药丸形。最大的亮点是主屏支持手写笔，用户可以记笔记、画画。其中一张图展示了手机半折叠立在桌面的样子，可用于拍照、录像和自拍。 在尺寸方面，Razr Flex 27 配备 4.97 英寸外屏和 6.92 英寸可折叠内屏。作为对比， 三星 Galaxy Z Fold8 的外屏为 5.5 英寸，内屏为 7.6 英寸。 配置方面，传闻称该机搭载高通骁龙 8 Gen 5 处理器，电池容量 5,000 毫</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/797.htm" target="_blank" rel="noopener noreferrer">摩托罗拉 2027 年 1 月 6 日推出新品，预计为 Razr Flex 27 宽折叠手机</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

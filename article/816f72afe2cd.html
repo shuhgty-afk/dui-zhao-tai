@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="用于搜题的无品牌智能手表。界面新闻拍摄">
 <title>【深度】考试周临近，AI手表卖爆了，曾被学生带入考场未被发现</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【深度】考试周临近，AI手表卖爆了，曾被学生带入考场未被发现</h1>
-<div class="meta">2026-12-14 · 界面 · 单源未证实</div>
+<p class="meta">2026-12-14 · 界面 · 单源未证实</p>
 <p>用于搜题的无品牌智能手表。界面新闻拍摄</p>
 <p>自带摄像头、能够联网搜题的智能手表，正被学生用于考场作弊。 考试周临近，“拍照搜题”设备需求也快速上涨。</p>
 <p>如何应对AI作弊，已是全球性问题。韩国注册税务师资格考试最近曝出一起作弊案： 第一名考生承认使用生成式AI作弊。 整个作弊过程未被监考人员发现。 报道称，今年韩国高考查处作弊行为474起，较去年同期增加 69.9% ，其中涉及智能设备的作弊行为达到112起。</p>
@@ -73,6 +75,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>华东师范大学教育信息技术学系教授、中国人工智能学会智能教育技术专业委员会主任陈向东此前接受中青报采访时表示，学校管理防范只是治标，改变教学内容和评价方式才是治本。“如果一道题，学生只要拍给AI，几秒钟就能得到一个高质量答案，那么除了追究作弊，我们也应该反过来问一句：这样的题，今天还是不是一道好的考试题？”</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>界面 2026-12-14 <a href="https://www.jiemian.com/article/15432635.html" target="_blank" rel="noopener noreferrer">【深度】考试周临近，AI手表卖爆了，曾被学生带入考场未被发现</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -86,10 +89,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

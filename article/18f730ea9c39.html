@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，拉瑞安工作室今日宣布，《神界》游戏将在明年的 PAX East 游戏展首次公布实机演示， 该展会将在 2027 年 4 月 22 日进行 。 IT之家注意到，《神界》最初亮相于 TGA 2025，后续拉瑞安承认本作概念设计阶段使用了生成式 AI，">
 <title>拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，拉瑞安工作室今日宣布，《神界》游戏将在明年的 PAX East 游戏展首次公布实机演示， 该展会将在 2027 年 4 月 22 日进行 。 IT之家注意到，《神界》最初亮相于 TGA 2025，后续拉瑞安承认本作概念设计阶段使用了生成式 AI，引发玩家争议。拉瑞安工作室随后表示，本作的概念图、对话文本创作将完全不使用 AI。 今年 12 月初，拉瑞安首席执行官斯温 · 文克在一部最新的迷你纪录片中透露，工作室正在进一步提升游戏的叙事自由度。他暗示道，《神界》将为玩家提供非常丰富的选择。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/806.htm" target="_blank" rel="noopener noreferrer">拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

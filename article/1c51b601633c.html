@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="建议大家在投诉时，重点关注两个问题：1. 环评文件并没有客观调查并评价当地兔狲等国家重点保护野生动物及其重要栖息地。2. 部分风机点位调整后，未依法履行相应手续就开工。 彩龙岭不是一片没有生命的荒地。它有兔狲，有发菜，有各种生活在干旱环境中的野生动物和植物，也有我们这些年来一点点">
 <title>【404文库】猫盟CFCA｜张掖彩龙岭兔狲栖息地危在旦夕，恳请大家关注！</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】猫盟CFCA｜张掖彩龙岭兔狲栖息地危在旦夕，恳请大家关注！</h1>
-<div class="meta">2026-10-18 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-10-18 · 中国数字时代·404文库 · 单源未证实</p>
 <p>建议大家在投诉时，重点关注两个问题：1. 环评文件并没有客观调查并评价当地兔狲等国家重点保护野生动物及其重要栖息地。2. 部分风机点位调整后，未依法履行相应手续就开工。 彩龙岭不是一片没有生命的荒地。它有兔狲，有发菜，有各种生活在干旱环境中的野生动物和植物，也有我们这些年来一点点积累起来的监测记录。我们希望，这些生命的存在都能够被认真对待。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-10-18 <a href="https://chinadigitaltimes.net/chinese/732985.html" target="_blank" rel="noopener noreferrer">【404文库】猫盟CFCA｜张掖彩龙岭兔狲栖息地危在旦夕，恳请大家关注！</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

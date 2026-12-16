@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据新唐人 2026 年 11 月 29 日与极目新闻 11 月 30 日报道，陕西咸阳陕西科技大学镐京学院上百名学生 11 月 26 日起出现腹泻、发烧、呕吐等症状，部分送医；医院血检诊断为细菌感染所致急性胃肠炎。多名学生称自来水有粪水味、发黑，怀疑水质出问题；校方对外称诺如病毒">
 <title>陕西科技大学镐京学院上百学生集体患病、疑水源污染：校方称诺如病毒、学生质疑水质，学校放假两周、疾控与水务介入调查</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>陕西科技大学镐京学院上百学生集体患病、疑水源污染：校方称诺如病毒、学生质疑水质，学校放假两周、疾控与水务介入调查</h1>
-<div class="meta">2026-12-01 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-01 · 明证中国 · 单源未证实</p>
 <p>据新唐人 2026 年 11 月 29 日与极目新闻 11 月 30 日报道，陕西咸阳陕西科技大学镐京学院上百名学生 11 月 26 日起出现腹泻、发烧、呕吐等症状，部分送医；医院血检诊断为细菌感染所致急性胃肠炎。多名学生称自来水有粪水味、发黑，怀疑水质出问题；校方对外称诺如病毒感染。11 月 30 日，学校决定放假两周，辖区卫健、疾控部门已于上周进驻调查，咸阳水务集团当日派三个部门进场调查水质；原因暂无结论。本记录定性为持续核实。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-01 <a href="https://www.chinarightsrecord.org/article/shaanxi-gaojing-college-water-contamination-2026" target="_blank" rel="noopener noreferrer">陕西科技大学镐京学院上百学生集体患病、疑水源污染：校方称诺如病毒、学生质疑水质，学校放假两周、疾控与水务介入调查</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

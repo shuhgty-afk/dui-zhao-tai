@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="过去这段时间，Vibe Coding 最流行的玩法是做网站、做应用、开发一些自己的小工具。">
 <title>实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</h1>
-<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p class="meta">2026-12-14 · 爱范儿 · 单源未证实</p>
 <p>过去这段时间，Vibe Coding 最流行的玩法是做网站、做应用、开发一些自己的小工具。</p>
 <p>从大模型的各种 3D 编程测试，到 Opus 5.5 生成的精美动态网页，我们也开始发现，代码能做的事情远不止开发软件。</p>
 <p>最近，我们发现了 Vibe Coding 一个更有意思的玩法，用代码做视频。不给 AI 任何图片和视频素材，也不让它直接调用视频生成模型，只给它一个创意，让它自己想办法用代码把这个创意变成一段视频。</p>
@@ -94,6 +96,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1701221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -107,10 +110,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

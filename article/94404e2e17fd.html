@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，据德国 OMR 播客当地时间 12 月 12 日报道，苹果首席执行官约翰・特努斯（John Ternus）在柏林接受 OMR 创始人 Philipp Westermeyer 访谈时表示，自己每天多次使用 Siri AI 查找手机上的内容，并否认苹">
 <title>苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，据德国 OMR 播客当地时间 12 月 12 日报道，苹果首席执行官约翰・特努斯（John Ternus）在柏林接受 OMR 创始人 Philipp Westermeyer 访谈时表示，自己每天多次使用 Siri AI 查找手机上的内容，并否认苹果在人工智能领域采取被动角色。 特努斯在访谈中称，自己“每天用 Siri AI 很多次，来找我手机上的东西”。他还举例称，录制访谈当天早上，自己研究不出酒店房间里的咖啡机如何开启，便询问 Siri AI，后者给出了操作方法。谈及外界对苹果 AI 战略的质疑，特努斯回应称“ 我不认为我们在扮演被动角色 ”。他表示，苹果不想为技术而技术，由于苹果是一家产品公司，</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/773.htm" target="_blank" rel="noopener noreferrer">苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

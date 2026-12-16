@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国最高规格的年度经济会议召开后，官媒一篇侧记文章中罕见地提到中共总书记习近平“加重语气”，在谈论低价无序竞争乱象时称“这个问题必须很好解决”。他还点名要求整治过高抽成、强制压价、算法诱导等问题。 为中国明年经济工作定调的中共中央经济工作会议，上周三至上周四（12月9日至10日）">
 <title>下午察：习近平在年度经济会议上“加重语气”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>下午察：习近平在年度经济会议上“加重语气”</h1>
-<div class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</div>
+<p class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</p>
 <p>中国最高规格的年度经济会议召开后，官媒一篇侧记文章中罕见地提到中共总书记习近平“加重语气”，在谈论低价无序竞争乱象时称“这个问题必须很好解决”。他还点名要求整治过高抽成、强制压价、算法诱导等问题。 为中国明年经济工作定调的中共中央经济工作会议，上周三至上周四（12月9日至10日）在北京召开。习近平出席会议并发表讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 习近平“加重语气”：这个问题必须很好解决 新华社在上周四会议闭幕当天发出的通稿提到，会议认为，做好明年经济工作，要把握好几个重大问题，其中包括“推动经济转型发展”。在这方面，会议提出“深入整治‘内卷式’竞争，坚持优质优价，强化优胜劣汰”。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>联合早报中港台 2026-12-14 <a href="https://www.zaobao.com.sg/news/china/story20261214-10152720" target="_blank" rel="noopener noreferrer">下午察：习近平在年度经济会议上“加重语气”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

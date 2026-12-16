@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026 年 11 月 23 日，崔丽丽在天津举行媒体说明会，公开其与前公司劳动争议案（精神工伤待遇案）的一审判决结果：法院认定公司在她停工留薪期内以旷工为由解除劳动合同违法，确认双方劳动合同于 2025 年 9 月 22 日停工留薪期满时终止，判令公司支付停工留薪期工资等各项款">
 <title>崔丽丽劳动争议一审判决生效：法院认定公司在工伤停工期内违法解除劳动合同，判付137万余元</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>崔丽丽劳动争议一审判决生效：法院认定公司在工伤停工期内违法解除劳动合同，判付137万余元</h1>
-<div class="meta">2026-11-23 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-23 · 明证中国 · 单源未证实</p>
 <p>2026 年 11 月 23 日，崔丽丽在天津举行媒体说明会，公开其与前公司劳动争议案（精神工伤待遇案）的一审判决结果：法院认定公司在她停工留薪期内以旷工为由解除劳动合同违法，确认双方劳动合同于 2025 年 9 月 22 日停工留薪期满时终止，判令公司支付停工留薪期工资等各项款项共计 137 万余元。据极目新闻报道，精确金额为 1,378,160.06 元，双方均未上诉，判决已于 11 月 19 日生效。本案背景为 2023 年 9 月崔丽丽在杭州出差期间遭公司老板王某性侵，2024 年 4 月 2 日杭州市滨江区人民法院以强奸罪判处王某有期徒刑 4 年；同年 4 月 18 日公司以旷工为由将她解雇，2024 年 12 月天津市津</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-23 <a href="https://www.chinarightsrecord.org/article/cui-lili-labor-dispute-judgment-effective-2026" target="_blank" rel="noopener noreferrer">崔丽丽劳动争议一审判决生效：法院认定公司在工伤停工期内违法解除劳动合同，判付137万余元</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

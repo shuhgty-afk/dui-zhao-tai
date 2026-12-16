@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>陈一谘与“消失”的八十年代改革史</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>陈一谘与“消失”的八十年代改革史</h1>
-<div class="meta">2026-11-16 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-11-16 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>陈一谘 这个名字，对今天的中国人来说相当陌生。但1980年代，他曾是改革派知识分子中的风云人物，被学者 金观涛 称为一代“盟主”。他曾参与创办中国农村发展研究组，领导中国经济体制改革研究所，并进入中央政治改革研讨小组办公室工作——当时，以他为主，一批几乎没有正式政治权力的青年知识分子，进入了中国改革的核心决策网络，并直接参与了改革政策的形成。</p>
 <p>1989年以后，陈一谘流亡海外，体改所也灰飞烟灭。今天，人们将中国的改革开放主要归功于或归咎于邓小平；胡耀邦、赵紫阳虽然在官方叙事中受到不同程度的限制，但毕竟曾担任中共最高领导人，仍在历史中留有痕迹；相比之下，陈一谘和他领导的一批青年改革者，如何参与、塑造改革历程，则几乎从中国官方叙事的改革史中彻底消失。</p>
@@ -118,6 +120,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-11-16 <a href="https://chinaunofficialarchives.substack.com/p/f22" target="_blank" rel="noopener noreferrer">陈一谘与“消失”的八十年代改革史</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -131,10 +134,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

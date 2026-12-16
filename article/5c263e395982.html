@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据聚焦中国 2026 年 11 月 22 日报道，11 月 18 日，陕西省西安市西咸新区沣东新城石匣村数十名拆迁户来到西咸新区政务服务中心，要求政府解决过渡费、拆迁补偿款及安置房问题；现场视频显示多名警察在政务大厅外维持秩序。村民集中提出三项诉求：过渡费支付、拆迁补偿款处理、安">
 <title>西安沣东新城石匣村数十名拆迁户集体到政务大厅维权，要求解决过渡费、拆迁款与安置房</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>西安沣东新城石匣村数十名拆迁户集体到政务大厅维权，要求解决过渡费、拆迁款与安置房</h1>
-<div class="meta">2026-11-23 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-23 · 明证中国 · 单源未证实</p>
 <p>据聚焦中国 2026 年 11 月 22 日报道，11 月 18 日，陕西省西安市西咸新区沣东新城石匣村数十名拆迁户来到西咸新区政务服务中心，要求政府解决过渡费、拆迁补偿款及安置房问题；现场视频显示多名警察在政务大厅外维持秩序。村民集中提出三项诉求：过渡费支付、拆迁补偿款处理、安置房安排。报道称部分拆迁户此前已多次表达诉求，11 月 18 日再次到政务服务中心希望有关部门正面回应；截至报道时，有关部门未见就三项诉求作出具体答复。现场消息与视频于 11 月 20 日在网络传播，GETTR 帖文印证了同一日期、地点与诉求。本记录定性为持续核实。[1][2][3]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-23 <a href="https://www.chinarightsrecord.org/article/shixia-village-demolition-residents-petition-fengdong-2026" target="_blank" rel="noopener noreferrer">西安沣东新城石匣村数十名拆迁户集体到政务大厅维权，要求解决过渡费、拆迁款与安置房</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

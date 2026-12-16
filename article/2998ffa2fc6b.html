@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（维权网信息中心报道）2026年10月6日，本网据《明报》报道：长期关注中国劳工权益的自媒体人“小五”（本名冯睿）已被拘留，并已与律师会见。冯睿长期运营公众号“恰帕斯东风电视机”，关注外卖骑手、白领、农民工等群体的劳动权益。其团队连续五年记录中国劳动权益事件。 就冯睿被拘留事件《">
 <title>劳工权益倡导者冯睿被拘留 所涉罪名尚不明了</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>劳工权益倡导者冯睿被拘留 所涉罪名尚不明了</h1>
-<div class="meta">2026-10-06 · 维权网 · 单源未证实</div>
+<p class="meta">2026-10-06 · 维权网 · 单源未证实</p>
 <p>（维权网信息中心报道）2026年10月6日，本网据《明报》报道：长期关注中国劳工权益的自媒体人“小五”（本名冯睿）已被拘留，并已与律师会见。冯睿长期运营公众号“恰帕斯东风电视机”，关注外卖骑手、白领、农民工等群体的劳动权益。其团队连续五年记录中国劳动权益事件。 就冯睿被拘留事件《明报》日前在【明报专讯】做了如下报道： 长期关注中国劳工权益的自媒体人「小五」（本名「冯睿」）9月30日传出失联消息，其营运的微信公众号「恰帕斯东风电视机」自9月14日起停止更新，此前发布的长文《2025年劳动权益事件》被删除。外界证实，他已遭有关部门拘留，并与律师进行了会见，尚不清楚其可能涉嫌的具体罪名。 反对以「跑单奖励」代劳工保护 「恰帕斯东风电视机」</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>维权网 2026-10-06 <a href="https://www.blogger.com/feeds/751033951089627103/posts/default/8651687664435314156" target="_blank" rel="noopener noreferrer">劳工权益倡导者冯睿被拘留 所涉罪名尚不明了</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

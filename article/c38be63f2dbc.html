@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月14日，“大雪人和它的朋友们”2026年哈尔滨群力音乐公园大雪人启幕快闪活动举行，哈尔滨冬日大雪人如约而至。今年的大雪人高19.5米、长15米、宽12米，较去年长高了0.5米，再次刷新历年身高纪录，成品用雪量近3500立方米，圆润可爱的样子吸引游客朋友们纷纷合影。图为大雪人">
 <title>哈尔滨大雪人如约上线 游客赴冬日之约</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>哈尔滨大雪人如约上线 游客赴冬日之约</h1>
-<div class="meta">2026-12-14 · 中新网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中新网 · 单源未证实</p>
 <p>12月14日，“大雪人和它的朋友们”2026年哈尔滨群力音乐公园大雪人启幕快闪活动举行，哈尔滨冬日大雪人如约而至。今年的大雪人高19.5米、长15米、宽12米，较去年长高了0.5米，再次刷新历年身高纪录，成品用雪量近3500立方米，圆润可爱的样子吸引游客朋友们纷纷合影。图为大雪人吸引游客打卡。中新社记者 赵宇航 摄 12月14日，“大雪人和它的朋友们”2026年哈尔滨群力音乐公园大雪人启幕快闪活动举行，哈尔滨冬日大雪人如约而至。今年的大雪人高19.5米、长15米、宽12米，较去年长高了0.5米，再次刷新历年身高纪录，成品用雪量近3500立方米，圆润可爱的样子吸引游客朋友们纷纷合影。图为游客与大雪人合影。中新社记者 赵宇航 摄 12月</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网 2026-12-14 <a href="https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213953.shtml" target="_blank" rel="noopener noreferrer">哈尔滨大雪人如约上线 游客赴冬日之约</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

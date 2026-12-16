@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="今年台北-上海双城论坛将在星期三（12月16日）举行，上海先遣团星期天（12月13日）赴台踩线。 台湾民进党政府同意上海市副市长卢山率团访问，并出席上述论坛，但首次禁止上海市台湾事务办公室主任和副主任赴台。台北市长蒋万安对中央的决定无奈表示只能接受，但仍希望能够继续维持两座城市间">
 <title>双城论坛即将举行 上海先遣团赴台踩线</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>双城论坛即将举行 上海先遣团赴台踩线</h1>
-<div class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</div>
+<p class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</p>
 <p>今年台北-上海双城论坛将在星期三（12月16日）举行，上海先遣团星期天（12月13日）赴台踩线。 台湾民进党政府同意上海市副市长卢山率团访问，并出席上述论坛，但首次禁止上海市台湾事务办公室主任和副主任赴台。台北市长蒋万安对中央的决定无奈表示只能接受，但仍希望能够继续维持两座城市间的交流合作。 综合台湾《联合报》和ETtoday新闻云报道，由上海市台办联络处长徐皓率领的10人先遣团星期天上午10时30分抵达台北松山机场，下午由台北市劳动局长王秋冬陪同参访民生水资源中心，再到台北市立动物园探访上海动物园6月交流活动送到台北的两只小猫熊“乐乐”、“甜甜”，以及将送到上海动物园的白手长臂猿。 上海先遣团的参访行程还包括北流、北艺，并勘查承办</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>联合早报中港台 2026-12-14 <a href="https://www.zaobao.com.sg/news/china/story20261214-10150629" target="_blank" rel="noopener noreferrer">双城论坛即将举行 上海先遣团赴台踩线</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

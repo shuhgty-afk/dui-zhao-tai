@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2027 年是 iPhone 诞生 20 周年，苹果也将迎来有史以来最密集的一轮新品发布潮。">
 <title>iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件</h1>
-<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p class="meta">2026-12-14 · 爱范儿 · 单源未证实</p>
 <p>2027 年是 iPhone 诞生 20 周年，苹果也将迎来有史以来最密集的一轮新品发布潮。</p>
 <p>据彭博社记者 Mark Gurman 最新爆料，明年苹果几乎所有在售产品线都会迎来重要更新——推出创纪录的六款新 iPhone，推进大规模自研芯片迭代，并一口气切入多个全新硬件品类。</p>
 <p>上一次苹果如此密集地出牌，还是 2017 年的 iPhone 十周年。那一年，iPhone X、HomePod、iMac Pro、蜂窝版 Apple Watch 和首款 4K Apple TV 相继亮相。</p>
@@ -100,6 +102,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1700842?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -113,10 +116,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

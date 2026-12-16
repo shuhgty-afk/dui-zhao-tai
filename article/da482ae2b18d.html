@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="无论过去还是未来，一代代年轻的生命总是渴望着新的视角，新的思想与事物。1980年代的中国，即是如此。经历了巨大的思想封闭与匮乏之后的一代年轻人，因为《走向未来》丛书而打开了眼界，更新了精神，改变了谈论中国问题与看待世界的方式。今天的中国，政治与思想再度呈现封闭的倾向，年轻世代同样">
 <title>“小白书”如何更新一代人：《走向未来》丛书与八十年代的知识启蒙</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>“小白书”如何更新一代人：《走向未来》丛书与八十年代的知识启蒙</h1>
-<div class="meta">2026-06-18 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-06-18 · 中国民间档案馆 · 单源未证实</p>
 <p>无论过去还是未来，一代代年轻的生命总是渴望着新的视角，新的思想与事物。1980年代的中国，即是如此。经历了巨大的思想封闭与匮乏之后的一代年轻人，因为《走向未来》丛书而打开了眼界，更新了精神，改变了谈论中国问题与看待世界的方式。今天的中国，政治与思想再度呈现封闭的倾向，年轻世代同样面临着失落与痛苦。回望1980年代的这段历史，或许对我们有所启发。</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>在八十年代的中国，真正改变时代空气的，不只有农村改革、城市改革和对外开放，还有一批新锐出版物。四川人民出版社的 《走向未来》 丛书，便是其中最具象征意味的一种。它不是单纯的知识普及读物，而是一代青年知识分子试图用现代知识重新解释中国、重新连接世界、重新打开未来的精神工程。</p>
@@ -102,6 +104,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-06-18 <a href="https://chinaunofficialarchives.substack.com/p/zxwl" target="_blank" rel="noopener noreferrer">“小白书”如何更新一代人：《走向未来》丛书与八十年代的知识启蒙</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -115,10 +118,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

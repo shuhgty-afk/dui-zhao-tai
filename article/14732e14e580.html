@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月13日 11:14 来源： 第1眼TV-华龙网">
 <title>紧盯车站、景区！重庆交通执法严查出租车这些违规行为</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>紧盯车站、景区！重庆交通执法严查出租车这些违规行为</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月13日 11:14 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（首席记者 刘艳）12月13日，记者从重庆交通执法总队了解到，为进一步维护客运市场秩序，保障市民游客出行，总队开展为期两个月的巡游出租车专项整治。</p>
 <p>本次专项整治将聚焦沙坪坝火车站、磁器口景区、西南医院、新桥医院等重点区域，严查巡游出租车拒载、故意绕道、不打表计费等突出问题。</p>
@@ -43,6 +45,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>执法人员提醒乘客，乘坐巡游出租车时，如遇到拒载、故意绕道、不打表计费等违规情况，可记下乘车的时间、地点和车牌等信息，拨打12328或12345投诉举报。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581633687708983296.html" target="_blank" rel="noopener noreferrer">紧盯车站、景区！重庆交通执法严查出租车这些违规行为</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -56,10 +59,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

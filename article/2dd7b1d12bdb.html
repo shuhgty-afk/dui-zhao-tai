@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="新华社北京12月14日电（记者申铖）12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。 党的二十届三中全会提出，“推进消费税征收环节后移并稳步下划地方”。今年的政府工作报告明确，“调整优化消费税征税范围">
 <title>明年起我国将调整消费税部分应税消费品征收环节</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>明年起我国将调整消费税部分应税消费品征收环节</h1>
-<div class="meta">2026-12-14 · 人民网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 人民网 · 单源未证实</p>
 <p>新华社北京12月14日电（记者申铖）12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。 党的二十届三中全会提出，“推进消费税征收环节后移并稳步下划地方”。今年的政府工作报告明确，“调整优化消费税征税范围、税率，并推进部分品目征收环节后移”。 根据此次发布的公告，自2027年1月1日起，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的征收环节，由生产（进口）环节后移至零售环节；鞭炮焰火（此次税目调整为烟花爆竹）的征收环节，由生产环节调整为生产和批发双环节。此外，公告还对部分税目、税率进行了调整优化。 三部门有关司负责人介绍，推进消费税征收环节后移改革，需要统筹</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>人民网 2026-12-14 <a href="http://finance.people.com.cn/n1/2026/1214/c1004-40851206.html" target="_blank" rel="noopener noreferrer">明年起我国将调整消费税部分应税消费品征收环节</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

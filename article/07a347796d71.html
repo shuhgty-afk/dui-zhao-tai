@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月3日，在北京市门头沟区王平镇西落坡村，一名 72 岁的阿尔茨海默病老人趁家属不注意，离家出走，疑似进入附近的九龙山。家属和民警、消防员、蓝天队员及村民苦寻多日无果。天寒地冻，家属希望好心人提供线索，能早点接母亲回家。">
 <title>“老妈，你在哪儿？”门头沟一72岁阿尔茨海默病老人走失11天</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>“老妈，你在哪儿？”门头沟一72岁阿尔茨海默病老人走失11天</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>12月3日，在北京市门头沟区王平镇西落坡村，一名 72 岁的阿尔茨海默病老人趁家属不注意，离家出走，疑似进入附近的九龙山。家属和民警、消防员、蓝天队员及村民苦寻多日无果。天寒地冻，家属希望好心人提供线索，能早点接母亲回家。</p>
 <p>“当时我正在厨房做饭，老太太一个人在客厅，因为油烟机开着‘嗡嗡’响，我没注意屋里的动静。”王女士是老人的女儿， 12 月 3 日中午时分，在她做午饭的时候，老人离家出走，“老太太老家在河南，今年 72 岁了，这段时间老念叨‘想爸妈了’，心里有执念，想去‘山那边’找爸妈。”</p>
 <p>王女士说， 11时 20 分左右，老人出了院门。“老太太像是早有计划，出门前带上了自己的老年手机，还用塑料袋装了几个苹果、橙子和小面包。”王女士说，老人出门时上穿红色外套、下着黑色棉裤、头戴灰色帽子。</p>
@@ -46,6 +48,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>“老妈，你在哪儿？”这些天，王女士沿着九龙山里的防火道走了五六遍，也没能发现母亲。“希望有徒步路经九龙山的好心人，能帮着留意一下沿途的情况。天寒地冻，希望能早点接母亲回家。”</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fbcd7e4b0e42f8f04227f" target="_blank" rel="noopener noreferrer">“老妈，你在哪儿？”门头沟一72岁阿尔茨海默病老人走失11天</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -59,10 +62,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

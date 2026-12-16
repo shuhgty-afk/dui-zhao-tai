@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="编者按：17年前，2009年7月5日，新疆乌鲁木齐发生了震惊世人的“7·5事件”。事件发生后，一代维吾尔族知识分子，包括记者、歌手、诗人、学者等致力于用维吾尔语构建公共领域的人，遭受残酷的镇压，而这个数字至今不为外界所知。作家Isabelle ·Mo 为中国民间档案馆撰写的 这篇">
 <title>“7·5事件”之后的新疆：窄途 ，以及一代被摧毁的知识分子</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>“7·5事件”之后的新疆：窄途 ，以及一代被摧毁的知识分子</h1>
-<div class="meta">2026-07-02 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-07-02 · 中国民间档案馆 · 单源未证实</p>
 <p>编者按：17年前，2009年7月5日，新疆乌鲁木齐发生了震惊世人的“7·5事件”。事件发生后，一代维吾尔族知识分子，包括记者、歌手、诗人、学者等致力于用维吾尔语构建公共领域的人，遭受残酷的镇压，而这个数字至今不为外界所知。作家Isabelle ·Mo 为中国民间档案馆撰写的 这篇文章，对此做了梳理。其中《狭窄的小路》是惨死的歌手米尔扎特的一首歌，如今寓意着“7·5”事件及镇压之后，新疆维吾尔族人再也难以回去的生活，以及那个世界。</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>2009年8月2日，维吾尔族歌手米尔扎特·阿里木离开了位于乌鲁木齐的家，随后杳无音讯。两天后，人们在附近街道一辆停放的汽车内发现了他的遗体。他的头上被套了一个黑色塑料袋，一只眼睛突出，遗体上有疑似棍棒殴打的痕迹。死亡时，他年仅43岁。</p>
@@ -124,6 +126,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-07-02 <a href="https://chinaunofficialarchives.substack.com/p/xj75" target="_blank" rel="noopener noreferrer">“7·5事件”之后的新疆：窄途 ，以及一代被摧毁的知识分子</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -137,10 +140,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

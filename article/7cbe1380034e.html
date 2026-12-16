@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="89年前的今天，侵华日军制造了惨绝人寰的南京大屠杀。">
 <title>• 一句道歉难以谢罪，何况他们拒不认罪！</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>• 一句道歉难以谢罪，何况他们拒不认罪！</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>89年前的今天，侵华日军制造了惨绝人寰的南京大屠杀。</p>
 <p>这是人类文明史上最黑暗的一页，是中华民族永远无法愈合的伤痕。日寇占领南京后的6个星期里，老弱妇孺遭到无差别屠杀，我30多万同胞命丧屠刀之下。</p>
 <p>丧心病狂的侵略者，将婴儿挑在刺刀上取乐，将百姓集体射杀后抛入江河；他们在教堂里屠戮避难者，在街巷中肆意强奸掠夺；他们以残杀中国人取乐，枪杀、焚烧、活埋，举行所谓“百人斩竞赛”。杀红了眼的日本侵略者，甚至冲进南京安全区国际委员会为救助难民而划定的“安全区”，搜捕青壮年，强奸妇女。</p>
@@ -48,6 +50,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>今天，中国有了捍卫国家主权、安全、发展利益的绝对实力。今天，我们以国之名祭奠同胞，是宣示中国人民铭记历史、缅怀先烈的坚定决心，也是向世界发出维护和平、捍卫正义的庄严承诺。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1de259e4b039a8e2f4bc26" target="_blank" rel="noopener noreferrer">• 一句道歉难以谢罪，何况他们拒不认罪！</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -61,10 +64,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="人工智能体批量寻找漏洞，银行的安全边界为何被迫延伸至整条业务链；希腊曾将政府拖欠从97亿欧元压至30亿欧元以下，如何才能不再边清边欠；美国芯片新规冲击跨境算力，中国智算中心为什么要重新计算投资回报">
 <title>最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局</h1>
-<div class="meta">2026-12-14 · 财新微信 · 单源未证实</div>
+<p class="meta">2026-12-14 · 财新微信 · 单源未证实</p>
 <p>人工智能体批量寻找漏洞，银行的安全边界为何被迫延伸至整条业务链；希腊曾将政府拖欠从97亿欧元压至30亿欧元以下，如何才能不再边清边欠；美国芯片新规冲击跨境算力，中国智算中心为什么要重新计算投资回报</p>
 <p>11月以来，从香港的保险公司、支付平台，到欧美大型银行，越来越多金融机构开始警惕同一种风险：攻击者不再需要逐个敲开系统的大门，而是可以借助人工智能体，批量寻找漏洞、分析路径、执行操作。10月，黑客组织CyberCartel被指利用多个AI工具攻击拉美400多家银行和支付平台；韩国16家金融机构的部分系统遭攻击，近10万条客户数据泄露。进入12月，香港多家机构相继向用户发送个人资料可能外泄的通知。这些事件提出同一个问题：金融系统能否跟上自动化攻击的速度？</p>
 <p>本期《周刊导播》，将先为你领读《财新周刊》封面文章《金融黑客风暴》，让我们先来看看，当AI降低漏洞攻击成本，银行原有的安全边界为何正在失效，以及金融机构需要怎样重新分配技术投入和安全责任。</p>
@@ -52,6 +54,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>热潮因而开始从“先建再说”转向“按芯片和订单规划”。不少项目的回报依赖算力长期出租，只有最终客户持续采购，建设资金才能形成稳定现金流。国产替代提供了新的产业空间，却不等于所有园区都能获得足够设备和租户。2027年的关键不只是扩建多少吉瓦的机房，而是芯片供应、有效利用率和客户需求能否同步兑现。更多内容请看《算力投资之变》。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>财新微信 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%B4%A2%E6%96%B0%E7%BD%91+%E6%9C%80%E6%96%B0%E5%91%A8%E5%88%8A%E5%AF%BC%E6%92%AD%EF%BD%9C%E9%87%91%E8%9E%8D%E9%BB%91%E5%AE%A2%E9%A3%8E%E6%9A%B4%E3%80%81%E5%B8%8C%E8%85%8A%E6%B8%85%E6%AC%A0%E3%80%81%E7%AE%97%E5%8A%9B%E6%8A%95%E8%B5%84%E5%8F%98%E5%B1%80" target="_blank" rel="noopener noreferrer">最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -65,10 +68,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据民生观察 2026 年 12 月 7 日报道，河南荥阳公民侯广汉在一起交通事故中死亡，其子侯帅近日递交控告书，控告郑州市公安局公安交通管理局及荥阳市公安局交警大队在该起交通事故案中涉嫌严重渎职、徇私枉法等刑事犯罪。2026 年 3 月 19 日，荥阳交警大队作出《道路交通事故认">
 <title>河南荥阳侯帅控告交管部门涉嫌渎职徇私：父亲车祸身亡被认定同等责任，信号灯验收记录称“信息不存在”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>河南荥阳侯帅控告交管部门涉嫌渎职徇私：父亲车祸身亡被认定同等责任，信号灯验收记录称“信息不存在”</h1>
-<div class="meta">2026-12-07 · 明证中国、民生观察 · 两源报道</div>
+<p class="meta">2026-12-07 · 明证中国、民生观察 · 两源报道</p>
 <p>据民生观察 2026 年 12 月 7 日报道，河南荥阳公民侯广汉在一起交通事故中死亡，其子侯帅近日递交控告书，控告郑州市公安局公安交通管理局及荥阳市公安局交警大队在该起交通事故案中涉嫌严重渎职、徇私枉法等刑事犯罪。2026 年 3 月 19 日，荥阳交警大队作出《道路交通事故认定书》，认定死者侯广汉与肇事司机承担同等责任；4 月 17 日，郑州交管局复核维持该结论。侯帅在控告书中列出四项指控：其一，交警部门自认事发路口信号灯验收合格证明“信息不存在”，却仍认定死者“闯红灯”；其二，事发路段交通标线、标志及竣工验收资料“尚未移交”，道路未经验收即交付使用；其三，司法鉴定显示肇事司机在限速 30 公里/小时的慢车道上车速达 51.84</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>民生观察 2026-12-07 <a href="https://www.msguancha.com/a/lanmu9/2026/1207/26100.html" target="_blank" rel="noopener noreferrer">侯帅控告交管局涉嫌渎职徇私枉法等刑事犯罪</a></li><li>明证中国 2026-12-07 <a href="https://www.chinarightsrecord.org/article/hou-shuai-traffic-police-misconduct-complaint-2026" target="_blank" rel="noopener noreferrer">河南荥阳侯帅控告交管部门涉嫌渎职徇私：父亲车祸身亡被认定同等责任，信号灯验收记录称“信息不存在”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

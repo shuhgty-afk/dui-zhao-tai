@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月14日，北京市海淀区第十八届人民代表大会第一次会议召开。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉，海淀区将围绕故宫北院做好文旅服务保障，拓展馆外文商旅体融合延伸场景。">
 <title>故宫北院观展之后去哪儿？海淀拓展文旅场景，文创、演艺、休闲都安排！</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,21 +26,23 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>故宫北院观展之后去哪儿？海淀拓展文旅场景，文创、演艺、休闲都安排！</h1>
-<div class="meta">2026-12-14 · 中新网文化、北京日报 · 两源报道</div>
+<p class="meta">2026-12-14 · 中新网文化、北京日报 · 两源报道</p>
 <p>12月14日，北京市海淀区第十八届人民代表大会第一次会议召开。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉，海淀区将围绕故宫北院做好文旅服务保障，拓展馆外文商旅体融合延伸场景。</p>
 <p>海淀区文化和旅游局副局长卫东介绍，将聚焦故宫北院观展客流的文旅承接需求，联合区商务局、区水务局稳步盘活周边存量文化、商业、滨水空间，因地制宜布局文创展示、非遗体验、演艺新空间、特色休闲、科创展示等业态，将文化体验、商业消费、生态休闲有机结合，丰富观展之后的多元文旅体验。</p>
 <p>“围绕故宫北院IP特色，我们将推动周边酒店、文旅商业载体联动发展，探索‘观展+住宿’‘文化体验+生态休闲’等一体化系列产品，根据不同人群需求打造差异化线路，对故宫北院周边符合条件的重点文商旅体融合项目，将依托区级文旅扶持政策，按规范流程予以支持，引导市场主体共同参与片区场景打造。”卫东说。</p>
 <p>此外，海淀区将发挥西山地区资源禀赋，打造生态人文型文商旅体融合场景，依托西山延绵之势，打造文化遗产与自然风光相融合的都市生态画屏，充分用好西山山水文脉，串联古寺古道、红色文化点位等资源，把文化探访、自然研学、山地徒步骑行、乡村微度假融为一体。海淀区还将紧扣文商旅体融合方向，发展低干扰、高品质的山林运动、非遗体验、科普研学等业态，打造四季看西山的差异化体验，实现文化内涵、生态景观、休闲体育、乡村消费协同提升；发挥海淀科创优势，探索数字导览、线上文化科普、沉浸式数字体验等方式，丰富文商旅体融合场景的表达形式。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fc1bde4b039a8e2f4cbe1" target="_blank" rel="noopener noreferrer">故宫北院观展之后去哪儿？海淀拓展文旅场景，文创、演艺、休闲都安排！</a></li><li>中新网文化 2026-12-14 <a href="https://www.chinanews.com.cn/cul/2026/12-14/10748540.shtml" target="_blank" rel="noopener noreferrer">围绕故宫北院IP特色 北京海淀拓展文商旅体融合延伸场景</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -53,10 +56,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

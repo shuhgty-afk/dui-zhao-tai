@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="柬籍同事按月领薪，中方工人被长期拖欠；柬方劳工部结清本地员工后，专项拨款有结余却没流向中方欠薪——这些事放在一起，指向一个必须正视的问题：在境外中资项目上，“当地劳工部门已经介入”并不自动等于“中方工人的欠薪也有人管”。">
 <title>电商纯牛马｜外国同事正常领工资下班，我们的工人却被歧视性欠薪</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>电商纯牛马｜外国同事正常领工资下班，我们的工人却被歧视性欠薪</h1>
-<div class="meta">2026-12-03 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-12-03 · 中国数字时代 · 单源未证实</p>
 <p>柬籍同事按月领薪，中方工人被长期拖欠；柬方劳工部结清本地员工后，专项拨款有结余却没流向中方欠薪——这些事放在一起，指向一个必须正视的问题：在境外中资项目上，“当地劳工部门已经介入”并不自动等于“中方工人的欠薪也有人管”。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-12-03 <a href="https://chinadigitaltimes.net/chinese/734577.html" target="_blank" rel="noopener noreferrer">电商纯牛马｜外国同事正常领工资下班，我们的工人却被歧视性欠薪</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

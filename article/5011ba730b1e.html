@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据维权网 2026 年 11 月 27 日报道，何清秀是四川宜宾翠屏区南岸街道原鱼池大队郭家村的代理村长，因土地、房屋强征强拆维权二十来年，2008 年起代表村民上访北京。报道称，她先后被行政拘留与刑事拘留共计 19 次、判刑两次共服刑 7 年，曾被关进看守所、精神病院与秘密黑监">
 <title>宜宾何清秀维权二十余年屡遭拘留判刑，赴京被截回行拘 5 日，去深圳旅游又被带回</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>宜宾何清秀维权二十余年屡遭拘留判刑，赴京被截回行拘 5 日，去深圳旅游又被带回</h1>
-<div class="meta">2026-11-27 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-27 · 明证中国 · 单源未证实</p>
 <p>据维权网 2026 年 11 月 27 日报道，何清秀是四川宜宾翠屏区南岸街道原鱼池大队郭家村的代理村长，因土地、房屋强征强拆维权二十来年，2008 年起代表村民上访北京。报道称，她先后被行政拘留与刑事拘留共计 19 次、判刑两次共服刑 7 年，曾被关进看守所、精神病院与秘密黑监狱；2014 年 9 月，她因与访民打横幅被北京警方以寻衅滋事刑事拘留 31 天，留下案底。2026 年 10 月 26 日，她在北京厂桥医院附近被警察以查验身份证为由拦截，移交宜宾驻京办，被强制带回宜宾后再遭行政拘留 5 日。2026 年 11 月 17 日，她去深圳旅游，刚出深圳东站又被带回宜宾；当地维权工作人员多次对她恐吓威胁，称“下次再这样就不是拘留</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-27 <a href="https://www.chinarightsrecord.org/article/he-qingxiu-yibin-detention-2026" target="_blank" rel="noopener noreferrer">宜宾何清秀维权二十余年屡遭拘留判刑，赴京被截回行拘 5 日，去深圳旅游又被带回</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

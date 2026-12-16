@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>在暴君活着的时候就喊出反对：文革中的公民抗争</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>在暴君活着的时候就喊出反对：文革中的公民抗争</h1>
-<div class="meta">2026-08-05 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-08-05 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>正值文革60周年之际，今年6月，美国成家出版社出版了《文革中公民抗争的文字记录》一书。这是一部以编年方式呈现的中国民间抗争史料集，收录的资料来源于地方志、判决书、报刊以及其他原始文字记录。书中，以时间为轴，将散落在各种载体里的中国民间抗争片段重新串联，呈现了文革时公民反抗的连续性及历史脉络。</p>
 <p>《文革中公民抗争的文字记录》一书，分上、下两大册，共947页，由不平（本名许绍吉）编著。</p>
@@ -103,6 +105,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-08-05 <a href="https://chinaunofficialarchives.substack.com/p/860" target="_blank" rel="noopener noreferrer">在暴君活着的时候就喊出反对：文革中的公民抗争</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -116,10 +119,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

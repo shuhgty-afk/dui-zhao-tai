@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="同一个女人，同一份司法鉴定，同一个检察院。两个人构成强奸，一个人是在“组建家庭”。">
 <title>李宇琛｜国耻，我看山西和顺女硕士案的“组建家庭”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>李宇琛｜国耻，我看山西和顺女硕士案的“组建家庭”</h1>
-<div class="meta">2026-11-16 · 中国数字时代、自由微信 · 两源报道</div>
+<p class="meta">2026-11-16 · 中国数字时代、自由微信 · 两源报道</p>
 <p>同一个女人，同一份司法鉴定，同一个检察院。两个人构成强奸，一个人是在“组建家庭”。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由微信 2026-11-16 <a href="https://freewechat.com/a/MzcwNjQ0MTMyNA==/2247484275/1" target="_blank" rel="noopener noreferrer">李宇琛｜国耻，我看山西和顺女硕士案的“组建家庭”</a></li><li>中国数字时代 2026-11-13 <a href="https://chinadigitaltimes.net/chinese/733862.html" target="_blank" rel="noopener noreferrer">【404文库】李宇琛｜国耻，我看山西和顺女硕士案的“组建家庭”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

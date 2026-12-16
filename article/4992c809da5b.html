@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="作者｜汤一涛 编辑｜靖宇 一年前，AI 漫剧还被当作微短剧里的一个细分品类。眼下，AI 剧已经成了短剧行业绕不开的主角。 8 月上线的 AI 短剧《持械入宋》，全网播放量突破了 180 亿。做出它的，是 6 个分散在全国各地、从没见过面的非科班创作者。 这一年里，AI 影像生成赛">
 <title>从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产</h1>
-<div class="meta">2026-12-14 · 极客公园 · 单源未证实</div>
+<p class="meta">2026-12-14 · 极客公园 · 单源未证实</p>
 <p>作者｜汤一涛 编辑｜靖宇 一年前，AI 漫剧还被当作微短剧里的一个细分品类。眼下，AI 剧已经成了短剧行业绕不开的主角。 8 月上线的 AI 短剧《持械入宋》，全网播放量突破了 180 亿。做出它的，是 6 个分散在全国各地、从没见过面的非科班创作者。 这一年里，AI 影像生成赛道，改变发生在何处？ 在极客公园创新大会 2027，和即梦联合推出的 Al 创作专场，娱乐资本论创始人郑道森和两位即梦创作者进行了深谈：一位是 OST 传媒 AIGC 负责人李振杰，一位是《持械入宋》总制片、总编李朝华。 这两位即梦创作者代表了 Al 影像的两种做法。 OST 是一家传统 MCN 机构，今年 5 月起全员转向 AI 生产，自产内容 80% 以</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>极客公园 2026-12-14 <a href="http://www.geekpark.net/news/375370" target="_blank" rel="noopener noreferrer">从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

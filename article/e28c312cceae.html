@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据民生观察 2026 年 12 月 2 日报道，2026 年 11 月 27 日 15 时 30 分许，江苏省张家港市公安局后塍派出所民警到访民李秀萍家门口，强制将她带走、押往市局办案中心，随后又到她家中抢走她的手机；其丈夫刘网生要求抢走手机的民警出具手续，民警称会给李秀萍。11">
 <title>张家港访民李秀萍再遭强制传唤：11 月 27 日在家门口被带走，手机被抢走，获释时未拿到传唤证与扣押手续</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>张家港访民李秀萍再遭强制传唤：11 月 27 日在家门口被带走，手机被抢走，获释时未拿到传唤证与扣押手续</h1>
-<div class="meta">2026-12-02 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-02 · 明证中国 · 单源未证实</p>
 <p>据民生观察 2026 年 12 月 2 日报道，2026 年 11 月 27 日 15 时 30 分许，江苏省张家港市公安局后塍派出所民警到访民李秀萍家门口，强制将她带走、押往市局办案中心，随后又到她家中抢走她的手机；其丈夫刘网生要求抢走手机的民警出具手续，民警称会给李秀萍。11 月 28 日凌晨李秀萍获释时，既未拿到扣押手机的手续，也未拿到传唤证。11 月 28 日她到后塍派出所索要传唤证与扣押、检查手机的法定手续，民警以“今天是休息日不出具手续”为由拒绝；11 月 30 日她再次前往，派出所负责人严奇敏（警号 249845）以“口头传唤不给传唤证”为由拒绝出具。报道并称，张家港市公安局以类似手段对访民实施滥权传唤，已有近百人受害</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-02 <a href="https://www.chinarightsrecord.org/article/li-xiuping-zhangjiagang-second-summons-phone-seized-2026" target="_blank" rel="noopener noreferrer">张家港访民李秀萍再遭强制传唤：11 月 27 日在家门口被带走，手机被抢走，获释时未拿到传唤证与扣押手续</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

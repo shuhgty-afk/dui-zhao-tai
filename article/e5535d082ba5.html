@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="我读到王英证言里那个细节的时候，手边正好有一杯凉透了的茶。判决书第九十七页，那个叫王英的女人向司法机关回忆，2023年国庆前后，她求景树仁帮忙发帖讨要镇政府欠了她快六年的工程款。景树仁把帖子发出去了，帖子里关联了定西市领导的照片。王英说，别放领导照片吧。景树仁说， 不放没人看 。">
 <title>【404文库】暗角与光｜“傻子”保安替人喊了一声，然后被关了进去</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】暗角与光｜“傻子”保安替人喊了一声，然后被关了进去</h1>
-<div class="meta">2026-11-24 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-11-24 · 中国数字时代·404文库 · 单源未证实</p>
 <p>我读到王英证言里那个细节的时候，手边正好有一杯凉透了的茶。判决书第九十七页，那个叫王英的女人向司法机关回忆，2023年国庆前后，她求景树仁帮忙发帖讨要镇政府欠了她快六年的工程款。景树仁把帖子发出去了，帖子里关联了定西市领导的照片。王英说，别放领导照片吧。景树仁说， 不放没人看 。王英说，那会不会有风险。景树仁说， 可能会被以寻衅滋事追究，但没人告就没人管 。</p>
 <p>王英提出给辛苦费。景树仁说，都是老乡，就当帮忙，婉拒了。</p>
 <p>我反复读这一段。一个保安，初中文化，月薪三千，每个月只给自己留两百块，其余寄回陇西老家。他比谁都清楚那张照片意味着什么。他知道“寻衅滋事”四个字的分量，他知道自己在法律边缘上走。可他还是发了。他没要钱。一分都没要。</p>
@@ -57,6 +59,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>本文事实部分综合自财新、新黄河等媒体报道及公开判决书内容，王英证言细节引自判决书第九十七页。文中观点、情感表达及文学化叙述系作者个人感慨，不代表任何机构立场。案件二审尚未审结，最终结果以法院生效裁判为准。一束微弱但持续的光，在暗角里走动，照亮、记录。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-11-24 <a href="https://chinadigitaltimes.net/chinese/734197.html" target="_blank" rel="noopener noreferrer">【404文库】暗角与光｜“傻子”保安替人喊了一声，然后被关了进去</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -70,10 +73,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="【编者按】2026年，中国经济稳健前行，实现“十五五”良好开局。展望2027年，外部环境不确定性依旧，自身转型发展处在关键时期，需要克服不少困难。推动经济持续向新向优向好发展，很大程度要看对那些结构性问题和关键矛盾的处理，能否做到“把握新情况，争取主动权”。中央经济工作会议已定调">
 <title>上观时评｜激发内需新潜力·展望2027①</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>上观时评｜激发内需新潜力·展望2027①</h1>
-<div class="meta">2026-12-14 · 中新网财经 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中新网财经 · 单源未证实</p>
 <p>【编者按】2026年，中国经济稳健前行，实现“十五五”良好开局。展望2027年，外部环境不确定性依旧，自身转型发展处在关键时期，需要克服不少困难。推动经济持续向新向优向好发展，很大程度要看对那些结构性问题和关键矛盾的处理，能否做到“把握新情况，争取主动权”。中央经济工作会议已定调部署，解放日报·上观新闻今日起推出“展望2027”系列经济评论——对2027年的中国经济，我们有充足的理由抱以更大期待。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748619.shtml" target="_blank" rel="noopener noreferrer">上观时评｜激发内需新潜力·展望2027①</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

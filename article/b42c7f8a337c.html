@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月7日 12:57 来源： 第1眼TV-华龙网">
 <title>2026年大学生新文科实践创新大赛全国总决赛在渝举行</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>2026年大学生新文科实践创新大赛全国总决赛在渝举行</h1>
-<div class="meta">2026-12-14 · 中新网体育、华龙网 · 两源报道</div>
+<p class="meta">2026-12-14 · 中新网体育、华龙网 · 两源报道</p>
 <p>2026年12月7日 12:57 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 秦思思）12月4日至6日，2026年大学生新文科实践创新大赛全国总决赛在重庆大学举行。</p>
 <p>据悉，“大学生新文科实践创新大赛”是面向在校大学生举办的校园赛事，以“更思政、更实战、更融合、更创新、更智能”为核心目标。本届大赛以“融创赋能、实践致新”为主题，设置文史哲、经管法、教育、艺术四个学科组别。</p>
@@ -44,6 +46,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>本次大赛由全国新文科教育研究中心主办、重庆大学承办。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1579484127958626304.html" target="_blank" rel="noopener noreferrer">2026年大学生新文科实践创新大赛全国总决赛在渝举行</a></li><li>中新网体育 2026-12-14 <a href="https://www.chinanews.com.cn/ty/2026/12-14/10748262.shtml" target="_blank" rel="noopener noreferrer">2026年全国智能魔方大赛在广州举行</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -57,10 +60,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

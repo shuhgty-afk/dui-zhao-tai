@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月3日，安徽省马鞍山市云湖万象小区，一台四足机器人驮着快递，穿门廊、爬楼梯，把快件送到住户门口。 这一场景，发生在2026人形机器人与具身智能实景实训挑战赛的测试赛上。 2026人形机器人与具身智能实景实训挑战赛的赛场上，智能机器人正在分拣包裹。毕琛摄 赛事由马鞍山市政府、中">
 <title>安徽向上丨马鞍山雨山区：钢城来了“新工人”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>安徽向上丨马鞍山雨山区：钢城来了“新工人”</h1>
-<div class="meta">2026-12-14 · 人民网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 人民网 · 单源未证实</p>
 <p>12月3日，安徽省马鞍山市云湖万象小区，一台四足机器人驮着快递，穿门廊、爬楼梯，把快件送到住户门口。 这一场景，发生在2026人形机器人与具身智能实景实训挑战赛的测试赛上。 2026人形机器人与具身智能实景实训挑战赛的赛场上，智能机器人正在分拣包裹。毕琛摄 赛事由马鞍山市政府、中国电子学会、世界机器人合作组织共同主办，设13个赛项，吸引全国100余支队伍参加。 把赛场搬进小区、搬进车间，正是这场比赛的不同之处。物流分拣、社区配送、商超补货、物料搬运，赛项都指向同一个词——实景实训。12月3日起的测试赛，机器人进了邮政处理中心、工厂车间和居民小区。 这样一场比赛，为什么落在马鞍山、落在雨山区？ 2026人形机器人与具身智能实景实训挑战</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>人民网 2026-12-14 <a href="http://ah.people.com.cn/n2/2026/1214/c227131-41778469.html" target="_blank" rel="noopener noreferrer">安徽向上丨马鞍山雨山区：钢城来了“新工人”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

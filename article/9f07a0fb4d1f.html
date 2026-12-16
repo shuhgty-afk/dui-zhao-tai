@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="老读者都知道，我这自媒体工作朝不保夕的，因为总是瞎说大实话，隔三差五就被禁言停工了。所以，一直在想换个新工作，最好是门槛不高但是能年入几百万的那种。 官方媒体的报道，振奋人心啊！不过考虑到里面还报道过股民4天人均赚4.7万，劝大家还是谨慎一些，莫要冲动行事才好。">
 <title>建设性意见｜急死了！想换份年入800万的工作，不知道挑哪个好……</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>建设性意见｜急死了！想换份年入800万的工作，不知道挑哪个好……</h1>
-<div class="meta">2026-11-22 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-11-22 · 中国数字时代 · 单源未证实</p>
 <p>老读者都知道，我这自媒体工作朝不保夕的，因为总是瞎说大实话，隔三差五就被禁言停工了。所以，一直在想换个新工作，最好是门槛不高但是能年入几百万的那种。 官方媒体的报道，振奋人心啊！不过考虑到里面还报道过股民4天人均赚4.7万，劝大家还是谨慎一些，莫要冲动行事才好。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-11-22 <a href="https://chinadigitaltimes.net/chinese/734138.html" target="_blank" rel="noopener noreferrer">建设性意见｜急死了！想换份年入800万的工作，不知道挑哪个好……</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

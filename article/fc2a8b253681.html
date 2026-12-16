@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="曾列入最高检察院工作报告经典案例的甘肃兰州监狱服刑者马龙致死案，经长达三年多检方抗诉、二审维持、再审发回重审等审理程序后，于2026年11月13日迎来重审一审判决，原审被告人马志强等四名兰州监狱狱警，因犯故意伤害等罪被判十一年六个月至五年有期徒刑。">
 <title>财新｜兰州四狱警因故意伤害获刑 13年前殴打致死服刑者</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>财新｜兰州四狱警因故意伤害获刑 13年前殴打致死服刑者</h1>
-<div class="meta">2026-11-24 · 自由档案馆 · 单源未证实</div>
+<p class="meta">2026-11-24 · 自由档案馆 · 单源未证实</p>
 <p>曾列入最高检察院工作报告经典案例的甘肃兰州监狱服刑者马龙致死案，经长达三年多检方抗诉、二审维持、再审发回重审等审理程序后，于2026年11月13日迎来重审一审判决，原审被告人马志强等四名兰州监狱狱警，因犯故意伤害等罪被判十一年六个月至五年有期徒刑。</p>
 <p>2013年3月26日，兰州监狱服刑人员马龙死亡，殁年42岁。事后狱方告知其家人，马龙死于心梗。两天后，马龙被匆匆火化。</p>
 <p>马龙亡故后，家人曾接到多个匿名电话称，马龙系被监管人员殴打致死。马龙家人开始通过网络喊冤，连续多年向甘肃省政府及检察机关举报。期间，甘肃省监狱管理局、兰州市检察院、兰州监狱等部门相继做过四次调查，结论均是“没有证据表明马龙是被狱警殴打致死”。直至最高检第七巡回组2021年5月在兰州监狱巡回检察期间发现线索，交办甘肃检察机关立案侦查，经最高检多次督办，被人为掩盖八年的马龙死亡真相渐露。</p>
@@ -63,6 +65,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>2023年11月，景泰法院原一审期间，马龙亲属代理律师曾当庭表示，此案被隐匿、掩盖长达八年，没有兰州监狱、兰州市检察院大沙坪检察分院及上级监管部门众多责任人配合、隐瞒、掩饰，区区四个狱警无法瞒天过海。他们已向最高检察院、甘肃省检察院等机关提出刑事控告，要求追究上述单位及相关部门共12名责任人滥用职权、玩忽职守、包庇犯罪的法律责任。今逾三年，未获回复。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-11-24 <a href="https://iwantrun.com/archive/18278.html" target="_blank" rel="noopener noreferrer">财新｜兰州四狱警因故意伤害获刑 13年前殴打致死服刑者</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -76,10 +79,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

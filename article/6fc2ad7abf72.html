@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，艾利和现已在京东上架一款 LP1000 桌面黑胶唱片机，该产品采用碳纤维唱臂结构，转盘支持发光， 定价为 2299 元 。 京东 艾利和 LP1000 黑胶唱片机 2299 元 直达链接 LP1000 尺寸为 449 × 356 × 115 mm">
 <title>艾利和推出 LP1000 桌面黑胶唱片机：碳纤维唱臂结构、转盘支持发光，2299 元</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>艾利和推出 LP1000 桌面黑胶唱片机：碳纤维唱臂结构、转盘支持发光，2299 元</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，艾利和现已在京东上架一款 LP1000 桌面黑胶唱片机，该产品采用碳纤维唱臂结构，转盘支持发光， 定价为 2299 元 。 京东 艾利和 LP1000 黑胶唱片机 2299 元 直达链接 LP1000 尺寸为 449 × 356 × 115 mm，提供黑白双色可选，其整体采用立体切面前面板造型，机身边角线条利落，使不同切面在光线下呈现出分明的明暗层次。同时配备发光转盘，播放时可散发出柔和光晕。 在核心唱臂结构方面，该机型配备碳纤维直型动态平衡唱臂，并内置纯机械抗侧滑机构，以平衡播放时向内的侧滑力，帮助唱针稳定循迹。其有效臂长为 218 mm，轴间距为 200 mm，超距为 18 mm，补偿角为 24</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/489.htm" target="_blank" rel="noopener noreferrer">艾利和推出 LP1000 桌面黑胶唱片机：碳纤维唱臂结构、转盘支持发光，2299 元</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

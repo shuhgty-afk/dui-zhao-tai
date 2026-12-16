@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>窑洞深处的烟灰与鲜花：2026年，当我来到夹边沟</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>窑洞深处的烟灰与鲜花：2026年，当我来到夹边沟</h1>
-<div class="meta">2026-10-29 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-10-29 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>夹边沟位于甘肃酒泉市境内，巴丹吉林沙漠的边缘。1957年，这里成为劳教农场，三年间关押了3000多人，其中大部分人是被打成“右派”的知识分子和干部。许多人在此因饥饿、寒冷和超负荷劳动死亡。半个多世纪以来，除了一些执着不懈的民间历史研究者，这段历史鲜少被人公开讨论，如同这片至今依旧荒芜的土地，几乎被人遗忘。</p>
 <p>2026年的夏天，作为一名“九零后”，我终于来到这里，一探这个毛泽东时代的劳改集中营在今天的样貌。</p>
@@ -131,6 +133,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-10-29 <a href="https://chinaunofficialarchives.substack.com/p/2026-e4f" target="_blank" rel="noopener noreferrer">窑洞深处的烟灰与鲜花：2026年，当我来到夹边沟</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -144,10 +147,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

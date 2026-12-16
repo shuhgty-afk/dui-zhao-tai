@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据《聚焦中国》2026 年 11 月 23 日的深度报道，四川宜宾江安县女子周沁玲（生于 1973 年）因上访维权，2023 年 7 月 27 日至 12 月 29 日先后被两次送入精神病医院、共被关押 155 天，其中第二次在江安县康复医院连续住院 142 天。2025 年 7">
 <title>四川江安女子周沁玲“被精神病”155天后30多起诉讼维权：宜宾中院2025年确认送医行为违法，2026年6月把国家卫健委告上北京法庭</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>四川江安女子周沁玲“被精神病”155天后30多起诉讼维权：宜宾中院2025年确认送医行为违法，2026年6月把国家卫健委告上北京法庭</h1>
-<div class="meta">2026-11-24 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-24 · 明证中国 · 单源未证实</p>
 <p>据《聚焦中国》2026 年 11 月 23 日的深度报道，四川宜宾江安县女子周沁玲（生于 1973 年）因上访维权，2023 年 7 月 27 日至 12 月 29 日先后被两次送入精神病医院、共被关押 155 天，其中第二次在江安县康复医院连续住院 142 天。2025 年 7 月 16 日，宜宾市中级人民法院作出（2025）川 15 行终 81 号判决，撤销江安县法院一审判决，确认江安县公安局 2023 年 8 月 9 日送其到康复医院作精神障碍诊断的行为违法。2026 年 6 月 25 日，周沁玲向北京市第一中级人民法院起诉国家卫生健康委员会，要求公开自贡市第五人民医院两名精神科医师的执业证书。她现已成为“被精神病”受害者的维</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-24 <a href="https://www.chinarightsrecord.org/article/zhou-qinling-forced-psychiatric-detention-2026" target="_blank" rel="noopener noreferrer">四川江安女子周沁玲“被精神病”155天后30多起诉讼维权：宜宾中院2025年确认送医行为违法，2026年6月把国家卫健委告上北京法庭</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

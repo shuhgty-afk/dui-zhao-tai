@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="劳动者处境 分析或评论深度报道或非虚构写作 工作时间 工作 工资报酬 企业管理 灵活就业/零工经济/平台劳动 就业 劳动条件 派遣劳动/外包工作 裁员 离职辞退（包含遭到裁员或逼退） 绩效考核 失业 制造业 白领受雇者">
 <title>“降本增效”的死胡同：当每一家企业都在“理智地”裁员降薪，整个社会将走向何方？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>“降本增效”的死胡同：当每一家企业都在“理智地”裁员降薪，整个社会将走向何方？</h1>
-<div class="meta">2026-12-08 · 工劳网 · 单源未证实</div>
+<p class="meta">2026-12-08 · 工劳网 · 单源未证实</p>
 <p>劳动者处境 分析或评论深度报道或非虚构写作 工作时间 工作 工资报酬 企业管理 灵活就业/零工经济/平台劳动 就业 劳动条件 派遣劳动/外包工作 裁员 离职辞退（包含遭到裁员或逼退） 绩效考核 失业 制造业 白领受雇者</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>工劳网 2026-12-08 <a href="https://search.laborinfocn2.com/articles/113502" target="_blank" rel="noopener noreferrer">“降本增效”的死胡同：当每一家企业都在“理智地”裁员降薪，整个社会将走向何方？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

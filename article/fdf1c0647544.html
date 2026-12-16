@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="百亿市值的老牌煤企，与自家第二大股东，在同一天收到了证监会的立案告知书。">
 <title>冀中能源与二股东同日被立案：关联交易频超额度，同业竞争十余年未决</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>冀中能源与二股东同日被立案：关联交易频超额度，同业竞争十余年未决</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>百亿市值的老牌煤企，与自家第二大股东，在同一天收到了证监会的立案告知书。</p>
 <p>12月13日晚间， 冀中能源 （000937.SZ）发布公告称，公司及关联方冀中能源峰峰集团有限公司（以下简称&amp;ldquo;峰峰集团&amp;rdquo;）于12月12日收到中国证监会《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，证监会决定对二者立案。</p>
 <p>14日，公司股票低开低走，盘中最低触及3.89元，创下近百日新低。截至收盘，报3.91元，最新市值152亿元，年内累计跌幅27.32%。</p>
@@ -64,6 +66,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8240028.html" target="_blank" rel="noopener noreferrer">冀中能源与二股东同日被立案：关联交易频超额度，同业竞争十余年未决</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -77,10 +80,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

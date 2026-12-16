@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据维权网 2026 年 11 月 30 日刊发的消息，江苏无锡 77 岁的陆琴媛 11 月 27 日被无锡市公安局新吴分局警察从家中带至分局，一名副局长出面给她 10 万元、要求她签署保证书、与维权人士沈爱斌断绝来往，陆琴媛拒绝，称自己经历过文革、指警方如土匪。维权网称，陆琴媛一">
 <title>无锡77岁陆琴媛被警方带走：副局长出价10万元、要求签保证书与沈爱斌断绝来往，她拒绝</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>无锡77岁陆琴媛被警方带走：副局长出价10万元、要求签保证书与沈爱斌断绝来往，她拒绝</h1>
-<div class="meta">2026-12-01 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-01 · 明证中国 · 单源未证实</p>
 <p>据维权网 2026 年 11 月 30 日刊发的消息，江苏无锡 77 岁的陆琴媛 11 月 27 日被无锡市公安局新吴分局警察从家中带至分局，一名副局长出面给她 10 万元、要求她签署保证书、与维权人士沈爱斌断绝来往，陆琴媛拒绝，称自己经历过文革、指警方如土匪。维权网称，陆琴媛一年多来遭非法拘禁、监视与抄家。本记录定性为持续核实。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-01 <a href="https://www.chinarightsrecord.org/article/lu-qinyuan-wuxi-police-pressure-2026" target="_blank" rel="noopener noreferrer">无锡77岁陆琴媛被警方带走：副局长出价10万元、要求签保证书与沈爱斌断绝来往，她拒绝</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

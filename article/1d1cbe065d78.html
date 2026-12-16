@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="在东京的 Apple Game Showcase 现场，我用 iPhone Duo 把《绝区零》的几种游玩形态都试了一遍。外屏、内屏，横着玩、竖着玩，切换起来都很顺畅。">
 <title>专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」</h1>
-<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p class="meta">2026-12-14 · 爱范儿 · 单源未证实</p>
 <p>在东京的 Apple Game Showcase 现场，我用 iPhone Duo 把《绝区零》的几种游玩形态都试了一遍。外屏、内屏，横着玩、竖着玩，切换起来都很顺畅。</p>
 <p>试完之后，我顺口问了米哈游开发者一个问题：能不能把手机半折起来，像任天堂 NDS 那样玩？上半屏显示游戏画面，下半屏放操作按键。</p>
 <p>他们没有一口回绝，反而给出了一个让我有点意外的回答：</p>
@@ -131,6 +133,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1700882?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -144,10 +147,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

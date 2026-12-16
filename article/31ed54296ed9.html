@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="很难想象在2026年，一个高中学生居然会因为多盛了一碗饭，遭遇三个老师的当场严厉批评，并且被恐吓说是“重大违纪”行为。">
 <title>读宋史的赵大胖｜为什么不能让学生多盛一碗饭？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>读宋史的赵大胖｜为什么不能让学生多盛一碗饭？</h1>
-<div class="meta">2026-12-12 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-12-12 · 中国数字时代 · 单源未证实</p>
 <p>很难想象在2026年，一个高中学生居然会因为多盛了一碗饭，遭遇三个老师的当场严厉批评，并且被恐吓说是“重大违纪”行为。</p>
 <p>这个神奇事件发生的背后逻辑是这样的。</p>
 <p>学校食堂实行的是包餐制，也就是说学生可以自主添饭，能吃多少就能添多少。学校为了避免有些学生眼大肚皮小，打了饭之后吃不完，就规定每次只能盛一碗饭，吃完了再去添。</p>
@@ -69,6 +71,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>你以你的思想为荣，我也以我的思想为荣，直到你们像那个学校的老师们一样，逼着我只能用同样的标准来服从这个统一节奏，那我就选择退学。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-12-12 <a href="https://chinadigitaltimes.net/chinese/734931.html" target="_blank" rel="noopener noreferrer">读宋史的赵大胖｜为什么不能让学生多盛一碗饭？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -82,10 +85,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

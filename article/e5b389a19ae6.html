@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="近日，茶百道等多家连锁品牌推出“苹果糖”新品，门店员工除了做日常的工作之外，还要现场熬糖，但做这款新品高温、容易烫伤人、失败率高，结果导致员工加班频繁，不胜其扰，网友纷纷喊话下架。网红产品的甜不该以一线员工吃苦为代价。">
 <title>马上评｜甜甜的苹果糖，最后苦的却是基层员工？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>马上评｜甜甜的苹果糖，最后苦的却是基层员工？</h1>
-<div class="meta">2026-12-14 · 澎湃 · 单源未证实</div>
+<p class="meta">2026-12-14 · 澎湃 · 单源未证实</p>
 <p>近日，茶百道等多家连锁品牌推出“苹果糖”新品，门店员工除了做日常的工作之外，还要现场熬糖，但做这款新品高温、容易烫伤人、失败率高，结果导致员工加班频繁，不胜其扰，网友纷纷喊话下架。网红产品的甜不该以一线员工吃苦为代价。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>澎湃 2026-12-14 <a href="https://m.thepaper.cn/newsDetail_forward_34694869" target="_blank" rel="noopener noreferrer">马上评｜甜甜的苹果糖，最后苦的却是基层员工？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

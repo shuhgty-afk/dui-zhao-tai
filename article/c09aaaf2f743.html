@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="我国牵头制定全球首个法定数字货币ISO国际标准，明确十一类安全威胁">
 <title>【Fintech 周报】高盛预计中国银行股将继续跑赢大盘；基金密集上调风险等级</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【Fintech 周报】高盛预计中国银行股将继续跑赢大盘；基金密集上调风险等级</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>我国牵头制定全球首个法定数字货币ISO国际标准，明确十一类安全威胁</p>
 <p>由我国牵头制定的全球首个法定数字货币领域ISO国际标准&amp;mdash;&amp;mdash;《数字货币硬件钱包安全参考模型》（ISO 13133:2026）近日正式发布。该标准历时五年完成，来自美国、英国、德国、日本、澳大利亚、巴西等20多个国家的业务、技术、安全及标准化专家参与讨论。</p>
 <p>此次标准明确了十一大类安全威胁，包括数字货币、交易、密码、通信、认证、隐私、软硬件、风险管理、应急响应、监控和供应链安全，并设定配套安全目标：保障密钥与用户资产的机密性、完整性和不可否认性；防范交易指令被篡改、重放和伪造；落实用户隐私可控、最小化采集与脱敏保护；保障供应链各环节可信，抵御恶意植入风险；建立健全漏洞管理、应急处置与持续监控机制等。</p>
@@ -73,6 +75,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239986.html" target="_blank" rel="noopener noreferrer">【Fintech 周报】高盛预计中国银行股将继续跑赢大盘；基金密集上调风险等级</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -86,10 +89,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

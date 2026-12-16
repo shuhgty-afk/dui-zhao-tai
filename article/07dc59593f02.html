@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="刚刚获知，长期关注劳动者权益的自媒体“恰帕斯东风电视机”主编冯睿已被广东警方刑拘23天。 冯睿是9月14日被广州市公安局越秀分局以“寻衅滋事罪”刑事拘留，现羁押于广州市越秀区看守所。截至目前，已被刑事拘留23天。">
 <title>【404文库】牛肥马壮｜自媒体人冯睿（小五）被广州警方刑拘</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】牛肥马壮｜自媒体人冯睿（小五）被广州警方刑拘</h1>
-<div class="meta">2026-10-07 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-10-07 · 中国数字时代·404文库 · 单源未证实</p>
 <p>刚刚获知，长期关注劳动者权益的自媒体“恰帕斯东风电视机”主编冯睿已被广东警方刑拘23天。 冯睿是9月14日被广州市公安局越秀分局以“寻衅滋事罪”刑事拘留，现羁押于广州市越秀区看守所。截至目前，已被刑事拘留23天。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-10-07 <a href="https://chinadigitaltimes.net/chinese/732662.html" target="_blank" rel="noopener noreferrer">【404文库】牛肥马壮｜自媒体人冯睿（小五）被广州警方刑拘</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

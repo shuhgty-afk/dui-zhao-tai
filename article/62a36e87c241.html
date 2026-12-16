@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="本期新闻，很多人付出了各种不同的代价。美国商业帝国的CEO丢掉工作，中国的挖掘机司机被警察带走，俄罗斯的青年被逐出公园，香港的悼念活动被抹掉名字。闹出最大动静的人，身后还有千亿身家，而那些只想要回一点点东西的人，付出的却是全部。">
 <title>水瓶周报｜间谍疑云后再曝婚外情，黄仁勋引咎辞职；中国通过首部反跨境腐败法；陕西男子开挖掘机“反向强拆”政府大楼</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>水瓶周报｜间谍疑云后再曝婚外情，黄仁勋引咎辞职；中国通过首部反跨境腐败法；陕西男子开挖掘机“反向强拆”政府大楼</h1>
-<div class="meta">2026-11-17 · 水瓶纪元 · 单源未证实</div>
+<p class="meta">2026-11-17 · 水瓶纪元 · 单源未证实</p>
 <p>本期新闻，很多人付出了各种不同的代价。美国商业帝国的CEO丢掉工作，中国的挖掘机司机被警察带走，俄罗斯的青年被逐出公园，香港的悼念活动被抹掉名字。闹出最大动静的人，身后还有千亿身家，而那些只想要回一点点东西的人，付出的却是全部。</p>
 <p>间谍疑云后再曝婚外情，英伟达CEO黄仁勋引咎辞职</p>
 <p>“人工智能技术已成为美国国家安全的关键领域，这意味着即使是行业领袖的私人关系，也可能成为潜在的安全漏洞。”——市场研究机构eMarketer高级分析师海肯 （Asa Hiken） 向 美联社 表示</p>
@@ -116,6 +118,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>我们会根据简历和作品进行了解，并与合适的申请者进一步沟通。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>水瓶纪元 2026-11-17 <a href="https://aquarianhq.substack.com/p/112026-newsletter-03" target="_blank" rel="noopener noreferrer">水瓶周报｜间谍疑云后再曝婚外情，黄仁勋引咎辞职；中国通过首部反跨境腐败法；陕西男子开挖掘机“反向强拆”政府大楼</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -129,10 +132,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

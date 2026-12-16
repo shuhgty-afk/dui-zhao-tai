@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据聚焦中国（ChinaFocus）10 月 31 日发表的综述报道，江苏无锡维权人士朱正明 10 月 27 日迎来监视居住期满之日，却在同一天改遭另一份处罚：无锡市公安局梁溪分局作出《解除监视居住决定书》（编号梁公（治）解监字〔2026〕7 号）的同时，又以“阻碍执行职务”为由决">
 <title>无锡访民在五中全会期间接连遭拦截：朱正明监视居住期满后先遭拘留十天，期满又被强制取保候审</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>无锡访民在五中全会期间接连遭拦截：朱正明监视居住期满后先遭拘留十天，期满又被强制取保候审</h1>
-<div class="meta">2026-10-31 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-10-31 · 明证中国 · 单源未证实</p>
 <p>据聚焦中国（ChinaFocus）10 月 31 日发表的综述报道，江苏无锡维权人士朱正明 10 月 27 日迎来监视居住期满之日，却在同一天改遭另一份处罚：无锡市公安局梁溪分局作出《解除监视居住决定书》（编号梁公（治）解监字〔2026〕7 号）的同时，又以“阻碍执行职务”为由决定对他行政拘留十天；拘留所 27 日没有收人，28 日上午他还是被押了进去。综述称，同一时期无锡还有多名访民在出行途中或家门口被拦：10 月 26 日惠山区访民樊永平准备从无锡火车站去南京时被山北派出所相关人员拦下并带回，梁溪区访民姜龙妹也在无锡火车站被属地公安带回；10 月 27 日锡山区访民顾学星抵达北京南站后遭无锡驻京人员拦截，随后被带回无锡。综述把这</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-10-31 <a href="https://www.chinarightsrecord.org/article/wuxi-petitioners-interception-fifth-plenum-2026" target="_blank" rel="noopener noreferrer">无锡访民在五中全会期间接连遭拦截：朱正明监视居住期满后先遭拘留十天，期满又被强制取保候审</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

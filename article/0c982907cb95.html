@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="宝马在中国市场推开了新世代大门。 11 月 25 日，新世代 BMW iX3 正式上市并开启客户交付；两天后的广州车展上，专为中国市场打造的新世代首款轿车 BMW i3 上市并开放订购，计划于明年 1 月起陆续交车。">
 <title>真功夫造好车，宝马新世代亮出体系底气</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>真功夫造好车，宝马新世代亮出体系底气</h1>
-<div class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</p>
 <p>宝马在中国市场推开了新世代大门。 11 月 25 日，新世代 BMW iX3 正式上市并开启客户交付；两天后的广州车展上，专为中国市场打造的新世代首款轿车 BMW i3 上市并开放订购，计划于明年 1 月起陆续交车。</p>
 <p>同场公布的，还有一张排得颇满的产品时间表： 2027 年，近 20 款搭载新世代技术集群的全新及改款 BMW 车型将陆续进入中国，覆盖几乎所有核心细分市场，纯电与燃油车型都在其中。两款主力车型打头，宝马在华的动作已跨过单款车型的技术验证，进入全谱系换代的实施阶段。</p>
 <p>此时的中国汽车市场，也在经历一轮竞争重心的迁移：续航、屏幕与辅助驾驶陆续走入常规配置单，购车者的目光重新落回整车安全验证、油电协同演进，以及车企与本土技术伙伴的协作深度。一轮覆盖近 20 款车型的集中换代，需要足够扎实的底层能力托举——从 新世代 “双子星”的“入门即高配”、沈阳 生产 基地的 智能制造 ，到本土供应链的深度协同，宝马新世代亮出的，是一家跨国豪华品牌在中国沉淀多年的体系厚度。</p>
@@ -63,6 +65,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>*以上内容不构成投资建议，不代表刊登 平台 之观点，市场有风险，投资需谨慎，请独立判断和决策。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华尔街见闻 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+%E7%9C%9F%E5%8A%9F%E5%A4%AB%E9%80%A0%E5%A5%BD%E8%BD%A6%EF%BC%8C%E5%AE%9D%E9%A9%AC%E6%96%B0%E4%B8%96%E4%BB%A3%E4%BA%AE%E5%87%BA%E4%BD%93%E7%B3%BB%E5%BA%95%E6%B0%94" target="_blank" rel="noopener noreferrer">真功夫造好车，宝马新世代亮出体系底气</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -76,10 +79,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

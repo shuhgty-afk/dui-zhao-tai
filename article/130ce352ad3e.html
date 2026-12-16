@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="提到甲醛，很多人都会心头一紧——新家装修完到底什么时候能住？哪家检测机构最靠谱？短视频里那些吓人的案例到底是真是假？近日，针对当前室内空气甲醛检测和治理市场乱象，中国消费者协会等联合发布消费提示，别让“甲醛焦虑”掏空你的钱包。">
 <title>甲醛焦虑不能成了这些人的黑心生意｜新闻我来说</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,21 +26,23 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>甲醛焦虑不能成了这些人的黑心生意｜新闻我来说</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>提到甲醛，很多人都会心头一紧——新家装修完到底什么时候能住？哪家检测机构最靠谱？短视频里那些吓人的案例到底是真是假？近日，针对当前室内空气甲醛检测和治理市场乱象，中国消费者协会等联合发布消费提示，别让“甲醛焦虑”掏空你的钱包。</p>
 <p>甲醛是室内空气中最常见的污染物之一，世界卫生组织将其列为一类致癌物。特别是儿童、孕妇和老年人对甲醛更为敏感，健康风险更高。大家谨慎对待，这份警惕是应该的。</p>
 <p>然而，某些无良商家利用公众对健康安全的重视，把渲染焦虑做成了一门生意。有人大肆宣传“家具装饰叠加超标”“无醛不成胶”等，再恶意调高检测数值，诱导消费者购买高价治理服务；有商家伪造检测数据、出具虚假报告，同一房屋经不同商家检测结果相差数倍；还有商家以“24小时即可入住”“除醛率99%”等绝对化表述开展营销……总结起来，都是“先吓唬人、再忽悠钱”的套路。</p>
 <p>开窗通风是降低室内甲醛浓度最简单、最经济、最有效的手段。从优选建材家居，到甄别检测机构，大家一定要擦亮眼睛。当然，要真正化解焦虑，不能光劝消费者，源头治理才是根本。相关行业要持续严守标准，把好出厂关口；监管部门要紧盯甲醛检测、治理市场，打击各类虚假宣传。标准摸得着、服务信得过，大家才能住得安心。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fa129e4b0e42f8f04212d" target="_blank" rel="noopener noreferrer">甲醛焦虑不能成了这些人的黑心生意｜新闻我来说</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -53,10 +56,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

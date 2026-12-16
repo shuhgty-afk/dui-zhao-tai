@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="8月24日，据 @李老师不是你老师 公布的网民匿名投稿：网信办于今年6月曾下发指令要求全网“查删拦截”柴静关于王洪文的视频节目，并要求全方位处理“切片+局部+文字+音频”等。">
 <title>【真理部指令】全网查删柴静关于王洪文的视频节目</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【真理部指令】全网查删柴静关于王洪文的视频节目</h1>
-<div class="meta">2026-08-25 · 中国数字时代·真理部指令 · 单源未证实</div>
+<p class="meta">2026-08-25 · 中国数字时代·真理部指令 · 单源未证实</p>
 <p>8月24日，据 @李老师不是你老师 公布的网民匿名投稿：网信办于今年6月曾下发指令要求全网“查删拦截”柴静关于王洪文的视频节目，并要求全方位处理“切片+局部+文字+音频”等。</p>
 <p>请各平台，根据附件样本对视频切片添加局部+全部查删拦截，同时提取OCR文字直删拦截，并补充音频ASR拦截。</p>
 <p>禁令中所附图片为柴静5月30日发布的节目 《柴静回应王洪文节目质疑：行刑前被封口，史云峰案调查》 开场截图。（注：暂不确认指令仅针对该期还是该系列）</p>
@@ -45,6 +47,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>2025年11—12月，B站博主 @聊会电影吧 上传了电影《芳华》的三期解读视频，隐晦将男主角刘峰暗示为文革四人帮成员王洪文而迅速爆红，该系列播放量破千万，但最终被全面下架、封号。在“网左”叙事中，相貌英俊的王洪文是冲击既得利益阶层的草根力量，称其为“被时代牺牲的理想主义悲剧美男”，并被用来解构权威、表达不满。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·真理部指令 2026-08-25 <a href="https://chinadigitaltimes.net/chinese/730944.html" target="_blank" rel="noopener noreferrer">【真理部指令】全网查删柴静关于王洪文的视频节目</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -58,10 +61,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

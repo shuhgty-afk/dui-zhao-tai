@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（本文作者为 迈点，钛媒体经授权发布）">
 <title>亿元买楼，外资为何扎堆上海做公寓？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>亿元买楼，外资为何扎堆上海做公寓？</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>（本文作者为 迈点，钛媒体经授权发布）</p>
 <p>上海杨浦，君欣时代广场的一栋办公楼，闲置了一阵子。12月初，它以4.4亿元被一家加拿大资管机构买走，买主博枫还打算再掏8000万元，把它改成服务式公寓。</p>
 <p>差不多时间，城市另一头，新加坡的凯德接手了龙湖运营七年的冠寓华泾天街国际公寓；美国的华平联合三家外资寿险，以23.6亿元拿下嘉定两个保障性租赁住房；高瓴旗下的Rava Partners，正在和贝莱德谈一栋商办楼的收购，意向价6.34亿元。</p>
@@ -74,6 +76,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8238892.html" target="_blank" rel="noopener noreferrer">亿元买楼，外资为何扎堆上海做公寓？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -87,10 +90,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

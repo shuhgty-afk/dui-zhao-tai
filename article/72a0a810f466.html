@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026-12-13 18:01 发布于 重庆 上游新闻官方账号">
 <title>350个项目 5324.61亿元 川渝共建重点项目提前完成年度投资目标</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>350个项目 5324.61亿元 川渝共建重点项目提前完成年度投资目标</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026-12-13 18:01 发布于 重庆 上游新闻官方账号</p>
 <p>重庆市发展改革委消息，今年 1 — 11 月， 350 个 川渝共建重点项目 完成投资 5324.61 亿元， 年度投资完成率 104.37% ，提前一个月完成年度投资目标。</p>
 <p>这份进度表里，现代产业和科创项目跑得最快。现代产业、科技创新项目完成投资 2336.64 亿元， 超时序进度 26.69 个百分点。项目端也在密集“交卷”：重庆梁平 无人驾驶飞行器 综合项目 A01 总装厂房项目完工投产， 大明电子 （重庆）有限公司新建厂区项目 竣工验收 ，电流 AI 分析设备研发生产基地及 数字智慧平台 项目完工投用，南川区 山王坪 片区旅游综合服务配套设施花好月圆项目建设完成。</p>
@@ -41,6 +43,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>公共服务和生态环保项目的账本也在加快兑现。公共服务、生态环保项目完成投资 173.9 亿元， 超时序进度 10.79 个百分点。中心城区城镇 污水管道建设改造 工程项目有序推进，重庆中医药职业学院项目进入 收尾攻坚 阶段，铜遂 人才共育园 项目冲刺年底交付。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581576579223347200.html" target="_blank" rel="noopener noreferrer">350个项目 5324.61亿元 川渝共建重点项目提前完成年度投资目标</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -54,10 +57,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

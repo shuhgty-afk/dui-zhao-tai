@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2980亿元合作协议、主展区55.4万人参观、1146家企业参展，这是刚刚落幕的珠海航展留下的成绩单。数字背后，是中国航空产业链的持续升温，也隐藏着产业竞争重心的新变化。">
 <title>低空经济的深水区，资本开始押注“卖铲人”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>低空经济的深水区，资本开始押注“卖铲人”</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>2980亿元合作协议、主展区55.4万人参观、1146家企业参展，这是刚刚落幕的珠海航展留下的成绩单。数字背后，是中国航空产业链的持续升温，也隐藏着产业竞争重心的新变化。</p>
 <p>如果在低空馆里转一圈就会发现，整机厂仍然是聚光灯下的主角，但飞控、航电和动力企业参展、签约等亮相的机会明显增加，他们正在从幕后走向台前，成为投资人、运营方共同聚焦的核心议题。</p>
 <p>&amp;ldquo;随着越来越多整机项目进入试飞和适航阶段，大家开始更具体地看供应链。过去评估一个项目，首先关心的是哪款飞行器有机会做出来，现在还会接着问：这架飞机上的核心系统是谁做的，这家供应商的软件产品是否足够优秀和稳定？&amp;rdquo;</p>
@@ -70,6 +72,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8238945.html" target="_blank" rel="noopener noreferrer">低空经济的深水区，资本开始押注“卖铲人”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -83,10 +86,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

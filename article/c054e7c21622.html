@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年“新时代·好记者”全国巡讲活动首场报告会日前在京举行。8名来自全国各地的优秀新闻工作者依次登台，从多个维度讲述履职故事、分享职业感悟，为新闻战线带来了一堂鲜活生动的行业实践课。">
 <title>• “何为好记者”的答案，永远写在路上</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>• “何为好记者”的答案，永远写在路上</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>2026年“新时代·好记者”全国巡讲活动首场报告会日前在京举行。8名来自全国各地的优秀新闻工作者依次登台，从多个维度讲述履职故事、分享职业感悟，为新闻战线带来了一堂鲜活生动的行业实践课。</p>
 <p>今天，我们需要怎样的记者？报告会现场给出了答案。有人深耕民生领域，践行建设性舆论监督，为群众排忧解难；有人循着红色足迹再出发，重走历史发生地，在旧址与新貌间寻找跨越时空的呼应；有人将镜头对准大漠戈壁，耐心记录平凡奋斗者扎根边疆的坚韧信念；还有人抓住采访契机，用开放、从容、真诚的表达，向世界传递热气腾腾、不断向前的中国……这些看似不同的新闻实践，指向同一个价值坐标： 坚守新闻理想、不负初心所向，始终把时代所需、人民所盼作为新闻工作的出发点。</p>
 <p>这样的职业追求，在今天显得尤为重要。置身自媒体时代，信息供给空前丰沛，注意力却空前稀缺；人人都有麦克风，人人也都可能被算法“投喂”、被情绪裹挟；大模型仅凭若干关键词便写出一篇“报道”，可事实真相却不会自动浮现……可以说， 信息越是纷杂，越需要深入现场的核实、审慎严谨的判断。 从群众的急难愁盼，到基层的发展变化，再到历史的薪火相传，无论传播技术如何迭代，都需要记者走出去、沉下去，在真实的生活中发现问题、寻找答案。</p>
@@ -42,6 +44,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>时代的考题常新，“何为好记者”的答案，永远写在路上。今天的中国，正经历一场广泛而深刻的社会变革，乡村振兴的扎实步伐、科技创新的攻坚时刻、普通人的奋斗与梦想，都是这个时代最真实的底稿，都等待着新闻人去捕捉、去记录。把初心写在现场，方能在奔流不息的时代长河里，写下无愧于使命的新闻答卷。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1ba446e4b0e42f8f04054c" target="_blank" rel="noopener noreferrer">• “何为好记者”的答案，永远写在路上</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -55,10 +58,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

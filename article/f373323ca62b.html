@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，据易车报道，埃安 Ray7 新品发布会将于 12 月 16 日开启。官方表示， 届时将解锁 Ray7 带来的全新惊喜 。作为参考，现款车型售价 12.38 万元起，上市限时价 11.47 万元起。 IT之家了解到，现款埃安 Ray7 长宽高为 4">
 <title>埃安 Ray7 新品发布会 12 月 16 日开启，现款车型上市限时价 11.47 万元起</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>埃安 Ray7 新品发布会 12 月 16 日开启，现款车型上市限时价 11.47 万元起</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，据易车报道，埃安 Ray7 新品发布会将于 12 月 16 日开启。官方表示， 届时将解锁 Ray7 带来的全新惊喜 。作为参考，现款车型售价 12.38 万元起，上市限时价 11.47 万元起。 IT之家了解到，现款埃安 Ray7 长宽高为 4960×1900×1455mm，轴距 2920mm，采用低趴宽体设计，风阻系数低至 0.22Cd，面向年轻市场打造；座舱配备高通骁龙 8295P 座舱芯片，搭载 15.6 英寸 2.5K 高清中控屏 + 车手互联全覆盖。 该车搭载华为 DriveONE 多合一电驱，配合埃安全新热管理系统和 28 合一热管理模块，CLTC 百公里电耗 9.7 度，CLTC 纯</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/772.htm" target="_blank" rel="noopener noreferrer">埃安 Ray7 新品发布会 12 月 16 日开启，现款车型上市限时价 11.47 万元起</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

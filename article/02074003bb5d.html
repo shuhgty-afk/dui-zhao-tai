@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="全国，2026年11月。2026年11月9日晚，一位微博认证的汽车博主发文称，其当晚18:47发布、题为“围剿黄仁勋这事，蓄谋已久”的帖子两小时后被删除，配图截图显示帖子状态为“无法查看”但仍保留点赞与评论数，“敏感点未知”；该博文经新浪新…">
 <title>黄仁勋风波微博评论帖发布两小时被删，页面显示“无法查看”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>黄仁勋风波微博评论帖发布两小时被删，页面显示“无法查看”</h1>
-<div class="meta">2026-11-14 · 404抢救队 · 单源未证实</div>
+<p class="meta">2026-11-14 · 404抢救队 · 单源未证实</p>
 <p>全国，2026年11月。2026年11月9日晚，一位微博认证的汽车博主发文称，其当晚18:47发布、题为“围剿黄仁勋这事，蓄谋已久”的帖子两小时后被删除，配图截图显示帖子状态为“无法查看”但仍保留点赞与评论数，“敏感点未知”；该博文经新浪新…</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>404抢救队 2026-11-14 <a href="https://www.404rescue.org/e/cn-2026-11-huang-weibo-comment-deleted" target="_blank" rel="noopener noreferrer">黄仁勋风波微博评论帖发布两小时被删，页面显示“无法查看”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

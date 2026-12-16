@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据华声在线《投诉直通车》2026 年 11 月 18 日公开帖文，自称湖南剑锋保安服务有限公司前员工的投诉人称，2026 年 10 月 27 日入职当保安，被派驻中湘美好城市运营服务股份有限公司、保卫国家金融监管局湖南总局；每班 12 小时（早 6:40 至晚 18:40），约定">
 <title>长沙外包保安离职后投诉工资结算：称12小时班月薪3500元，公司按31天折算日薪，帖文仍显示“未办理”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>长沙外包保安离职后投诉工资结算：称12小时班月薪3500元，公司按31天折算日薪，帖文仍显示“未办理”</h1>
-<div class="meta">2026-11-23 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-23 · 明证中国 · 单源未证实</p>
 <p>据华声在线《投诉直通车》2026 年 11 月 18 日公开帖文，自称湖南剑锋保安服务有限公司前员工的投诉人称，2026 年 10 月 27 日入职当保安，被派驻中湘美好城市运营服务股份有限公司、保卫国家金融监管局湖南总局；每班 12 小时（早 6:40 至晚 18:40），约定月薪 3500 元、每月休 4 天；10 月出勤 5 天，11 月 17 日离职并收到 10 月工资，但公司按月薪除以 31 天折算日薪计发。他要求按（当月天数－4）重算 10 月工资并立即结清 11 月工资，另要求补偿每天 30 元社保费用或按 22 元/小时补发并道歉；同时要求甲方中湘美好公司登报向全省保安员道歉。截至 2026 年 11 月 23 日查</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-23 <a href="https://www.chinarightsrecord.org/article/changsha-jianfeng-security-wage-dispute-2026" target="_blank" rel="noopener noreferrer">长沙外包保安离职后投诉工资结算：称12小时班月薪3500元，公司按31天折算日薪，帖文仍显示“未办理”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

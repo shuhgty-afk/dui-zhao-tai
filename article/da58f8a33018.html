@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。">
 <title>花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱</h1>
-<div class="meta">2026-12-10 · BBC中文 · 单源未证实</div>
+<p class="meta">2026-12-10 · BBC中文 · 单源未证实</p>
 <p>2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。</p>
 <p>他的目的地是一棟光鮮亮麗的摩天大樓。他的新僱主——中食（天津）物產集團有限公司（下簡稱「中食物產」）——租下了39樓整整一層辦公大樓。大廈入口處的一張宣傳海報上寫著：「名企聚集地，出入皆非凡」。</p>
 <p>帶著些許緊張，小曬經過擺滿幾十盆綠植的置物架，落地窗前，整座城市盡收眼底──那正是他剛才騎車穿梭的地方。</p>
@@ -108,6 +110,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>喬治娜·林（Georgina Lam）補充報導。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>BBC中文 2026-12-10 <a href="https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -121,10 +124,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

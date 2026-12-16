@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中新网12月14日电 据中消协网站消息，近年来，室内空气质量安全受到越来越多消费者的关注。特别是新装修的房屋，由于人造板、胶黏剂、油漆涂料等材料的大量使用，导致甲醛等有害物质释放问题较为突出。甲醛已被国际癌症研究机构列为明确的人类致癌物，长期接触可能引发慢性呼吸道疾病、免疫力下降">
 <title>中消协等三家机构：警惕企业制造“甲醛焦虑”诱导消费</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>中消协等三家机构：警惕企业制造“甲醛焦虑”诱导消费</h1>
-<div class="meta">2026-12-14 · IT之家、中新网财经 · 两源报道</div>
+<p class="meta">2026-12-14 · IT之家、中新网财经 · 两源报道</p>
 <p>中新网12月14日电 据中消协网站消息，近年来，室内空气质量安全受到越来越多消费者的关注。特别是新装修的房屋，由于人造板、胶黏剂、油漆涂料等材料的大量使用，导致甲醛等有害物质释放问题较为突出。甲醛已被国际癌症研究机构列为明确的人类致癌物，长期接触可能引发慢性呼吸道疾病、免疫力下降等问题。为保障消费者身体健康，国家已发布强制性国家标准GB 18580-2025《室内装饰装修材料 人造板及其制品中甲醛释放限量》，将人造板制品甲醛释放限量统一提升至E0级(≤0.050mg/m#179;)。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748145.shtml" target="_blank" rel="noopener noreferrer">中消协等三家机构：警惕企业制造“甲醛焦虑”诱导消费</a></li><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/388.htm" target="_blank" rel="noopener noreferrer">中消协提醒警惕企业制造“甲醛焦虑”诱导消费：有商家上门用仪器制造超标假象，两部门开展专项整治</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

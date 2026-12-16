@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="近日，中国文联十二大、中国作协十一大召开。习近平总书记在开幕式上发表重要讲话，深刻阐明文艺事业在文化强国建设中的重要作用，为新时代我国文艺事业指明方向、提供根本遵循。时代在变，如何把握时代脉搏、回应人民期待，是文艺界必须答好的重要课题。">
 <title>• 用心用情描绘我们这个时代的精神图谱</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>• 用心用情描绘我们这个时代的精神图谱</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>近日，中国文联十二大、中国作协十一大召开。习近平总书记在开幕式上发表重要讲话，深刻阐明文艺事业在文化强国建设中的重要作用，为新时代我国文艺事业指明方向、提供根本遵循。时代在变，如何把握时代脉搏、回应人民期待，是文艺界必须答好的重要课题。</p>
 <p>社会主义文艺，从本质上讲，就是人民的文艺。犹记1942年延安的初夏，杨家岭“飞机楼”底层南厅，二十多条长板凳，80多人挤了个满满当当。经过热烈讨论以至激烈争论，当时的知识分子、文艺工作者们最后一致认同“我们的文学艺术都是为人民大众的”。此后，这一理念犹如灯塔，照亮前路。从2014年的文艺工作座谈会到2021年的中国文联十一大、中国作协十大，再到今天，为人民服务、为社会主义服务的初心一以贯之。真正走入火热的现实生活，让人民成为作品的主角，一大批有生命、有灵魂、有温度的作品持续涌现。</p>
 <p>人民不是抽象的符号，文艺亦不是缥缈的烟云。回顾近年来的文艺力作，电视剧《伟大的长征》以深沉镜头重现峥嵘岁月，长篇小说《雪山大地》以高原建设者的命运书写现实主义厚度，动画电影《哪吒之魔童闹海》以创新叙事和现代技术重新演绎传统神话，舞蹈诗剧《只此青绿》激活中华美学并惊艳出海……这些作品形态各异，却都在关照时代变迁，捕捉最真实的情感。无论城市乡村、线上线下，写奋斗者的尊严，拍普通人的奋斗，记录这片土地的故事，正是这股扎根现实的力量，构成了新时代文化繁荣最深沉的底气。</p>
@@ -43,6 +45,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>“文艺是时代前进的号角，最能代表一个时代的风貌，最能引领一个时代的风气。”一个民族的强盛，总是以文化的兴盛为强大支撑；一个时代的奋进，也必将在文艺的繁荣中留下深刻印记。新时代的文艺必将在与时代同行、与人民共鸣中，绽放更加绚丽的光彩。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1b4c86e4b0e42f8f0400a0" target="_blank" rel="noopener noreferrer">• 用心用情描绘我们这个时代的精神图谱</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -56,10 +59,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

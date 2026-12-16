@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="&amp;ldquo;2028年，某高速芯片的公司预计实现年收入11.2亿元。&amp;rdquo;">
 <title>一场风险投资的 Agent 实测：几乎全军覆没</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>一场风险投资的 Agent 实测：几乎全军覆没</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>&amp;ldquo;2028年，某高速芯片的公司预计实现年收入11.2亿元。&amp;rdquo;</p>
 <p>这句话出现在一份由主流AI整理撰写的尽职调查纪要里。这份纪要的成稿用时不到15分钟，措辞克制、结构工整，几乎挑不出任何毛病，但唯一的问题在于，这家公司真实的预期收入是：1.12亿元。这个数字被AI幻觉放大了10倍。</p>
 <p>很难想象这是一个主流AI产品会犯的错，但这却是一个真实的翻车案例。该案例来自万创投行创始人耿传虎和他的团队对目前市面上各种主流AI产品在风险投资投研工作上应用的真实测评。</p>
@@ -91,6 +93,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239277.html" target="_blank" rel="noopener noreferrer">一场风险投资的 Agent 实测：几乎全军覆没</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -104,10 +107,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

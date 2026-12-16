@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="新华社南京12月14日电 中共中央政治局委员、国务院副总理刘国中12月13日到江苏调研。他强调，要深入学习贯彻习近平总书记关于应急管理的重要论述和重要指示批示精神，全面落实中央经济工作会议部署，坚持人民至上、生命至上，坚持统筹发展和安全，抓实抓细安全生产和防灾减灾救灾工作，有效防">
 <title>刘国中在江苏调研</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>刘国中在江苏调研</h1>
-<div class="meta">2026-12-14 · 人民网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 人民网 · 单源未证实</p>
 <p>新华社南京12月14日电 中共中央政治局委员、国务院副总理刘国中12月13日到江苏调研。他强调，要深入学习贯彻习近平总书记关于应急管理的重要论述和重要指示批示精神，全面落实中央经济工作会议部署，坚持人民至上、生命至上，坚持统筹发展和安全，抓实抓细安全生产和防灾减灾救灾工作，有效防范化解重大安全风险，切实保障人民群众生命财产安全。 刘国中先后来到南京市基层消防救援站、危化品生产企业和街道一体化工作站，详细了解消防救援值班备勤、危化品安全监管、基层街道群防群治等情况。他强调，安全生产关键是抓在平时，当前正值岁末年初，要纵深推进安全生产治本攻坚三年行动，严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”要求，一体压实属地管</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>人民网 2026-12-14 <a href="http://politics.people.com.cn/n1/2026/1214/c1001-40851224.html" target="_blank" rel="noopener noreferrer">刘国中在江苏调研</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

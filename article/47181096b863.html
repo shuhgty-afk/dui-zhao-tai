@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（本文作者为 钛资本研究院，钛媒体经授权发布）">
 <title>AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>（本文作者为 钛资本研究院，钛媒体经授权发布）</p>
 <p>当机器流量第一次超过人类浏览，当&quot;看终端&quot;变成&quot;Agent调数据&quot;，数据服务的底层逻辑正在被重构。最近，钛资本TII科技创新投研社以&quot;AI Agent时代的数据基础设施变革与机会&quot;为主题，邀请通联数据股份公司综合管理负责人盛元君进行线上分享。盛元君毕业于上海交通大学安泰经济与管理学院，后就读中欧国际工商学院MBA，职业生涯起步于中金公司投资银行部，后任职光大证券资管公司负责投资业务，兼具卖方投行、买方管理与数据服务商的复合视角。主持人为钛资本董事总经理王闵威，长期关注人工智能、前沿科技与夹层金融。以下为分享内容：</p>
 <p>行业三个根本性变化：数据从&quot;服务人&quot;转向&quot;服务机器&quot;</p>
@@ -71,6 +73,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8238816.html" target="_blank" rel="noopener noreferrer">AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -84,10 +87,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

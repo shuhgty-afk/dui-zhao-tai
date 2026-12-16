@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="提示：本文字数约7500字，阅读约需15分钟。">
 <title>铁栏内的“春游”：重庆反虐狗集会，从和平互助到暴力清场</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>铁栏内的“春游”：重庆反虐狗集会，从和平互助到暴力清场</h1>
-<div class="meta">2026-07-21 · 莽莽 · 单源未证实</div>
+<p class="meta">2026-07-21 · 莽莽 · 单源未证实</p>
 <p>提示：本文字数约7500字，阅读约需15分钟。</p>
 <p>对于连续三晚来到现场的志愿者张月来说，2026年6月重庆的这次反虐待动物集会，既像是一次“春游”，又像是一场发生“在不恰当地方的聚会”。</p>
 <p>6月10日晚是集会活动的第四夜，也是志愿者聚集人数最多的时刻。据所有受访者所说，现场氛围十分平和。张月提到，许多人都在主动维持秩序，“有人坐着无聊，干脆开始捡地上的烟头；有人自发地拿着一个大垃圾袋走过来，主动帮我们收走垃圾，保持场地整洁；有人怕大家被蚊子咬，专门拿着花露水来一个个喷好。”此外，还有人主动切西瓜、分发零食饮料或牛肉粉。不少人也带着自家宠物狗来到现场。张月感叹：“如果不是有保安和警车在一旁，我们看起来真的只是坐在一块撸狗乘凉聊天的陌生人而已。”</p>
@@ -105,6 +107,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>6月19日端午节，宠物医院在抖音上报告，先前被李某虐待的小狗冬冬体重长到了2.99公斤。显示它体重的照片被用一张“冬瓜上秤”的图片替代，配文是：“这不离自由奔跑又近一步了吗？”视频有近三千人点赞，有人回复，“你好好活着，耻辱就会一直钉在那两只人身上。”■</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>莽莽 2026-07-21 <a href="https://read.mangmang.run/p/chongqing-protest-anti-animal-cruelty-case" target="_blank" rel="noopener noreferrer">铁栏内的“春游”：重庆反虐狗集会，从和平互助到暴力清场</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -118,10 +121,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

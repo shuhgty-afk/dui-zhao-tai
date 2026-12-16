@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中央经济工作会议提出，要持续改善民生、完善社会保障，依托高质量发展，稳步推进共同富裕。刚刚结束的2026年全国医疗保障工作会议，释放出非常实在的政策信号：居民医保财政补助连续三年提高，从2024年的670元、2025年的700元，增加到2026年的724元。与之相对，老百姓个人缴">
 <title>医保政策“三不涨”“三连涨”，都有民生温度</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>医保政策“三不涨”“三连涨”，都有民生温度</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>中央经济工作会议提出，要持续改善民生、完善社会保障，依托高质量发展，稳步推进共同富裕。刚刚结束的2026年全国医疗保障工作会议，释放出非常实在的政策信号：居民医保财政补助连续三年提高，从2024年的670元、2025年的700元，增加到2026年的724元。与之相对，老百姓个人缴纳的费用，连续三年维持在400元，没有上涨。</p>
 <p>“三不涨”“三连涨”，一升一稳的数字变化，真实体现了政策尽量减轻百姓负担、不断提升保障水平的初衷。</p>
 <p>基本医保与每个人的生活息息相关，是群众看病就医最基础的保障。这些年，医疗技术迭代、保障目录扩容、门诊统筹持续推开，客观上推高了医保基金支出压力，居民医保基金收支一直处于紧平衡。</p>
@@ -46,6 +48,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>发展的最终目的是造福人民。“三连涨”“三不涨”承载着浓浓的民生关怀。奋力解除人民群众看病就医后顾之忧，未来，高质量发展的成果，还将源源不断转化为普通人的健康保障，为推进共同富裕打下扎实的民生基础。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b201058e4b039a8e2f4ce93" target="_blank" rel="noopener noreferrer">医保政策“三不涨”“三连涨”，都有民生温度</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -59,10 +62,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

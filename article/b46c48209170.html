@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据新唐人 11 月 9 日的维权动态报道，四川省眉山市太和镇居民陈国容起诉当地政府的案件 11 月 3 日再次开庭。报道说，陈国容因宅基地和房屋拆迁等问题维权，被当地政府多次强行送进精神病院；2025 年 8 月出院时，又遭警察殴打致伤。陈国容康复后，将当地政府诉至法院。11 月">
 <title>四川眉山维权人士陈国容起诉政府案再次开庭：曾多次被强行送进精神病院、出院时遭警察殴打致伤</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>四川眉山维权人士陈国容起诉政府案再次开庭：曾多次被强行送进精神病院、出院时遭警察殴打致伤</h1>
-<div class="meta">2026-11-10 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-10 · 明证中国 · 单源未证实</p>
 <p>据新唐人 11 月 9 日的维权动态报道，四川省眉山市太和镇居民陈国容起诉当地政府的案件 11 月 3 日再次开庭。报道说，陈国容因宅基地和房屋拆迁等问题维权，被当地政府多次强行送进精神病院；2025 年 8 月出院时，又遭警察殴打致伤。陈国容康复后，将当地政府诉至法院。11 月 3 日开庭当天，当地十几位维权人士到法院旁听，但在进场时与法警发生纠纷；当天的庭审没有结果。案件的案号、诉讼请求与被告机关均未见披露；他多次被送医的决定依据与 2025 年 8 月出院时遭殴打致伤一事，也未见当地有关部门的公开说明。本记录定性为持续核实。[1]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-10 <a href="https://www.chinarightsrecord.org/article/chen-guorong-sues-government-psychiatric-detention-2026" target="_blank" rel="noopener noreferrer">四川眉山维权人士陈国容起诉政府案再次开庭：曾多次被强行送进精神病院、出院时遭警察殴打致伤</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

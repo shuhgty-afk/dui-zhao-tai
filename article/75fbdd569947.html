@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据 Hysteria 项目方在其 Telegram 官方频道发布的声明，该项目的一名外部代码贡献者 haruue（江西赣州人）于 2025 年 12 月被捕，2026 年 10 月被以“破坏计算机信息系统罪”判刑 3 年 6 个月。声明指控，办案人员向 haruue 本人及家属施">
 <title>开源代理工具 Hysteria 贡献者 haruue 据报被判刑 3 年 6 个月，项目方指办案人员施压认罪并索要服务器数据</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>开源代理工具 Hysteria 贡献者 haruue 据报被判刑 3 年 6 个月，项目方指办案人员施压认罪并索要服务器数据</h1>
-<div class="meta">2026-11-27 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-27 · 明证中国 · 单源未证实</p>
 <p>据 Hysteria 项目方在其 Telegram 官方频道发布的声明，该项目的一名外部代码贡献者 haruue（江西赣州人）于 2025 年 12 月被捕，2026 年 10 月被以“破坏计算机信息系统罪”判刑 3 年 6 个月。声明指控，办案人员向 haruue 本人及家属施压、迫使其认罪，并向 apernet 成员在境内的亲友施压，要求交出服务器数据、客户信息及项目控制权。截至目前，未见本案判决书、家属或律师的公开陈述，也未见官方回应；现有材料不能认定 haruue 仅因贡献代码而获刑。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-27 <a href="https://www.chinarightsrecord.org/article/haruue-hysteria-sentence-2026" target="_blank" rel="noopener noreferrer">开源代理工具 Hysteria 贡献者 haruue 据报被判刑 3 年 6 个月，项目方指办案人员施压认罪并索要服务器数据</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

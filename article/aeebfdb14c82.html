@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月11日 19:31 来源： 第1眼TV-华龙网">
 <title>最低气温降至-2℃！新一轮冷空气下周一抵达 重庆局地有大到暴雪</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>最低气温降至-2℃！新一轮冷空气下周一抵达 重庆局地有大到暴雪</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月11日 19:31 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 李舒）12月11日，重庆市气象局发布重要气象信息专报。市气象局预计，12月14日至16日，受北方冷空气和西南暖湿气流共同影响，重庆有新一轮降温降雨（雪）天气，中东部海拔800米以上山区有雨夹雪或小到中雪，局地大到暴雪，最强降雪时段为14日夜间至15日夜间。海拔800米以上地区最低气温将降至-2℃以下，部分路段将有道路结冰。</p>
 <p>天气实况显示，12月11日白天，重庆各地最高气温不足15℃，最暖江津最高气温14.7℃。预计本周末雨雪天气重返，今天夜间起重庆各地将持续阴雨天气，高海拔地区有雨夹雪或小雪；明天东南部局地可达中雨，气温持续走低，市民请注意防寒保暖。</p>
@@ -52,6 +54,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>较高风险区：江津、万盛经开区、万州、云阳</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581032062862712832.html" target="_blank" rel="noopener noreferrer">最低气温降至-2℃！新一轮冷空气下周一抵达 重庆局地有大到暴雪</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -65,10 +68,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

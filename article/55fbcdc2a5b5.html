@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="时间轴 00:00 Intro 01:27 许成钢如何判断当前中国经济的恶化程度？ 04:02 “制度基因”如何解释中国过去的高速增长？ 08:05 中国经济为何从高速增长走向困境？ 15:02 存款增加、贷款收缩：为什么居民越来越不愿花钱？ 18:11 消费与养老的困境：怎样才">
 <title>不明白节｜许成钢：中国经济为什么走到了这一步（文字版）</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>不明白节｜许成钢：中国经济为什么走到了这一步（文字版）</h1>
-<div class="meta">2026-11-09 · 不明白播客 · 单源未证实</div>
+<p class="meta">2026-11-09 · 不明白播客 · 单源未证实</p>
 <p>时间轴 00:00 Intro 01:27 许成钢如何判断当前中国经济的恶化程度？ 04:02 “制度基因”如何解释中国过去的高速增长？ 08:05 中国经济为何从高速增长走向困境？ 15:02 存款增加、贷款收缩：为什么居民越来越不愿花钱？ 18:11 消费与养老的困境：怎样才能让普通人有安全感？ 21:14 财政吃紧，政府为什么继续向民众收钱？ 24:22 许成钢为什么质疑中国的官方GDP数据？ 28:16 为什么刺激内需的呼声没有改变政策方向？ 30:30 未来三到五年，中国经济可能走向哪里？ 35:01 中国AI技术的传播，是否也在向外传播意识形态？ 39:21 新的制度基因能否在未来的政治变动中产生作用 41:12 节目结尾推广</p>
 <p>[00:00:04] 袁莉 ：接下来这场对话的嘉宾大家都很熟悉——真正的不明白播客的老朋友、制度经济学家许成钢老师。过去几年，我和许老师谈过好多次。我们谈过中国的通缩，在全世界都还没有意识到中国实际上在经历通缩的时候，许老师第一个说中国正在经历通。我们也谈过中国的房地产危机、中国AI的发展，也谈过中国的“慢动作的金融危机”。</p>
 <p>今天呢，我们想谈论一个更根本的问题——中国经济为什么走到了这一步？中国曾经创造了几十年的经济奇迹，为什么现在却好像很乏力：内需不足、房地产危机、地方财政困难，失业等各种各样问题那么严重。大家上网都也知道，网上的情绪非常非常的丧。 这些问题都是怎么形成的？背后有哪些制度性的原因？未来又可能会走到哪里？下面欢迎许成钢老师。</p>
@@ -107,6 +109,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>我们希望带给大家更多有趣的谈话，及时的资讯与专业的分析，这都需要更多人员和资金的投入。欢迎点击不明白播客简介上的链接或本期的show notes来支持我们做出更多更好的节目。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>不明白播客 2026-11-09 <a href="https://bumingbai.substack.com/p/936" target="_blank" rel="noopener noreferrer">不明白节｜许成钢：中国经济为什么走到了这一步（文字版）</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -120,10 +123,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

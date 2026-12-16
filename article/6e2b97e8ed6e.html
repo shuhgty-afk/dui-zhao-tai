@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="“我不想辜负自己。”赛后，22岁的孙亚辉这样告诉记者。">
 <title>连续3记三分球点燃首钢冰球馆 孙亚辉：我不想辜负自己</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>连续3记三分球点燃首钢冰球馆 孙亚辉：我不想辜负自己</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>“我不想辜负自己。”赛后，22岁的孙亚辉这样告诉记者。</p>
 <p>14日晚，首钢男篮主场战胜福建队，孙亚辉得到超过16分钟的上场时间，他在第三节连续投进3记三分，直接点燃首钢冰球馆，全场高呼着他的名字，这位年轻球员本赛季连续拿出了亮眼表现。</p>
 <p>成长于首钢青训的孙亚辉2023至2024赛季升入首钢一线队，前两个赛季，他在有限的出场时间里积累了不少经验。今年上半年，孙亚辉前往澳大利亚NBL1联赛锻炼，本赛季回归首钢队继续征战CBA。</p>
@@ -44,6 +46,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>首钢队的“伤病潮”还将持续一段时间，而孙亚辉也就可以得到更多属于他的机会。他说：“我其实对自己的要求还是挺高的，我一直告诉自己，要‘抓点紧’。我想我也算抓住了机会，因为我不想辜负自己。”</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b20104fe4b0e42f8f042593" target="_blank" rel="noopener noreferrer">连续3记三分球点燃首钢冰球馆 孙亚辉：我不想辜负自己</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -57,10 +60,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国 北京，2026年11月。2026年11月，英伟达就黄仁勋婚外情启动调查，美方媒体出现涉“中国间谍”的指控。11月9日外交部例行记者会上法新社就此提问，发言人郭嘉昆称此前已作回应、相关论调“纯属捕风捉影，污蔑抹黑”。台湾ETtoday称法新社…">
 <title>黄仁勋“间谍”风波，外交部称“捕风捉影”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>黄仁勋“间谍”风波，外交部称“捕风捉影”</h1>
-<div class="meta">2026-11-10 · 404抢救队 · 单源未证实</div>
+<p class="meta">2026-11-10 · 404抢救队 · 单源未证实</p>
 <p>中国 北京，2026年11月。2026年11月，英伟达就黄仁勋婚外情启动调查，美方媒体出现涉“中国间谍”的指控。11月9日外交部例行记者会上法新社就此提问，发言人郭嘉昆称此前已作回应、相关论调“纯属捕风捉影，污蔑抹黑”。台湾ETtoday称法新社…</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>404抢救队 2026-11-10 <a href="https://www.404rescue.org/e/world-2026-11-huang-spy-q-followup" target="_blank" rel="noopener noreferrer">黄仁勋“间谍”风波，外交部称“捕风捉影”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

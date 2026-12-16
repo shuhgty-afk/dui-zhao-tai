@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="https://epaper.cqrb.cn/cqrb/2026-12/13/001/content_rb_367661.htm">
 <title>重庆首批新能源客滚船即将下水</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,21 +26,23 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>重庆首批新能源客滚船即将下水</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>https://epaper.cqrb.cn/cqrb/2026-12/13/001/content_rb_367661.htm</p>
 <p>2026年12月13日 07:10 来源： 重庆日报</p>
 <p>12月11日，重庆东风船厂船舶建造场地，我市首批新能源客滚船正在加紧建造，船体主体已进入收尾阶段，即将下水进行内部装修及设备安装（无人机照片）。</p>
 <p>这批新能源客滚船由重庆万州五涪船厂建造，船体长130米、型宽30米，核心动力系统采用“甲醇燃料+电池+光伏”多元融合技术路径，主要用于载运货车及司乘人员。船舶投用后，将进一步提升货车跨江运输效率，以清洁能源推动内河运输绿色升级。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581574811907219456.html" target="_blank" rel="noopener noreferrer">重庆首批新能源客滚船即将下水</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -53,10 +56,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

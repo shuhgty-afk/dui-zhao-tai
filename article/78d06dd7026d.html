@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="继先遣团提前抵台踩点后，上海工作团和分论坛团也抵达台北，准备参加星期三（12月16日）举行的台北-上海双城论坛。 综合台湾《联合报》和TVBS新闻网等报道，由上海市台湾事务办公室联络处长徐皓率领的先遣团星期天（12月13日）抵达台北踩点。徐皓星期一（12月14日）现身机场，迎接当">
 <title>上海工作团和分论坛团赴台 出席双城论坛</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>上海工作团和分论坛团赴台 出席双城论坛</h1>
-<div class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</div>
+<p class="meta">2026-12-14 · 联合早报中港台 · 单源未证实</p>
 <p>继先遣团提前抵台踩点后，上海工作团和分论坛团也抵达台北，准备参加星期三（12月16日）举行的台北-上海双城论坛。 综合台湾《联合报》和TVBS新闻网等报道，由上海市台湾事务办公室联络处长徐皓率领的先遣团星期天（12月13日）抵达台北踩点。徐皓星期一（12月14日）现身机场，迎接当天上午地抵台的工作团及三场分论坛团约60人。 台北市副市长林奕华星期一上午接受台湾媒体人王浅秋广播节目专访时说，台北市政府已向中央说明，上海市台办在双城论坛中扮演上海市政府的承办单位角色，如同台北市政府的大陆事务小组，主要负责联系沟通与细节安排，若承办人员受阻恐影响实务运作，因此没必要禁止上海台办系统人员赴台。如果换成承办双城论坛台方负责人员被禁止赴陆，相信</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>联合早报中港台 2026-12-14 <a href="https://www.zaobao.com.sg/news/china/story20261214-10151575" target="_blank" rel="noopener noreferrer">上海工作团和分论坛团赴台 出席双城论坛</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026 年 11 月 23 日上午 7 时许，无锡维权人士朱正明从住处楼下被无锡市公安局梁溪分局带走；约下午 2 时，迎龙桥派出所一名辅警将《传讯通知书》送给朱正明家人。通知书文号为梁公（治）传讯字〔2026〕2173 号，要求朱正明于 11 月 23 日 7 时到梁溪分局执法">
 <title>无锡维权人士朱正明 11 月 23 日再次被传讯后拘留 10 天，12 月 3 日获释出所即被再次传讯带离</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>无锡维权人士朱正明 11 月 23 日再次被传讯后拘留 10 天，12 月 3 日获释出所即被再次传讯带离</h1>
-<div class="meta">2026-11-24 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-24 · 明证中国 · 单源未证实</p>
 <p>2026 年 11 月 23 日上午 7 时许，无锡维权人士朱正明从住处楼下被无锡市公安局梁溪分局带走；约下午 2 时，迎龙桥派出所一名辅警将《传讯通知书》送给朱正明家人。通知书文号为梁公（治）传讯字〔2026〕2173 号，要求朱正明于 11 月 23 日 7 时到梁溪分局执法办案中心接受讯问，落款为梁溪分局并盖有印章。截至报道发布，传讯后朱正明是否获释、讯问持续多久或目前人在何处均未见说明。这是朱正明在 10 月 27 日解除监视居住、同日被行拘 10 天、11 月 7 日释放后，一个月内再次被采取强制措施。本记录定性为持续核实。[1]（2026 年 12 月 4 日更新：朱正明 12 月 3 日上午 9 时许拘留 10 日期满</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-24 <a href="https://www.chinarightsrecord.org/article/zhu-zhengming-summoned-again-wuxi-2026" target="_blank" rel="noopener noreferrer">无锡维权人士朱正明 11 月 23 日再次被传讯后拘留 10 天，12 月 3 日获释出所即被再次传讯带离</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

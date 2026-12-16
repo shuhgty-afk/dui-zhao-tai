@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="这几年，Founder Park 见了很多 AI 硬件，也接触了许多拥有全球领先供应链和工程能力的创业团队。我们越来越感受到，硬件团队真正的竞争力，往往来自于硬件世界之外的新变量：更前沿的 AI 认知、不同的产品视角，以及来自全球创业者、投资人和科技社区的连接。 平时在国内，很难">
 <title>走！一起去 CES，把你的硬件卖到全世界</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>走！一起去 CES，把你的硬件卖到全世界</h1>
-<div class="meta">2026-12-14 · 极客公园 · 单源未证实</div>
+<p class="meta">2026-12-14 · 极客公园 · 单源未证实</p>
 <p>这几年，Founder Park 见了很多 AI 硬件，也接触了许多拥有全球领先供应链和工程能力的创业团队。我们越来越感受到，硬件团队真正的竞争力，往往来自于硬件世界之外的新变量：更前沿的 AI 认知、不同的产品视角，以及来自全球创业者、投资人和科技社区的连接。 平时在国内，很难同时见到这些人。但每年 1 月，他们都会聚集到 CES。 2027 年 1 月 6 日到 9 日，拉斯维加斯、CES。对出海团队来说，这是一年里离全球产业链最近的几天。 可 CES 太大了。几千家展商，人一波接一波，很多团队花了不少力气布展，最后带回去的只是一叠名片。 这次 CES，极客公园和 Founder Park 也会去。我们打算做点不一样的： 我们会</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>极客公园 2026-12-14 <a href="http://www.geekpark.net/news/375366" target="_blank" rel="noopener noreferrer">走！一起去 CES，把你的硬件卖到全世界</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

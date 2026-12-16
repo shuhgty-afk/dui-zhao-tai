@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据中国人权捍卫者组织（CHRD）2026 年 11 月 4 日报道，联合国儿童权利委员会已要求中国政府说明如何保护 16 至 18 岁未成年人免受危险劳动。该问题载于委员会 2026 年 10 月 2 日通过的正式《问题清单》，反映了 CHRD 关于 18 岁以下职业学校学生实习">
 <title>联合国儿童权利委员会就中国童工等问题通过问题清单：要求说明如何保护 16 至 18 岁少年免受危险劳动，2027 年 5 月审议中国履约情况</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>联合国儿童权利委员会就中国童工等问题通过问题清单：要求说明如何保护 16 至 18 岁少年免受危险劳动，2027 年 5 月审议中国履约情况</h1>
-<div class="meta">2026-11-05 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-05 · 明证中国 · 单源未证实</p>
 <p>据中国人权捍卫者组织（CHRD）2026 年 11 月 4 日报道，联合国儿童权利委员会已要求中国政府说明如何保护 16 至 18 岁未成年人免受危险劳动。该问题载于委员会 2026 年 10 月 2 日通过的正式《问题清单》，反映了 CHRD 关于 18 岁以下职业学校学生实习受虐的研究。委员会已暂定于 2027 年 5 月的会议上审议中国履行《儿童权利公约》的情况，中国政府须于 2027 年 2 月 15 日前就问题清单提交书面答复。问题清单还涵盖一系列儿童权利关切：委员会要求中方就藏族与维吾尔族儿童受歧视、宗教与语言权利受限、教育障碍、家庭分离以及发声儿童遭报复等问题作出说明，并就 2013 年上次审议以来通过的法律的影响作出</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-05 <a href="https://www.chinarightsrecord.org/article/un-child-rights-committee-list-of-issues-china-2026" target="_blank" rel="noopener noreferrer">联合国儿童权利委员会就中国童工等问题通过问题清单：要求说明如何保护 16 至 18 岁少年免受危险劳动，2027 年 5 月审议中国履约情况</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

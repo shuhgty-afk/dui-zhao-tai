@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="桔子科技员工投稿：至今都没有拿到工资和赔偿金（2026.11.29） #工资 桔子数科7月裁员，6、7月工资和解除赔偿按劳动调解书分三期支付，11月30日为最后期限，但至今一笔都没有兑现。公司资金转到另一个账户，在职员工正常发薪，拿到调解书的离职员工却拿不到钱，未走调解的同事反而">
 <title>桔子科技员工投稿：至今都没有拿到工资和赔偿金（2026.11.29）</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>桔子科技员工投稿：至今都没有拿到工资和赔偿金（2026.11.29）</h1>
-<div class="meta">2026-12-01 · 工劳网 · 单源未证实</div>
+<p class="meta">2026-12-01 · 工劳网 · 单源未证实</p>
 <p>桔子科技员工投稿：至今都没有拿到工资和赔偿金（2026.11.29） #工资 桔子数科7月裁员，6、7月工资和解除赔偿按劳动调解书分三期支付，11月30日为最后期限，但至今一笔都没有兑现。公司资金转到另一个账户，在职员工正常发薪，拿到调解书的离职员工却拿不到钱，未走调解的同事反而拿到款项。（来自 中国集体抗争事件记录网 26/12/01） 阅读全文 原链接 备份1</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>工劳网 2026-12-01 <a href="https://search.laborinfocn2.com/articles/113194" target="_blank" rel="noopener noreferrer">桔子科技员工投稿：至今都没有拿到工资和赔偿金（2026.11.29）</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

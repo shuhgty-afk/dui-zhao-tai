@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="新华社北京12月14日电（记者彭韵佳）“流感病毒易变异，因此流感疫苗每年会相应更新。”中国疾控中心研究员安志杰12月14日在国家卫生健康委新闻发布会上介绍，今年上市使用的三价流感疫苗，覆盖当前流行的流感病毒株，抗原匹配性较好。 安志杰提醒，6月龄及以上且没有接种禁忌的人员，应每年">
 <title>三价流感疫苗覆盖当前流行的流感病毒株</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>三价流感疫苗覆盖当前流行的流感病毒株</h1>
-<div class="meta">2026-12-14 · 人民网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 人民网 · 单源未证实</p>
 <p>新华社北京12月14日电（记者彭韵佳）“流感病毒易变异，因此流感疫苗每年会相应更新。”中国疾控中心研究员安志杰12月14日在国家卫生健康委新闻发布会上介绍，今年上市使用的三价流感疫苗，覆盖当前流行的流感病毒株，抗原匹配性较好。 安志杰提醒，6月龄及以上且没有接种禁忌的人员，应每年接种流感疫苗，“特别是老年人、慢性病患者、6月龄至5岁儿童，这些人群在感染流感以后，治疗花费多，发生重症、死亡或者其他严重并发症的风险也较高”。 今年，国家对重点人群接种流感疫苗出台了一系列免费和支持性政策。具体来看，通过财政资金、职工医保个人账户支付、工会经费等多渠道筹资保障，支持农村地区的义务教育阶段中小学生和65岁及以上老年人免费接种1剂次三价流感病毒</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>人民网 2026-12-14 <a href="http://health.people.com.cn/n1/2026/1214/c14739-40851225.html" target="_blank" rel="noopener noreferrer">三价流感疫苗覆盖当前流行的流感病毒株</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

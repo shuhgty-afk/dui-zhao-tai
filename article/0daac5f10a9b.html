@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="“那种感觉该怎么形容呢？就是感觉自己被接住了。”徐芳（化名）在电话里谈到2025年8月那场变故时，感慨地说。 一年前，徐芳和40名工友在一场突如其来的停产清算中失去工作，补偿没有着落，离职证明被扣着，连失业保险金（以下简称“失业金”）都领不了。他们去反映、去申请仲裁，心里没底。 ">
 <title>广州工会法律援助40名产业工人集体仲裁记</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>广州工会法律援助40名产业工人集体仲裁记</h1>
-<div class="meta">2026-12-14 · 人民网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 人民网 · 单源未证实</p>
 <p>“那种感觉该怎么形容呢？就是感觉自己被接住了。”徐芳（化名）在电话里谈到2025年8月那场变故时，感慨地说。 一年前，徐芳和40名工友在一场突如其来的停产清算中失去工作，补偿没有着落，离职证明被扣着，连失业保险金（以下简称“失业金”）都领不了。他们去反映、去申请仲裁，心里没底。 40多名普通工人的不同诉求，谁来管？ 广州市从化区总工会接住了这件事。 饭堂里的一句话 2025年8月8日上午，在工厂饭堂，老板带着律师站在工人面前，宣布公司经营不善、准备结业。 没有协商方案，没有补偿说明，只有一句话：“想拿失业金的，过来签名。”递到工人手里的，是一份写着“双方自愿协商离职”的文件。 “等于一句话就把我们解散了。”徐芳2013年4月入职，在</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>人民网 2026-12-14 <a href="http://gd.people.com.cn/n2/2026/1214/c123932-41778598.html" target="_blank" rel="noopener noreferrer">广州工会法律援助40名产业工人集体仲裁记</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

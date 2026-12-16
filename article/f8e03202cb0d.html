@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据大纪元新闻网 10 月 18 日报道，中共当局今年以来持续收紧网络管控，多地传出网民因翻墙遭处罚。一名香港画家近日透露，他先前赴内地协助一名因使用 VPN 被羁押的朋友。经他向派出所反复说明 VPN 的法律界定、强调其使用的合规性后，当地警方最终将人释放。[1]">
 <title>香港画家指深圳警方非法羁押翻墙网民：称向派出所说明“翻墙不违法”的法律界定后，警方释放其朋友</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>香港画家指深圳警方非法羁押翻墙网民：称向派出所说明“翻墙不违法”的法律界定后，警方释放其朋友</h1>
-<div class="meta">2026-10-18 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-10-18 · 明证中国 · 单源未证实</p>
 <p>据大纪元新闻网 10 月 18 日报道，中共当局今年以来持续收紧网络管控，多地传出网民因翻墙遭处罚。一名香港画家近日透露，他先前赴内地协助一名因使用 VPN 被羁押的朋友。经他向派出所反复说明 VPN 的法律界定、强调其使用的合规性后，当地警方最终将人释放。[1]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-10-18 <a href="https://www.chinarightsrecord.org/article/hong-kong-painter-vpn-detention-shenzhen-release-2026" target="_blank" rel="noopener noreferrer">香港画家指深圳警方非法羁押翻墙网民：称向派出所说明“翻墙不违法”的法律界定后，警方释放其朋友</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

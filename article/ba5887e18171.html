@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2024年7月，因室友电动自行车锂电池燃爆，当时系武汉城市学院大学生的杜均浩全身90%烧伤。2026年11月5日上午，该案民事诉讼二审开庭审理，择期宣判。12月11日，杜均浩父亲杜保兵告诉界面新闻，湖北省武汉市中级人民法院已于12月10日二审宣判，杜均浩自身责任降至10%，租车行">
 <title>追踪丨武汉电瓶爆燃致室友烧伤案二审宣判，租车行老板担责比例升至15%</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>追踪丨武汉电瓶爆燃致室友烧伤案二审宣判，租车行老板担责比例升至15%</h1>
-<div class="meta">2026-12-14 · 界面 · 单源未证实</div>
+<p class="meta">2026-12-14 · 界面 · 单源未证实</p>
 <p>2024年7月，因室友电动自行车锂电池燃爆，当时系武汉城市学院大学生的杜均浩全身90%烧伤。2026年11月5日上午，该案民事诉讼二审开庭审理，择期宣判。12月11日，杜均浩父亲杜保兵告诉界面新闻，湖北省武汉市中级人民法院已于12月10日二审宣判，杜均浩自身责任降至10%，租车行加责至15%。</p>
 <p>据界面新闻此前 报道 ，杜均浩的同学小李也是他的室友。因都在学校附近打工，两人同住在武汉东湖生态旅游风景区先锋村一个自建房内。据公开报道，2024年7月8日晚，小李将电动自行车电池拆下后提到房间充电，7月9日清晨6时许，电池发生燃爆，引发火灾。</p>
 <p>最终，火灾导致杜均浩体表90%及以上烧伤、血容量不足性休克、呼吸道烧伤。事发后，武汉东湖高新区检察院以过失致人重伤对小李提起公诉。本案民事、刑事部分分别于2026年6月22日和6月23日迎来一审判决。</p>
@@ -48,6 +50,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>12月14日，杜保兵向界面新闻表示，杜均浩于11月中旬 接受了针对毛囊炎的相关治疗， 后续可能还需上百万元的治疗费用。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>界面 2026-12-14 <a href="https://www.jiemian.com/article/15443873.html" target="_blank" rel="noopener noreferrer">追踪丨武汉电瓶爆燃致室友烧伤案二审宣判，租车行老板担责比例升至15%</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -61,10 +64,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

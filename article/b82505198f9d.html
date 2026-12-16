@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（维权网信息中心报道）2026年7月21日，本网获悉：据无国界记者（Reporters Without Borders）与保护卫士（Safeguard Defenders）从当地消息人士处获悉，目前被关押在曼谷 Suan Phlu 移民拘留中心的中国记者白兆东，在中国施压下，正面">
 <title>流亡泰国的中国大陆前《财经》深度调查记者白兆东面临遣返 国际人权组织呼吁泰国当局不要遣返</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>流亡泰国的中国大陆前《财经》深度调查记者白兆东面临遣返 国际人权组织呼吁泰国当局不要遣返</h1>
-<div class="meta">2026-07-21 · 维权网 · 单源未证实</div>
+<p class="meta">2026-07-21 · 维权网 · 单源未证实</p>
 <p>（维权网信息中心报道）2026年7月21日，本网获悉：据无国界记者（Reporters Without Borders）与保护卫士（Safeguard Defenders）从当地消息人士处获悉，目前被关押在曼谷 Suan Phlu 移民拘留中心的中国记者白兆东，在中国施压下，正面临被遣返回中国的风险。 2026 年 7 月 16 日中国外交部证实，已向泰国提出引渡白兆东的请求，并要求泰方「尽速将其遣返」。 无国界记者（Reporters Without Borders）与保护卫士（Safeguard Defenders）呼吁泰国当局不要将遭拘押的中国知名记者白兆东遣返回中国。由于他曾揭露中国政府最高层级的腐败案件，一旦被遣返回国，将</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>维权网 2026-07-21 <a href="https://www.blogger.com/feeds/751033951089627103/posts/default/5899758999527933839" target="_blank" rel="noopener noreferrer">流亡泰国的中国大陆前《财经》深度调查记者白兆东面临遣返 国际人权组织呼吁泰国当局不要遣返</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

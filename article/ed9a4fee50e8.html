@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据“李老师不是你老师”2026年12月1日转发的帖文，深圳龙华区环卫工王文祥在直播中称，自己月薪仅900余元、工资已被拖欠20个月；他每天在抖音打卡记录工作时长，11月30日的自拍打卡显示当日从凌晨3时30分工作至15时26分、共11.9小时，其抖音账号已有约2.8万条打卡帖。9">
 <title>深圳龙华环卫工王文祥称月薪仅900余元、已被拖欠20个月：每天抖音打卡记录11.9小时工作时长引关注，雇主与有关部门未见回应</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>深圳龙华环卫工王文祥称月薪仅900余元、已被拖欠20个月：每天抖音打卡记录11.9小时工作时长引关注，雇主与有关部门未见回应</h1>
-<div class="meta">2026-12-02 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-02 · 明证中国 · 单源未证实</p>
 <p>据“李老师不是你老师”2026年12月1日转发的帖文，深圳龙华区环卫工王文祥在直播中称，自己月薪仅900余元、工资已被拖欠20个月；他每天在抖音打卡记录工作时长，11月30日的自拍打卡显示当日从凌晨3时30分工作至15时26分、共11.9小时，其抖音账号已有约2.8万条打卡帖。900余元约为深圳现行月最低工资2700元（2026年9月1日起执行）的三分之一。截至发稿，未见雇主、环卫外包公司或深圳有关部门就此事作出公开回应。本记录定性为持续核实。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-02 <a href="https://www.chinarightsrecord.org/article/shenzhen-sanitation-worker-wang-wenxiang-wage-arrears-2026" target="_blank" rel="noopener noreferrer">深圳龙华环卫工王文祥称月薪仅900余元、已被拖欠20个月：每天抖音打卡记录11.9小时工作时长引关注，雇主与有关部门未见回应</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据大纪元 2026 年 11 月 27 日报道转述丁红芬自述：2013 年 6 月，她的父亲丁永金、弟弟丁鸿祥等访民被带到无锡东郊一家挂着“法治学习班”牌子的商务宾馆关押，丁红芬带工具前往营救，其后被以“故意毁坏财物”定罪判刑 1 年 9 个月（中国人权捍卫者档案载：2014 年">
 <title>无锡丁红芬营救“黑监狱”访民被判刑十三年后仍追问立案，再赴省公安厅又被转回无锡</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>无锡丁红芬营救“黑监狱”访民被判刑十三年后仍追问立案，再赴省公安厅又被转回无锡</h1>
-<div class="meta">2026-11-27 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-27 · 明证中国 · 单源未证实</p>
 <p>据大纪元 2026 年 11 月 27 日报道转述丁红芬自述：2013 年 6 月，她的父亲丁永金、弟弟丁鸿祥等访民被带到无锡东郊一家挂着“法治学习班”牌子的商务宾馆关押，丁红芬带工具前往营救，其后被以“故意毁坏财物”定罪判刑 1 年 9 个月（中国人权捍卫者档案载：2014 年 11 月 27 日由无锡市滨湖区法院判刑，2015 年 6 月 11 日获释）。13 年来，她要求就当年的非法关押立案，一直没有结果。2026 年 11 月 19 日，她再赴江苏省公安厅信访，收到的却是一张《转送去向告知单》——案件又被转回无锡。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-27 <a href="https://www.chinarightsrecord.org/article/ding-hongfen-wuxi-black-jail-petition-2026" target="_blank" rel="noopener noreferrer">无锡丁红芬营救“黑监狱”访民被判刑十三年后仍追问立案，再赴省公安厅又被转回无锡</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

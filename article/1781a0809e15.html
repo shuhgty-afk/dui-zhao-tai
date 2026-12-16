@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="我叫薛健，农历1989年腊月二十，公历1990年1月16日，出生于江苏北部一个普通的小镇家庭，现任江苏文峰集团董事长，也是A股上市公司文峰股份的实际控制人。">
 <title>薛健｜一位中国企业家致习近平先生的公开信：建议不再连任并推动和平转型</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>薛健｜一位中国企业家致习近平先生的公开信：建议不再连任并推动和平转型</h1>
-<div class="meta">2026-11-27 · 自由档案馆 · 单源未证实</div>
+<p class="meta">2026-11-27 · 自由档案馆 · 单源未证实</p>
 <p>我叫薛健，农历1989年腊月二十，公历1990年1月16日，出生于江苏北部一个普通的小镇家庭，现任江苏文峰集团董事长，也是A股上市公司文峰股份的实际控制人。</p>
 <p>1999年，学校开设了电脑课程，随后我们镇上开了第一家网吧。</p>
 <p>那一年，我注册了自己的第一个QQ账号，学会了在网络上打游戏，也开始通过互联网与天南海北的人聊天。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>4月底，买家变更条件要求以7.5亿元购买15%的股份并获得控制权，我们签署了交易协议。对方支付了部分款项，上交所也披露了出售公告。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-11-27 <a href="https://iwantrun.com/archive/18280.html" target="_blank" rel="noopener noreferrer">薛健｜一位中国企业家致习近平先生的公开信：建议不再连任并推动和平转型</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>对不起，我录音了——拍摄“白纸”遭国保骚扰，一个导演的反击</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>对不起，我录音了——拍摄“白纸”遭国保骚扰，一个导演的反击</h1>
-<div class="meta">2026-11-24 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-11-24 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>“我的第一次记录源于好奇，第二次记录源于恐惧。”在介绍自己的纪录短片《对不起 我录音了》时，导演周子杰这样说。</p>
 <p>2022年11月27日，北京、上海等中国城市爆发“白纸抗议”，美国以及世界各地的中国人在海外展开声援。26岁的周子杰当时正在美国加州读电影专业，拍摄下了自己学校门口“白纸抗议”的场面及素材。2024年他回国，在四川成都租住的公寓继续剪辑。2025年，十多名国保（中国的政治保卫警察）闯入家中，搜走了他的电脑设备以及护照，并开始对他持续盘问和监控。此后，在和警察打交道的过程中，为了保护自己，周子杰开始秘密录音，并最终将整个过程形成了一步纪录片，片名是《对不起我录音了》。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>When your parents feel that they’re benefiting from your position, and your friends all admire your career, it may become harder for you to make your own judgments.</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-11-24 <a href="https://chinaunofficialarchives.substack.com/p/77b" target="_blank" rel="noopener noreferrer">对不起，我录音了——拍摄“白纸”遭国保骚扰，一个导演的反击</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="江苏省张家港市维权人士陶红自 2025 年 4 月 29 日起再次被非法拘禁在张家港市人民检察院附近的一处过渡房内，至今已一年七个月。据民生观察 2026 年 11 月 24 日报道，2025 年 4 月 28 日，张家港市人民检察院对陶红作出不予起诉决定，陶红随即获释，但仅一天">
 <title>张家港维权人士陶红被非法拘禁一年七个月：不起诉获释仅一天即被重新关进过渡房，至今无人能见</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>张家港维权人士陶红被非法拘禁一年七个月：不起诉获释仅一天即被重新关进过渡房，至今无人能见</h1>
-<div class="meta">2026-11-24 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-11-24 · 明证中国 · 单源未证实</p>
 <p>江苏省张家港市维权人士陶红自 2025 年 4 月 29 日起再次被非法拘禁在张家港市人民检察院附近的一处过渡房内，至今已一年七个月。据民生观察 2026 年 11 月 24 日报道，2025 年 4 月 28 日，张家港市人民检察院对陶红作出不予起诉决定，陶红随即获释，但仅一天后又被张家港市公安局毫无事由地关回过渡房：门前搭起临时房、24 小时四人看守，后窗也被封死。陶红的母亲一度可以送饭，后来也被拒绝；陶红身患重病、做过手术却不让住院治疗，至今无人能见到她，生死不明。陶红自 2022 年 9 月 9 日起已被变相羁押四年多，维权网 2023 年 7 月 4 日的报道印证了同一拘禁模式。本记录定性为持续核实。[1][2]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-24 <a href="https://www.chinarightsrecord.org/article/tao-hong-illegal-detention-zhangjiagang-2026" target="_blank" rel="noopener noreferrer">张家港维权人士陶红被非法拘禁一年七个月：不起诉获释仅一天即被重新关进过渡房，至今无人能见</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

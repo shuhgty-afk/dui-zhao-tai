@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="相关议题： 工资报酬, 工人仲裁/起诉, 工会, 拖欠工资">
 <title>公安一出手，欠薪就到手：打了谁的脸？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>公安一出手，欠薪就到手：打了谁的脸？</h1>
-<div class="meta">2026-12-10 · 工劳网 · 单源未证实</div>
+<p class="meta">2026-12-10 · 工劳网 · 单源未证实</p>
 <p>相关议题： 工资报酬, 工人仲裁/起诉, 工会, 拖欠工资</p>
 <p>以上摘要由系统自动生成，仅供参考，若要使用需对照原文确认。</p>
 <p>年底讨薪的新闻，看多了会产生一种荒诞的错位感。</p>
@@ -54,6 +56,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>网友评论仅供其表达个人看法，并不表明网易立场。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>工劳网 2026-12-10 <a href="https://search.laborinfocn2.com/articles/113866" target="_blank" rel="noopener noreferrer">公安一出手，欠薪就到手：打了谁的脸？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -67,10 +70,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

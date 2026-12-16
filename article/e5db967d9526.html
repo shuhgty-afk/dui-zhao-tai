@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月12日 14:19 来源： 第1眼TV-华龙网">
 <title>还原台风形成、破解“神水”骗局……重庆集中展示科学教育创新实践成果</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>还原台风形成、破解“神水”骗局……重庆集中展示科学教育创新实践成果</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月12日 14:19 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 梁浩楠）12月11日，2026—2027年度全国科学教育·科学文化重庆市展示交流活动在渝举办，为全市科普工作者和中小学科学教师搭建创新展示、经验交流、成果共享的平台。</p>
 <p>本次活动是2026—2027年度全国科学教育·科学文化展示交流活动的重庆展示交流环节，由市科协科普部、市教委基教处指导，重庆科技馆主办，既是落实科技教育和人文教育协同要求的具体行动，也是集中呈现中小学科学课堂和实验探究生动实践的重要窗口，更是搭建互学互鉴平台、壮大科普人才队伍的有力举措。</p>
@@ -44,6 +46,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>重庆科技馆表示，下一步将梳理推广优秀实验和课程项目，壮大专业化科普人才队伍，深化馆校协同育人机制，扩大优质科学教育资源辐射覆盖面，为提升全市公民科学素质、服务全市科学教育高质量发展提供支撑。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581315342931460096.html" target="_blank" rel="noopener noreferrer">还原台风形成、破解“神水”骗局……重庆集中展示科学教育创新实践成果</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -57,10 +60,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

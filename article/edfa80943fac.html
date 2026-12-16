@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>何小培的酷儿电影：被压抑的生命以及她们的中国式反叛</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>何小培的酷儿电影：被压抑的生命以及她们的中国式反叛</h1>
-<div class="meta">2026-08-26 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-08-26 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>何小培是一个始终游离于中国电影创作体系之外的导演。她的酷儿电影作品，如同她的人生一样，贯穿着某种属于好奇心与探险的特质——无论是《女同志三部曲》，还是《中华坏女人》长纪录片。她用镜头表现被压制的欲望和生命故事，也解构中国社会那些无所不在的规则。</p>
 <p>青少年时代的何小培，正赶上中国的文化大革命。作为下乡知青，她去了北京附近的松山龙庆峡当羊倌，在农村度过数年。后来她考上了大学，毕业后，因厌倦体制内的工作，又加入中国登山队，冲击喜马拉雅山脉的南迦巴瓦峰。离开登山队后，她进入了中国国务院，用14年时间，研究经济领域改革。</p>
@@ -86,6 +88,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-08-26 <a href="https://chinaunofficialarchives.substack.com/p/bbf" target="_blank" rel="noopener noreferrer">何小培的酷儿电影：被压抑的生命以及她们的中国式反叛</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -99,10 +102,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

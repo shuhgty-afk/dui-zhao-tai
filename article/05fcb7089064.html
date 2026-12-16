@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="她胃裡一陣翻騰，焦慮不安，拿著家裡的幾千塊錢、以及母親塞進行李的一包哈爾濱紅腸，小張準備踏上一段艱難的旅程——前往中國首都求職。">
 <title>投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰</h1>
-<div class="meta">2026-12-13 · BBC中文 · 单源未证实</div>
+<p class="meta">2026-12-13 · BBC中文 · 单源未证实</p>
 <p>她胃裡一陣翻騰，焦慮不安，拿著家裡的幾千塊錢、以及母親塞進行李的一包哈爾濱紅腸，小張準備踏上一段艱難的旅程——前往中國首都求職。</p>
 <p>過去一年，她申請了超過500份工作，卻始終沒有成功。最初，她在北京的大學宿舍裏開始尋找工作，之後回到位於北方邊陲老工業地帶的家鄉哈爾濱阿城，在她兒時的家中繼續求職。</p>
 <p>她認為，如果重返北京，或許會增加機會。這座擁有2,100萬人口的城市，生活節奏飛快。</p>
@@ -111,6 +113,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>BBC中文 2026-12-13 <a href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -124,10 +127,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

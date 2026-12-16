@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="王小童是黑龙江省双鸭山市居民。2025 年 11 月 24 日，她因急症肠梗阻到双鸭山市人民医院就诊——这已是她第三次因同样的病住进这家医院，前两次都以保守治疗治愈出院。这一次，她在医院里的近 40 个小时病情一路恶化：11 月 25 日，家人买来胃管后，医院给她下了管，却始终处">
 <title>王小童控双鸭山市人民医院延误救治致重伤：四次报案后，公安拒绝鉴定与证人取证、终止调查，检察与纪委渠道亦未获支持</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>王小童控双鸭山市人民医院延误救治致重伤：四次报案后，公安拒绝鉴定与证人取证、终止调查，检察与纪委渠道亦未获支持</h1>
-<div class="meta">2026-10-27 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-10-27 · 明证中国 · 单源未证实</p>
 <p>王小童是黑龙江省双鸭山市居民。2025 年 11 月 24 日，她因急症肠梗阻到双鸭山市人民医院就诊——这已是她第三次因同样的病住进这家医院，前两次都以保守治疗治愈出院。这一次，她在医院里的近 40 个小时病情一路恶化：11 月 25 日，家人买来胃管后，医院给她下了管，却始终处于无效状态，她多次请求调整都被忽略；25 日早上，代查房的徐医生已在病历中记下她出现部分腹膜刺激征，25 日中午起她又出现寒颤、震颤、视物模糊、心率升高，体温一度只有 35 度；25 日晚在佳木斯，夏主任主动询问并处置，减压才初步见效；26 日她正式入住佳木斯大学附属第一医院，入院查体记有腹肌紧张、压痛与反跳痛，她住院 8 天才出院。她认为医院的延误造成弥漫</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-10-27 <a href="https://www.chinarightsrecord.org/article/wang-xiaotong-shuangyashan-medical-police-complaint-2026" target="_blank" rel="noopener noreferrer">王小童控双鸭山市人民医院延误救治致重伤：四次报案后，公安拒绝鉴定与证人取证、终止调查，检察与纪委渠道亦未获支持</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

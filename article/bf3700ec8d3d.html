@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="栏目编者按： 中文互联网上从不缺“吵架”。无论是对公共事件的追问和接力发声，还是不同观点的争锋相对，或是亚文化圈子里带有暗语的骂战，社交媒体已成为青年群体讨论和互动的前线，却也受不同平台和公权力的制度影响，如此形成了各异的舆论环境。我们想观察：不仅是中国的软件如微博、豆瓣、小红书">
 <title>「反辱女词」网络运动：是书写平等还是文化审查？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>「反辱女词」网络运动：是书写平等还是文化审查？</h1>
-<div class="meta">2026-06-23 · 莽莽 · 单源未证实</div>
+<p class="meta">2026-06-23 · 莽莽 · 单源未证实</p>
 <p>栏目编者按： 中文互联网上从不缺“吵架”。无论是对公共事件的追问和接力发声，还是不同观点的争锋相对，或是亚文化圈子里带有暗语的骂战，社交媒体已成为青年群体讨论和互动的前线，却也受不同平台和公权力的制度影响，如此形成了各异的舆论环境。我们想观察：不仅是中国的软件如微博、豆瓣、小红书，还是中文用户聚集的国际软件如推特、Threads、长毛象，在这些以中文使用者为主的社交媒体上，青年人积极参与了哪些讨论。</p>
 <p>本栏目以“青年吵什么”为名。我们想在信息洪流里舀起一勺，将其中具有公共性的讨论留存下来——当“吵架”的内容和脉络被完整呈现，个体的诸多戾气或已消散大半；当“吵架”背后的暗流被理解，人们在下一次意见交锋时或更能面对差异、同理彼此。</p>
 <p>提示：本文字数约5700，阅读约需10分钟。本文为评论作品，平台仅进行事实核查，不干预作者观点。</p>
@@ -78,6 +80,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>该词于近日开始流行出现，部分激女社群用以指代一些女性，男性阵营为「敌方」，与关系亲密的女性则被称为「敌方坐骑」。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>莽莽 2026-06-23 <a href="https://read.mangmang.run/p/c62" target="_blank" rel="noopener noreferrer">「反辱女词」网络运动：是书写平等还是文化审查？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -91,10 +94,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

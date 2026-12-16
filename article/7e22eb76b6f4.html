@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="[2]Sue,D.W.,Capodilupo,C.M.,Torino,G.C.,Bucceri,J.M.,Holder,A.M.B.,Nadal,K.L.,&amp;Esquilin,M.(2007).[日常生活中的种族微侵犯：对临床实践的启示。](https://psycnet.apa">
 <title>长期被排斥，会给一个人留下怎样的心理创伤？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>长期被排斥，会给一个人留下怎样的心理创伤？</h1>
-<div class="meta">2026-12-14 · 虎嗅 · 单源未证实</div>
+<p class="meta">2026-12-14 · 虎嗅 · 单源未证实</p>
 <p>[2]Sue,D.W.,Capodilupo,C.M.,Torino,G.C.,Bucceri,J.M.,Holder,A.M.B.,Nadal,K.L.,&amp;Esquilin,M.(2007).[日常生活中的种族微侵犯：对临床实践的启示。](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.62.4.271)*《美国心理学家》*,62(4),271–286</p>
 <p>[3]Merritt,M.M.,Bennett,G.G.,Williams,R.B.,Edwards,C.L.,&amp;Sollers,J.J.(2006).[感知到的种族主义以及对与个人相关的压力的心血管反应与恢复。](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0278-6133.25.3.364)《健康心理学》,25(3),364–369</p>
 <p>[4][微侵犯：千刀万剐之死。](https://www.scientificamerican.com/article/microaggressions-death-by-a-thousand-cuts/)《SCI AM》，2021年3月30日</p>
@@ -51,6 +53,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[17]帕斯科，E.A.，和斯马特·里奇曼，L.（2009）。[感知到的歧视与健康：一项荟萃分析综述。](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fa0016059)《心理学公报》，135（4），531–554。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>虎嗅 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%99%8E%E5%97%85%E7%BD%91+%E9%95%BF%E6%9C%9F%E8%A2%AB%E6%8E%92%E6%96%A5%EF%BC%8C%E4%BC%9A%E7%BB%99%E4%B8%80%E4%B8%AA%E4%BA%BA%E7%95%99%E4%B8%8B%E6%80%8E%E6%A0%B7%E7%9A%84%E5%BF%83%E7%90%86%E5%88%9B%E4%BC%A4%EF%BC%9F" target="_blank" rel="noopener noreferrer">长期被排斥，会给一个人留下怎样的心理创伤？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -64,10 +67,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

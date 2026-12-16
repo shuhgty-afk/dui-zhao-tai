@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月14日，北京市海淀区第十八届人民代表大会第一次会议召开。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉， 北京海淀1287名基层医生“入驻”156家三级医院！今年前10月双向转诊102.5万人次。">
 <title>北京海淀1287名基层医生“入驻”156家三级医院！</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>北京海淀1287名基层医生“入驻”156家三级医院！</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>12月14日，北京市海淀区第十八届人民代表大会第一次会议召开。北京日报客户端记者从当天举行的“海淀·上新”新闻发布会上获悉， 北京海淀1287名基层医生“入驻”156家三级医院！今年前10月双向转诊102.5万人次。</p>
 <p>“我们有序推进医疗资源科学配置，北部地区三级医院由2家增至5家，清华医学园区创新型综合医院、北部儿童医院、海淀医院北院区、区中医医院等重点项目接续推进，不断补齐北部医疗短板，改写医疗资源‘南密北疏’的历史。”海淀区委卫生健康工委书记、区卫生健康委主任李劲涛说， 依托6大片区综合医联体加6大专科医联体这个覆盖全部街镇、把辖区各级各类医疗机构织在一起的“网” ，以及由北京中西医结合医院和中关村医院作为牵头医院的紧密型城市医疗集团，海淀区让二三级医院和社区卫生服务中心从“物理相邻”走向“化学融合”的运营机制，一网管全域、一团抓紧密，让分级诊疗有了落地的支点。</p>
 <p>据悉，目前海淀区全区1287名基层医生均已接入市级转诊平台、联通156家三级医院，今年1至10月双向转诊102.5万人次、同比增长44.89%。区域医学影像平台、远程心电诊疗指导中心及眼底病变远程诊疗指导中心建成运行，“基层检查、上级诊断”逐步成为常态； 所有运行的社区卫生服务中心延时门诊到晚8点，100家有条件的社区卫生服务站实现周末开诊， 进一步实现了小病在基层、大病到医院、康复回基层的目标。</p>
@@ -42,6 +44,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>此外， 通过“云药房”的建设，海淀区属社区卫生服务机构实现线上送药到机构、送药到家，保障群众个性化用药需求，免去往返大医院购药奔波 ，为后续互联网诊疗、在线配送奠定基础、打造示范样本。（北京日报社原创新闻作品）</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fd2e3e4b039a8e2f4cc76" target="_blank" rel="noopener noreferrer">北京海淀1287名基层医生“入驻”156家三级医院！</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -55,10 +58,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

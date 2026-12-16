@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="IT之家 12 月 14 日消息，一加中国区总裁李杰今日宣布，一加 Turbo 7 系列手机发布会正式定档 12 月 17 日 19:00。 博主 @数码闲聊站 刚刚发文，曝光了一加 Turbo 7 Pro 手机的核心配置： 加加 Turbo7 Pro， 6.78&quot;1.5K+18">
 <title>一加 Turbo 7 Pro 手机核心配置曝光：骁龙 8 Gen5 处理器、2 亿像素大底影像，本月发布</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>一加 Turbo 7 Pro 手机核心配置曝光：骁龙 8 Gen5 处理器、2 亿像素大底影像，本月发布</h1>
-<div class="meta">2026-12-14 · IT之家 · 单源未证实</div>
+<p class="meta">2026-12-14 · IT之家 · 单源未证实</p>
 <p>IT之家 12 月 14 日消息，一加中国区总裁李杰今日宣布，一加 Turbo 7 系列手机发布会正式定档 12 月 17 日 19:00。 博主 @数码闲聊站 刚刚发文，曝光了一加 Turbo 7 Pro 手机的核心配置： 加加 Turbo7 Pro， 6.78&quot;1.5K+185Hz 直屏 ，支持全局 165Hz 超高刷，骁龙 8G5， PIN 风扇外壳 ，200Mp 大底影像， 9000mAh 电池 +100W 快充 ，标准版 10000mAh，金属中框，3D 超声波指纹，满级防水。 有网友在评论区中晒出了这款一加新机的外观，博主表示：“ 还可以 PIN 背屏，坐等第三方配件。 ”还有网友询问 iQOO 16 R 手机的配置，博</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>IT之家 2026-12-14 <a href="https://www.ithome.com/1/041/486.htm" target="_blank" rel="noopener noreferrer">一加 Turbo 7 Pro 手机核心配置曝光：骁龙 8 Gen5 处理器、2 亿像素大底影像，本月发布</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

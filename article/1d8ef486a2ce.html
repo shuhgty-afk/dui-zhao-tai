@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（本文作者为 窄播，钛媒体经授权发布）">
 <title>视频模型频频上新，形成了三组博弈关系</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>视频模型频频上新，形成了三组博弈关系</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>（本文作者为 窄播，钛媒体经授权发布）</p>
 <p>12月8日，阿里发布新一代视频模型HappyWan。字节旗下的即梦与第三方创作工具LibTV、TapNow、OiiOii一样，第一时间上线了这款模型，还给想要尝鲜的创作者提供了优惠。在此之前，阿里的千问创作，也让创作者用上了字节的Seedance 2.5及其更便宜的Flash版本。</p>
 <p>工具变得更加开放的同时，视频模型也迎来了一轮密集上新。目前我们已经看到了创业公司Sand AI推出的新一代视频模型MAGI-2，阿里的HappyWan，以及未来一两周还会有更多视频模型上新。</p>
@@ -78,6 +80,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239688.html" target="_blank" rel="noopener noreferrer">视频模型频频上新，形成了三组博弈关系</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -91,10 +94,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

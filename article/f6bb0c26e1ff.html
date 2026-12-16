@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="我在手机上，无意间刷到一个人社部的数字：2025年末，全国正在领取失业保险金的人数高达557万，比上年多了近94万，涨幅20.3%。">
 <title>天天写作Dayly｜全国557万人领失业金：是谁在过紧日子，又是谁该过紧日子 ？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>天天写作Dayly｜全国557万人领失业金：是谁在过紧日子，又是谁该过紧日子 ？</h1>
-<div class="meta">2026-12-08 · 中国数字时代·404文库、自由档案馆 · 两源报道</div>
+<p class="meta">2026-12-08 · 中国数字时代·404文库、自由档案馆 · 两源报道</p>
 <p>我在手机上，无意间刷到一个人社部的数字：2025年末，全国正在领取失业保险金的人数高达557万，比上年多了近94万，涨幅20.3%。</p>
 <p>这557万，有没有和失业率挂钩？它到底是什么？</p>
 <p>带着这个问题，我开始查找相关数据。</p>
@@ -71,6 +73,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>557万，是一个被算出来的数。每一个没能出现在这个数里的人，更值得被看见。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-12-08 <a href="https://iwantrun.com/archive/18286.html" target="_blank" rel="noopener noreferrer">天天写作Dayly｜全国557万人领失业金：是谁在过紧日子，又是谁该过紧日子 ？</a></li><li>中国数字时代·404文库 2026-12-07 <a href="https://chinadigitaltimes.net/chinese/734746.html" target="_blank" rel="noopener noreferrer">【404文库】天天写作Dayly｜全国557万人领失业金：是谁在过紧日子，又是谁该过紧日子 ？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -84,10 +87,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

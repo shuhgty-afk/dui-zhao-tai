@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="12月11日晚间， 智立方 （301312.SZ）发布向特定对象发行A股股票预案，拟募集资金总额不超过12.35亿元，主要投向光通信与半导体封装测试装备扩产、先进封装技术研发及补充流动资金。">
 <title>智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>12月11日晚间， 智立方 （301312.SZ）发布向特定对象发行A股股票预案，拟募集资金总额不超过12.35亿元，主要投向光通信与半导体封装测试装备扩产、先进封装技术研发及补充流动资金。</p>
 <p>此时距离公司IPO募投项目悉数结项/拟结项不久，且募投方向与IPO结构高度重合，均围绕半导体设备赛道展开。</p>
 <p>过去三年，智立方加速向光通信及半导体高端装备升级，相关业务收入占比从2024年的12.70%快速跃升至2026年上半年的39.39%，成为拉动业绩增长的核心引擎。</p>
@@ -60,6 +62,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239961.html" target="_blank" rel="noopener noreferrer">智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -73,10 +76,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

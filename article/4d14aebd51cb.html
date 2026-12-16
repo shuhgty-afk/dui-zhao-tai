@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="《舌尖2》里爬树取蜂蜜那个故事，是“致敬”BBC《人类星球》里原住民爬树采蜜，拍了中国林芝地区藏族爬树取蜜。但穿帮了。整个故事是个摆拍。这样对那种大蜜蜂的保护非常不利，为了故事性让当地演员冒风险爬几十米高的树，也非常不合适。">
 <title>【404文库】果壳｜始祖鸟高原烟花秀一年了，那座山现状怎么样了？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】果壳｜始祖鸟高原烟花秀一年了，那座山现状怎么样了？</h1>
-<div class="meta">2026-11-01 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-11-01 · 中国数字时代·404文库 · 单源未证实</p>
 <p>《舌尖2》里爬树取蜂蜜那个故事，是“致敬”BBC《人类星球》里原住民爬树采蜜，拍了中国林芝地区藏族爬树取蜜。但穿帮了。整个故事是个摆拍。这样对那种大蜜蜂的保护非常不利，为了故事性让当地演员冒风险爬几十米高的树，也非常不合适。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-11-01 <a href="https://chinadigitaltimes.net/chinese/733491.html" target="_blank" rel="noopener noreferrer">【404文库】果壳｜始祖鸟高原烟花秀一年了，那座山现状怎么样了？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

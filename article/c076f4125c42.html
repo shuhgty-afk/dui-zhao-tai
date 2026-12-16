@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中新网银川12月14日电 (李佩珊 李琪梁)“那孩子中午常常就买一个夹菜饼对付一顿。”在12月14日举办的“德耀银川 榜样在身边”主题学习交流活动现场，班主任李进荣谈及新时代好少年张文浩，寥寥一句话，勾勒出榜样光环背后普通人的真实处境。">
 <title>银川出台礼遇帮扶道德模范办法 让好人德者有得有保障</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>银川出台礼遇帮扶道德模范办法 让好人德者有得有保障</h1>
-<div class="meta">2026-12-14 · 中新网社会 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中新网社会 · 单源未证实</p>
 <p>中新网银川12月14日电 (李佩珊 李琪梁)“那孩子中午常常就买一个夹菜饼对付一顿。”在12月14日举办的“德耀银川 榜样在身边”主题学习交流活动现场，班主任李进荣谈及新时代好少年张文浩，寥寥一句话，勾勒出榜样光环背后普通人的真实处境。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网社会 2026-12-14 <a href="https://www.chinanews.com.cn/sh/2026/12-14/10748550.shtml" target="_blank" rel="noopener noreferrer">银川出台礼遇帮扶道德模范办法 让好人德者有得有保障</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

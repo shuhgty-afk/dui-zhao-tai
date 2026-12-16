@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月14日 18:23 来源： 第1眼TV-华龙网">
 <title>重庆气温创今年下半年新低 重庆疾控：雨雪天气注意避开这三个常见误区</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>重庆气温创今年下半年新低 重庆疾控：雨雪天气注意避开这三个常见误区</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月14日 18:23 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 唐雨）根据气象部门预报，12月14日至16日，受北方冷空气和西南暖湿气流共同影响，重庆有一次明显的降温降雨（雪）天气过程，这波降温也将刷新今年下半年的最低气温纪录。</p>
 <p>随着气温大幅度下降，重庆市民如何健康扛过这波带着雨雪的“湿冷”天气？重庆疾控提醒，市民需避开三个最常见的误区。</p>
@@ -46,6 +48,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>此外，老年人、小孩及孕妇、慢性病患者、户外工作者这四类人群需重点防护。重庆疾控建议老年人注意保暖，减少寒冷刺激；小孩及孕妇避免受凉，减少人群接触；慢性病患者则要注意规律用药，监测身体变化；户外工作者要防风防滑，做好户外防护。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1582100870096445440.html" target="_blank" rel="noopener noreferrer">重庆气温创今年下半年新低 重庆疾控：雨雪天气注意避开这三个常见误区</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -59,10 +62,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="每到年底，广西北海水产商家钟斌都要备下一笔超百万元的采购资金。">
 <title>自动收货缩至8天，拼多多把惠商落进交易细账</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>自动收货缩至8天，拼多多把惠商落进交易细账</h1>
-<div class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</p>
 <p>每到年底，广西北海水产商家钟斌都要备下一笔超百万元的采购资金。</p>
 <p>春节前后，当地渔民有近两个月休渔期。为保住正常产能，钟斌必须提前囤足三个月的原料。他主理的“北鱿名渔”直接向渔民收购海产，货款全靠现结，而线上销售却有固定的回款周期。</p>
 <p>对于这类资金密集型商家而言，电商平台交易规则的微调，往往直接牵动着下一轮采购与生产的命脉。</p>
@@ -81,6 +83,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>*以上内容不构成投资建议，不代表刊登 平台 之观点，市场有风险，投资需谨慎，请独立判断和决策。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华尔街见闻 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+%E8%87%AA%E5%8A%A8%E6%94%B6%E8%B4%A7%E7%BC%A9%E8%87%B38%E5%A4%A9%EF%BC%8C%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%8A%8A%E6%83%A0%E5%95%86%E8%90%BD%E8%BF%9B%E4%BA%A4%E6%98%93%E7%BB%86%E8%B4%A6" target="_blank" rel="noopener noreferrer">自动收货缩至8天，拼多多把惠商落进交易细账</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -94,10 +97,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

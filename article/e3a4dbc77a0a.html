@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="这篇关于芬兰电池厂中国工人讨薪案的文章，被投诉了，昨天莫名其妙的就被平台删掉了。">
 <title>出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了</h1>
-<div class="meta">2026-12-14 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中国数字时代 · 单源未证实</p>
 <p>这篇关于芬兰电池厂中国工人讨薪案的文章，被投诉了，昨天莫名其妙的就被平台删掉了。</p>
 <p>都是事实的还原，没有任何违法违规的内容，帮助大家如何避坑，搞不明白为什么会被投诉删帖。今天修改一下，再发</p>
 <p>境外劳务欠薪，最怕的不是老板赖账，而是工人离境后维权窗口迅速收窄。</p>
@@ -69,6 +71,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>记住：合同看不懂不要签，签了也不是终点——证据在自己手里，维权才有下一步。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-12-14 <a href="https://chinadigitaltimes.net/chinese/734976.html" target="_blank" rel="noopener noreferrer">出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -82,10 +85,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

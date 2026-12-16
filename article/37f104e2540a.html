@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026-12-13 18:01 发布于 重庆 上游新闻官方账号">
 <title>西南地区规模最大的铁路编组站首次开展大修换岔施工</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>西南地区规模最大的铁路编组站首次开展大修换岔施工</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026-12-13 18:01 发布于 重庆 上游新闻官方账号</p>
 <p>上游新闻记者从 中国铁路成都局集团有限公司 获悉（以下简称成都局集团公司），12月13日4时40分，随着施工命令下达， 兴隆场编组站 道岔 更换施工启动，标志着兴隆场铁路编组站首次 大修换岔施工 正式开始。</p>
 <p>兴隆场编组站 道岔 更换施工。</p>
@@ -43,6 +45,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>上游新闻记者 黎静 实习生 彭兴彬 成都局集团公司供图</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581709035060334592.html" target="_blank" rel="noopener noreferrer">西南地区规模最大的铁路编组站首次开展大修换岔施工</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -56,10 +59,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

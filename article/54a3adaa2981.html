@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="「天空属于哈夫克！英语属于刘晓艳！」">
 <title>代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物</h1>
-<div class="meta">2026-12-14 · 爱范儿 · 单源未证实</div>
+<p class="meta">2026-12-14 · 爱范儿 · 单源未证实</p>
 <p>「天空属于哈夫克！英语属于刘晓艳！」</p>
 <p>考研英语名师刘晓艳大概很难想到，有一天自己会以「特战干员」的身份，成为一款射击闯关游戏的主角。</p>
 <p>如果让一家互联网大厂的产品经理来设计背单词应用，优先考虑的应该是艾宾浩斯遗忘曲线和日活留存。但 B 站 UP 主「Git 源宝」为了逼自己背单词，直接用 AI 搓出了《刘晓艳行动》。</p>
@@ -96,6 +98,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>爱范儿 2026-12-14 <a href="https://www.ifanr.com/1700946?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -109,10 +112,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

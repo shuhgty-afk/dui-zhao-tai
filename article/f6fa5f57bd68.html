@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="因在网上发帖助人讨薪并提及地方党政领导，自媒体写手周禄宝、农民工景树仁及多名讨薪当事人等7人，被兰州法院以寻衅滋事等罪名一审判处最高十四年重刑。当常规维权渠道受阻，无奈转向网络的“绕路”求助，何以演变成一场“先抓人、后立案”的刑事追诉，甚至让欠薪者反成了“被害人”？">
 <title>水瓶Aquarian｜被指“恶意”关联事发地党政领导，发帖讨薪者获判重刑</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>水瓶Aquarian｜被指“恶意”关联事发地党政领导，发帖讨薪者获判重刑</h1>
-<div class="meta">2026-11-25 · 中国数字时代·404文库、水瓶纪元、自由档案馆 · 多源一致报道</div>
+<p class="meta">2026-11-25 · 中国数字时代·404文库、水瓶纪元、自由档案馆 · 多源一致报道</p>
 <p>因在网上发帖助人讨薪并提及地方党政领导，自媒体写手周禄宝、农民工景树仁及多名讨薪当事人等7人，被兰州法院以寻衅滋事等罪名一审判处最高十四年重刑。当常规维权渠道受阻，无奈转向网络的“绕路”求助，何以演变成一场“先抓人、后立案”的刑事追诉，甚至让欠薪者反成了“被害人”？</p>
 <p>律师朱孝顶至今记得，两年前第一次在看守所会见景树仁时，这个50岁的农民工最挂念的，是工地上剩下的半袋米和没吃完的方便面。每月工资3500元，景树仁只给自己留200元，其余全部寄回家中。</p>
 <p>这已是景树仁身陷囹圄的第三个年头。因为在微博转发讨薪帖，他被控寻衅滋事罪，自2024年3月16日起被羁押至今，已逾970天。</p>
@@ -96,6 +98,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>上述公开信及文章如今均已不可见。辩护律师告诉水瓶纪元，9月26日，兰州市中级人民法院曾催促辩护人尽快提交辩护词，此案或有二审不开庭审理、维持原判的可能。11月2日，六名辩护律师前往兰州中院，表达强烈的开庭审理意愿。法院方面表示，将对辩护人的意见进行研究。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-11-25 <a href="https://iwantrun.com/archive/18279.html" target="_blank" rel="noopener noreferrer">水瓶Aquarian｜被指“恶意”关联事发地党政领导，发帖讨薪者获判重刑</a></li><li>中国数字时代·404文库 2026-11-25 <a href="https://chinadigitaltimes.net/chinese/734322.html" target="_blank" rel="noopener noreferrer">【404文库】水瓶Aquarian｜被指“恶意”关联事发地党政领导，发帖讨薪者获判重刑</a></li><li>水瓶纪元 2026-11-24 <a href="https://aquarianhq.substack.com/p/zhou-lu-bao-jing-shu-ren" target="_blank" rel="noopener noreferrer">被指“恶意”关联事发地党政领导，发帖讨薪者获判重刑</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -109,10 +112,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

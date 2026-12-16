@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月2日，中央纪委国家监委网站挂出一行短讯：十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，接受纪律审查和监察调查。">
 <title>【404文库】权力的逻辑｜沈晓明为什么被查</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】权力的逻辑｜沈晓明为什么被查</h1>
-<div class="meta">2026-12-03 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-12-03 · 中国数字时代·404文库 · 单源未证实</p>
 <p>2026年12月2日，中央纪委国家监委网站挂出一行短讯：十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，接受纪律审查和监察调查。</p>
 <p>就在不久前，他卸任湖南省委书记时，我写过一篇短文，题目叫《真心感谢晓明书记对湖南的贡献和对我的包容》。这话不是客套，也不是拍马屁。</p>
 <p>7月份，我写过一篇题为《湖南怎么办》的文章，提出了一些未必中听的意见。在当下的舆论环境里，这种文章通常的结局是沉默，或者更糟。但据说沈晓明给了肯定性批示。无论批示的具体措辞如何，一个省委书记愿意对批评性文字作出“肯定性”回应，这件事本身在省级主官中并不常见。</p>
@@ -79,6 +81,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>一句话：如果权力关不进制度的笼子里，就会把有权力的人源源不断地关进笼子里。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-12-03 <a href="https://chinadigitaltimes.net/chinese/734573.html" target="_blank" rel="noopener noreferrer">【404文库】权力的逻辑｜沈晓明为什么被查</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -92,10 +95,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据民生观察 2026 年 11 月 27 日报道，河南郑州市惠济区东赵村 72 岁访民李景云称，她与全家祖孙三代因拆迁维权，遭到郑州市公安局惠济分局打击报复。李景云 2016 年房屋被强拆，2017 年法院判定惠济区政府强拆行为违法，但至今未获合理赔偿与安置补偿。2026 年 9">
 <title>郑州 72 岁访民李景云及家人因维权遭打击报复：本人被刑拘、儿子被戴铐带走、未成年孙子被限制人身自由</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>郑州 72 岁访民李景云及家人因维权遭打击报复：本人被刑拘、儿子被戴铐带走、未成年孙子被限制人身自由</h1>
-<div class="meta">2026-11-28 · 明证中国、民生观察 · 两源报道</div>
+<p class="meta">2026-11-28 · 明证中国、民生观察 · 两源报道</p>
 <p>据民生观察 2026 年 11 月 27 日报道，河南郑州市惠济区东赵村 72 岁访民李景云称，她与全家祖孙三代因拆迁维权，遭到郑州市公安局惠济分局打击报复。李景云 2016 年房屋被强拆，2017 年法院判定惠济区政府强拆行为违法，但至今未获合理赔偿与安置补偿。2026 年 9 月 26 日，新城派出所所长将她带到惠济分局，关押一天一夜且不让吃饭，9 月 27 日被送进郑州市第三看守所，家属报警后得知她已被刑事拘留，9 月 28 日获释。获释几天后，派出所人员到其儿子单位将其戴铐带走，并进入儿子租住的房屋，一并带走她未成年的孙子；其子随后被送进郑州市第一拘留所，孙子被限制人身自由超过 24 小时。家属称，至今没有见到相关法律文书。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-11-28 <a href="https://www.chinarightsrecord.org/article/zhengzhou-li-jingyun-petitioner-retaliation-2026" target="_blank" rel="noopener noreferrer">郑州 72 岁访民李景云及家人因维权遭打击报复：本人被刑拘、儿子被戴铐带走、未成年孙子被限制人身自由</a></li><li>民生观察 2026-11-27 <a href="https://www.msguancha.com/a/lanmu9/2026/1127/26063.html" target="_blank" rel="noopener noreferrer">李景云及家人因维权遭打击报复诬告陷害</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

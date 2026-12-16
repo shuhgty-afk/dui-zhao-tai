@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="据维权网信息中心2026年12月10日披露，江苏维权人蒋湛春12月9日上午乘火车到北京，再乘地铁到通州一处公交站，准备乘公交回燕郊住处时，数名警察突然出现将他拦下并准确叫出他的姓名，不许他上车离开，称必须先联系江苏驻京办。蒋湛春问为何，警方称在执法；他问“我犯法了吗”，警方答“上">
 <title>江苏维权人蒋湛春在北京通州公交站被警方拦下：被准确叫出姓名、不许上车，称须先联系江苏驻京办；其妻12月3日亦在王府井被扣3小时</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>江苏维权人蒋湛春在北京通州公交站被警方拦下：被准确叫出姓名、不许上车，称须先联系江苏驻京办；其妻12月3日亦在王府井被扣3小时</h1>
-<div class="meta">2026-12-10 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-12-10 · 明证中国 · 单源未证实</p>
 <p>据维权网信息中心2026年12月10日披露，江苏维权人蒋湛春12月9日上午乘火车到北京，再乘地铁到通州一处公交站，准备乘公交回燕郊住处时，数名警察突然出现将他拦下并准确叫出他的姓名，不许他上车离开，称必须先联系江苏驻京办。蒋湛春问为何，警方称在执法；他问“我犯法了吗”，警方答“上面要求的”。警方联系驻京办后（交谈内容不明）才将他放行。报道称，数日前即12月3日，蒋湛春的妻子马玉珍同样在北京王府井被警方无端拦截，被带到派出所扣留3小时。本记录定性为持续核实。[1]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-12-10 <a href="https://www.chinarightsrecord.org/article/jiang-zhanchun-beijing-bus-stop-interception-2026" target="_blank" rel="noopener noreferrer">江苏维权人蒋湛春在北京通州公交站被警方拦下：被准确叫出姓名、不许上车，称须先联系江苏驻京办；其妻12月3日亦在王府井被扣3小时</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="&amp;ldquo;如果不能让AI理解、分析和预测真实物理世界，世界模型就很难真正落地。&amp;rdquo;">
 <title>飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>&amp;ldquo;如果不能让AI理解、分析和预测真实物理世界，世界模型就很难真正落地。&amp;rdquo;</p>
 <p>美国时间12月5日，在斯坦福大学举行的钛媒体2026 T-EDGE创新大会硅谷场活动上，「赵何娟Talk」与深耕空间智能多年的飞渡科技董事长兼CEO何文武深入探讨了时下AI行业热议的焦点话题：通用世界模型是否成立，又如何落地。</p>
 <p>&amp;ldquo;AI需要理解真实的物理世界&amp;rdquo;，类似的说法自本轮AI浪潮爆发后就常被提起，至今已是&amp;ldquo;人云亦云&amp;rdquo;；但AI究竟如何理解真实并落地物理世界，却仍&amp;ldquo;言人人殊&amp;rdquo;。最典型的例子就是在这一方向上被寄予厚望的世界模型，这一热门赛道目前仍派别林立、概念混杂，众多技术殊途却不同归。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>没有真实数据打底的合成数据，是幻觉的幻觉&amp;mdash;&amp;mdash;生成的世界物理规律不对、空间关系不对，拿它来训练机器人，或者设计庭院，是无法让人满意的，因为它到了真实世界就不好用。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8237394.html" target="_blank" rel="noopener noreferrer">飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

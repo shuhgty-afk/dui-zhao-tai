@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（本文作者为 钛资本研究院，钛媒体经授权发布）">
 <title>杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>（本文作者为 钛资本研究院，钛媒体经授权发布）</p>
 <p>2026年以来，可控核聚变产业持续升温，全球在建及规划装置超过200家，国内近一年即成立数十家聚变公司，各路资本加速涌入。然而，产业热度背后是根本性的路线焦虑：八大装置构型与四种燃料组合衍生出数十条技术路线，没有任何一条能够证明具备商业化竞争力。数十亿甚至上百亿的单堆研发投入、3至 10 年的建设周期、 60%以上装置未达设计目标的现实，使得&quot;押注路线&quot;成为全产业链的共同赌局。在经验驱动仍为主导的研发范式下，整个产业亟待一种能够替代&quot;建堆试错&quot;的新方法论。</p>
 <p>聚变产业面临哪些商业化困境？从第一性原理出发、以算法代际领先加速聚变路线寻优的实践路径有哪些？近期，钛资本邀请瞬原科技联合创始人杨明进行分享。杨明为清华本科、计算力学博士，统筹团队运营管理与融资事务，并参与核心核心算法研发与产品市场化。瞬原科技专注于 &quot;AI+Fusion&quot;方向，致力于通过快速高保真模拟与智能寻优，为可控核聚变产业找到可商业化的确定性路线。主持人是钛资本董事总经理吴凯，长期关注可控核聚变、智慧汽车、前沿科技与专精特新领域。以下为分享实录：</p>
@@ -71,6 +73,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8238815.html" target="_blank" rel="noopener noreferrer">杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -84,10 +87,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

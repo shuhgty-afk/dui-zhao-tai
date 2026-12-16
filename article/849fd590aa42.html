@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="北京·2019—2025 9.6倍 年末领取失业保险金人数 4.01万 → 38.67万 失业保险金支出 9.25亿 → 89.13亿，同样是9.6倍 失业保险金月标准 1,706元 → 2,129元，涨24.8%">
 <title>伊洛｜六年，北京领失业金的人涨了近9倍</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>伊洛｜六年，北京领失业金的人涨了近9倍</h1>
-<div class="meta">2026-11-28 · 自由档案馆 · 单源未证实</div>
+<p class="meta">2026-11-28 · 自由档案馆 · 单源未证实</p>
 <p>北京·2019—2025 9.6倍 年末领取失业保险金人数 4.01万 → 38.67万 失业保险金支出 9.25亿 → 89.13亿，同样是9.6倍 失业保险金月标准 1,706元 → 2,129元，涨24.8%</p>
 <p>2019年，北京年末领失业金的有4.01万人；2025年，38.67万人。</p>
 <p>同一时期，失业保险金支出从9.25亿元涨到89.13亿元。</p>
@@ -60,6 +62,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>如果你需要继续分析这篇文章，我可以帮你：</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-11-28 <a href="https://iwantrun.com/archive/18282.html" target="_blank" rel="noopener noreferrer">伊洛｜六年，北京领失业金的人涨了近9倍</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -73,10 +76,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

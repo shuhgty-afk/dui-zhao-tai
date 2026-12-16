@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年的一天，清早6点，两位身着便衣的叔叔敲开了大疆前员工李辰的家门，礼貌地出示了证件和传唤证后，说有个职务侵占案件需要李辰跟他们走一趟。">
 <title>【404文库】兽楼处｜我疆画地为牢</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】兽楼处｜我疆画地为牢</h1>
-<div class="meta">2026-11-27 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-11-27 · 中国数字时代·404文库 · 单源未证实</p>
 <p>2026年的一天，清早6点，两位身着便衣的叔叔敲开了大疆前员工李辰的家门，礼貌地出示了证件和传唤证后，说有个职务侵占案件需要李辰跟他们走一趟。</p>
 <p>配合叔叔办案是每个公民义不容辞的义务，李辰穿上衣服就跟着走了。一进房间，李辰就发现桌子上堆着厚厚一摞资料：</p>
 <p>也就两三本《牛津辞典》那么高。</p>
@@ -80,6 +82,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>法律界的问题，还是要留给法律和程序正义。但蚝腩不懂的是，在别人家门口安几个摄像头是谁允许的？</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-11-27 <a href="https://chinadigitaltimes.net/chinese/734354.html" target="_blank" rel="noopener noreferrer">【404文库】兽楼处｜我疆画地为牢</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -93,10 +96,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

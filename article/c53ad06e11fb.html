@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="辽宁 沈阳，2026年11月。2026年10月下旬，沈阳市康平县高级中学肺结核筛查中78名学生被同一根针头注射；康平县10月29日通报称系一名医护人员违反“一人一针”操作规范，已叫停并严肃处理，对78名学生专项检测结果均无异常（澎湃号·媒体、观察…">
 <title>辽宁康平中学78名学生共用一个针头筛查结核，质疑文章被删</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>辽宁康平中学78名学生共用一个针头筛查结核，质疑文章被删</h1>
-<div class="meta">2026-11-14 · 404抢救队 · 单源未证实</div>
+<p class="meta">2026-11-14 · 404抢救队 · 单源未证实</p>
 <p>辽宁 沈阳，2026年11月。2026年10月下旬，沈阳市康平县高级中学肺结核筛查中78名学生被同一根针头注射；康平县10月29日通报称系一名医护人员违反“一人一针”操作规范，已叫停并严肃处理，对78名学生专项检测结果均无异常（澎湃号·媒体、观察…</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>404抢救队 2026-11-14 <a href="https://www.404rescue.org/e/cn-2026-11-kangping-shared-needle" target="_blank" rel="noopener noreferrer">辽宁康平中学78名学生共用一个针头筛查结核，质疑文章被删</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

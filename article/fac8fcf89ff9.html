@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="为什么要让告密者得逞？难道，卑鄙就一定是卑鄙者的通行证吗？正是因为泛滥的、超过合理范围的处罚，才导致告密者受到鼓励，才导致告密文化泛滥，才导致人与人之间失去朴素的信任，才导致社会道德底线不断被击穿。">
 <title>【404文库】呦呦鹿鸣｜没人愿意生活在告密成灾的社会里：为了保研而举报，致20名同学受处分，这届大学生变坏了吗？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】呦呦鹿鸣｜没人愿意生活在告密成灾的社会里：为了保研而举报，致20名同学受处分，这届大学生变坏了吗？</h1>
-<div class="meta">2026-10-01 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-10-01 · 中国数字时代·404文库 · 单源未证实</p>
 <p>为什么要让告密者得逞？难道，卑鄙就一定是卑鄙者的通行证吗？正是因为泛滥的、超过合理范围的处罚，才导致告密者受到鼓励，才导致告密文化泛滥，才导致人与人之间失去朴素的信任，才导致社会道德底线不断被击穿。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-10-01 <a href="https://chinadigitaltimes.net/chinese/732400.html" target="_blank" rel="noopener noreferrer">【404文库】呦呦鹿鸣｜没人愿意生活在告密成灾的社会里：为了保研而举报，致20名同学受处分，这届大学生变坏了吗？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

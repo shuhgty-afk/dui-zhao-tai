@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="乐居首页 新房大全 好房推荐 热点资讯 楼市动态">
 <title>央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%</h1>
-<div class="meta">2026-12-14 · 中新网财经、乐居 · 两源报道</div>
+<p class="meta">2026-12-14 · 中新网财经、乐居 · 两源报道</p>
 <p>乐居首页 新房大全 好房推荐 热点资讯 楼市动态</p>
 <p>当前位置：南京乐居房产›楼市动态›热点资讯›正文</p>
 <p>央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%</p>
@@ -55,6 +57,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>北京家菊就电子商务有限公司 北京市朝阳区日坛北路17号院1号楼1层11083内1 联系方式010-68323566</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>乐居 2026-12-14 <a href="https://www.leju.com/nanjing/news/7538166818100934128/" target="_blank" rel="noopener noreferrer">央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%</a></li><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748535.shtml" target="_blank" rel="noopener noreferrer">11月末中国社会融资规模存量超470万亿元</a></li><li>中新网财经 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748508.shtml" target="_blank" rel="noopener noreferrer">11月末中国M2余额超360万亿元 同比增7.1%</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -68,10 +71,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

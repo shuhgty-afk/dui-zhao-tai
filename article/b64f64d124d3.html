@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月11日 17:21 来源： 第1眼TV-华龙网">
 <title>聚焦“四老”区域补缺口 重庆中心城区停车设施专项规划纾解停车难</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>聚焦“四老”区域补缺口 重庆中心城区停车设施专项规划纾解停车难</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月11日 17:21 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 李舒）近日，重庆市城市规划协会公布2025年度重庆市国土空间规划设计项目等级评定结果，由重庆市城市管理局指导、市停车管理事务中心牵头编制的《重庆市中心城区停车设施专项规划》（以下简称《规划》）获评三等奖。</p>
 <p>作为重庆首部覆盖未来十年的停车设施专项规划，该成果立足山地城市空间特征与市民停车需求，以“破解停车难题、提升治理效能”为目标，在编制理念、技术方法与落地路径上形成创新特色，为超大城市停车治理提供可复制、可推广的实践经验。</p>
@@ -43,6 +45,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>据了解，《规划》期限至2035年。按照《规划》，重庆将系统构建“配建为主、公共为辅、路内补充”的停车供给结构，全面提升中心城区停车服务均等化、便捷化水平，持续增强市民出行获得感与满意度。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581002912040878080.html" target="_blank" rel="noopener noreferrer">聚焦“四老”区域补缺口 重庆中心城区停车设施专项规划纾解停车难</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -56,10 +59,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

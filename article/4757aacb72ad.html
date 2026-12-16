@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（本文作者为 破茧Bio，钛媒体经授权发布）">
 <title>从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti</h1>
-<div class="meta">2026-12-14 · 钛媒体 · 单源未证实</div>
+<p class="meta">2026-12-14 · 钛媒体 · 单源未证实</p>
 <p>（本文作者为 破茧Bio，钛媒体经授权发布）</p>
 <p>在BCMA这个靶点上，辉瑞和强生几乎在同一时间按下了加速键。</p>
 <p>先是12月10日， FDA宣布批准强生BCMA TCE药物Teclistamab（商品名：泰立珂，Tecvayli）新适应症，单药用于一线治疗后的复发/难治性多发性骨髓瘤（RRMM）患者 ；三天之后的ASH（美国血液学会）年会上， 辉瑞的BCMA TCE药物Elranatamab（商品名：易瑞欧，Elrexfio）治疗同一适应症的关键III期临床，同样取得了优异的数据。</p>
@@ -76,6 +78,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>钛媒体 2026-12-14 <a href="https://www.tmtpost.com/8239782.html" target="_blank" rel="noopener noreferrer">从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -89,10 +92,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

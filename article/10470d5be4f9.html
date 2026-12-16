@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="“字节跳动审核资料”是由前内部员工泄露、经中国数字时代整理并收入【中国数字空间】的内容审查文件。">
 <title>【真理部指令】【敏感词库】字节跳动审核资料：5241个敏感词与112条审核规则</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【真理部指令】【敏感词库】字节跳动审核资料：5241个敏感词与112条审核规则</h1>
-<div class="meta">2026-08-25 · 中国数字时代·真理部指令 · 单源未证实</div>
+<p class="meta">2026-08-25 · 中国数字时代·真理部指令 · 单源未证实</p>
 <p>“字节跳动审核资料”是由前内部员工泄露、经中国数字时代整理并收入【中国数字空间】的内容审查文件。</p>
 <p>字节跳动有限公司，简称字节跳动，旗下拥有抖音、tiktok、西瓜视频、今日头条、火山视频、豆包等核心产品。</p>
 <p>这批流出资料揭示了其内部审核机制（2020年左右）：上级的监管要求被层层细化、下放，最终转化为供一线审核员日常操作的详细词库与执行手册。</p>
@@ -66,6 +68,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>本次公开的《国内直播内容审核图片流操作（统一版）》仅为这个审查知识库的其中一份。与其并行的还有针对头条系、国际化业务（TikTok）、质检标注等业务的文档，构成了完整的后台审查体系。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·真理部指令 2026-08-25 <a href="https://chinadigitaltimes.net/chinese/730910.html" target="_blank" rel="noopener noreferrer">【真理部指令】【敏感词库】字节跳动审核资料：5241个敏感词与112条审核规则</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -79,10 +82,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

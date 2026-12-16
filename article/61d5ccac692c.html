@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月14日 16:37 来源： 第1眼TV-华龙网">
 <title>积极应对低温雨雪冰冻天气 农技专家支招水产、兔禽、蔬菜管护</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>积极应对低温雨雪冰冻天气 农技专家支招水产、兔禽、蔬菜管护</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月14日 16:37 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（首席记者 冯珊）市气象台预计，受北方冷空气和西南暖湿气流共同影响，12月14日至15日，重庆市有低温雨雪冰冻天气。最强降雪时段为12月14日夜间到15日夜间，中东部海拔600米以上地区有雨夹雪或小到中雪，局部大到暴雪。气象专家提醒，本次降温降雨时间相对较长，需加强低温雨天冰冻防范。</p>
 <p>为应对近期极端天气与后续寒潮天气带来的不良影响，科学指导养殖主体做好防灾减灾工作，减少经济损失，结合重庆地区气候特点及渔业生产实际，重庆市水产技术推广总站（国家大宗淡水鱼产业技术体系重庆大宗试验站、重庆市生态渔产业技术体系）发布了《应对低温寒潮天气水产养殖技术操作指南》。</p>
@@ -52,6 +54,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>况觅提醒，露地菠菜、青菜等一旦遇冰冻天气极易受冻，应抓紧时机抢收。包心菜、大白菜等可以收获的，应赶在严重冰冻天气之前抢收，避免受冻，减少损害、增加效益。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1582078298382995456.html" target="_blank" rel="noopener noreferrer">积极应对低温雨雪冰冻天气 农技专家支招水产、兔禽、蔬菜管护</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -65,10 +68,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="文 | 王焕熔 编辑 | 张月 出品 | 腾讯新闻 谷雨工作室">
 <title>谷雨实验室｜香港大火一周年：回不去的家</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>谷雨实验室｜香港大火一周年：回不去的家</h1>
-<div class="meta">2026-12-02 · 中国数字时代·404文库、自由档案馆 · 两源报道</div>
+<p class="meta">2026-12-02 · 中国数字时代·404文库、自由档案馆 · 两源报道</p>
 <p>文 | 王焕熔 编辑 | 张月 出品 | 腾讯新闻 谷雨工作室</p>
 <p>“处境相当彷徨，令人无所适从”</p>
 <p>11 月11日下午，我从香港大埔墟站出站，步行几百米后，远远看到宏福苑几栋被烧黑的建筑伫立在道路对面。湛蓝的天空下，斑驳的焦黑痕迹如同打上补丁一般，格外显眼。这些楼宇均高31层，无论是路过天桥的行人，还是搭乘巴士的老人，从附近任何一个方向望去，都很难忽视它们。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>有参加活动的朋友向陈慕宁分享，“我已经很久没有放下丧亲者这个身份了，这一年来就觉得很难过，这次我终于可以有一个时间，把注意力转移，暂时不去想这份哀伤。”陈慕宁强调，“这种感受很重要，是可以让她喘过气来，有力量再走下去的。”</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>自由档案馆 2026-12-02 <a href="https://iwantrun.com/archive/18285.html" target="_blank" rel="noopener noreferrer">谷雨实验室｜香港大火一周年：回不去的家</a></li><li>中国数字时代·404文库 2026-11-28 <a href="https://chinadigitaltimes.net/chinese/734375.html" target="_blank" rel="noopener noreferrer">【404文库】谷雨实验室｜香港大火一周年：回不去的家</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

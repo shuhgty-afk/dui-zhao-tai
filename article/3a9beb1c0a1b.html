@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="狂热的十年文革，有数百万中国人非正常死亡，高斌是其中默默无闻的一个。他是英国文学教授，不合时宜的知识分子，在1957年的文学讲义中还在谈论“自由”。1966年“红八月”，他是陕西师范大学自杀的第一个老师。时隔60年，本文作者，因一本在旧书网上购得的油印讲义，开始了对高斌生命的寻访">
 <title>寻找高斌：一位文学教授在“红八月”决意去死</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>寻找高斌：一位文学教授在“红八月”决意去死</h1>
-<div class="meta">2026-10-15 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-10-15 · 中国民间档案馆 · 单源未证实</p>
 <p>狂热的十年文革，有数百万中国人非正常死亡，高斌是其中默默无闻的一个。他是英国文学教授，不合时宜的知识分子，在1957年的文学讲义中还在谈论“自由”。1966年“红八月”，他是陕西师范大学自杀的第一个老师。时隔60年，本文作者，因一本在旧书网上购得的油印讲义，开始了对高斌生命的寻访之旅，并独家供稿给民间档案馆。这不仅是一个知识分子被戕害和摧残的故事，也是在2026年的中国，一个青年打破禁忌，去寻找历史真相的故事。</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>1966年8月23日，高斌——陕西师范大学中文系副教授，用一根绳子，把自己吊死在西安南郊的烈士陵园内。那时候，“革命”的暴风骤雨攻占了一切，一个人的死亡悄无声息——时至今日，因为中国对文革的禁忌症，这样一个知识分子的死亡，依然不为人知。</p>
@@ -136,6 +138,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>Another student, Liu Chengzhang, recalled shelves crammed with yellowing books, many traditionally thread-bound. Gao was always bent over student essays, in a space so cramped that it barely accommodated his red ink and exercise books. Whenever young teaching assistants visited, he immediately stopped working, turned sideways, and talked with them. He looked forlorn and lonely, like a man reduced to the status of a pariah.</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-10-15 <a href="https://chinaunofficialarchives.substack.com/p/98b" target="_blank" rel="noopener noreferrer">寻找高斌：一位文学教授在“红八月”决意去死</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -149,10 +152,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

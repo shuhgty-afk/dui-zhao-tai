@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中新网海口12月14日电 (记者 张茜翼)政策能否像快递一样精准投递到企业？在海南，企业找政策“大海捞针”的烦恼，正被数字化系统逐步化解。14日，“畅营自贸港 惠企在一线”安商惠企之人工智能专场新闻发布会在海口举行，海南省营商环境建设厅企业促进处处长任倩介绍了海南安商惠企的“组合">
 <title>从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”</h1>
-<div class="meta">2026-12-14 · 中新网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 中新网 · 单源未证实</p>
 <p>中新网海口12月14日电 (记者 张茜翼)政策能否像快递一样精准投递到企业？在海南，企业找政策“大海捞针”的烦恼，正被数字化系统逐步化解。14日，“畅营自贸港 惠企在一线”安商惠企之人工智能专场新闻发布会在海口举行，海南省营商环境建设厅企业促进处处长任倩介绍了海南安商惠企的“组合拳”。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中新网 2026-12-14 <a href="https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml" target="_blank" rel="noopener noreferrer">从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

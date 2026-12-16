@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月12日 15:37 来源： 第1眼TV-华龙网">
 <title>30个项目同台竞技、最高补助3万元 綦江第八届创业创新大赛决赛即将打响</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>30个项目同台竞技、最高补助3万元 綦江第八届创业创新大赛决赛即将打响</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月12日 15:37 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 姜念月）近日，綦江区人力资源和社会保障局介绍，綦江区第八届“渝创渝新创享綦江”创业创新大赛决赛将于12月15日举行。历经初选、复赛层层选拔，30个优质创业项目从45个复赛项目中脱颖而出，即将展开巅峰对决。‌‌</p>
 <p>本届大赛以“星火綦才创享未来”为主题，由区人力社保局、区退役军人事务局联合主办。綦江已连续举办八届创业创新大赛，赛事已成为当地推动创业带动就业、服务产业发展的重要平台。‌</p>
@@ -43,6 +45,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>以赛促创、以赛促业、以赛促融。12月15日，30个怀揣梦想的项目将在綦江展开最终角逐，让创业的种子在这片热土上落地生根。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581334817588121600.html" target="_blank" rel="noopener noreferrer">30个项目同台竞技、最高补助3万元 綦江第八届创业创新大赛决赛即将打响</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -56,10 +59,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

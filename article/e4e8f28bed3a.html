@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月13日 11:38 来源： 第1眼TV-华龙网">
 <title>加强行业协会商会队伍建设 重庆这场知识技能竞赛看点十足</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>加强行业协会商会队伍建设 重庆这场知识技能竞赛看点十足</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月13日 11:38 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 李舒）12月12日，首届重庆市行业协会商会秘书处知识技能竞赛决赛顺利举行。本次比赛坚持以赛促学、以赛促练、以赛促建、以赛促干，决赛吸引全市200余家行业协会商会专职人员，各区县党委社会工作部以及市级行业（综合）党委有关负责同志共300余人现场观赛。</p>
 <p>决赛现场设置综合竞答、项目展演两大特色环节。其中，综合竞答环节，十支队伍沉着冷静、从容应战，在必答题和抢答题中争分夺秒、配合默契，展现了队伍的理论功底、临场反应与团队合作精神。</p>
@@ -45,6 +47,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>据了解，行业协会商会是政府、市场、社会间的桥梁纽带。重庆市委社会工作部成立以来，全力推进行业协会商会党的建设和改革发展工作，加强行业协会商会队伍建设，探索开展秘书处专业化职业化改革，引导行业协会商会更好服务全市发展大局。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1581644534938931200.html" target="_blank" rel="noopener noreferrer">加强行业协会商会队伍建设 重庆这场知识技能竞赛看点十足</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -58,10 +61,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

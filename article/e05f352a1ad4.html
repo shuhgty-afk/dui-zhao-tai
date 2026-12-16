@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2027年全球经济面临的尾部风险已触及数十年来罕见的高度。">
 <title>2027年，十大潜在“黑天鹅”</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>2027年，十大潜在“黑天鹅”</h1>
-<div class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华尔街见闻 · 单源未证实</p>
 <p>2027年全球经济面临的尾部风险已触及数十年来罕见的高度。</p>
 <p>从AI投资泡沫可能的全面崩溃，到美欧主权债务市场的潜在动荡，再到网络黑客攻击威胁关键基础设施，媒体机构的情景分析均指向同一判断：任何单一尾部风险的失控，都可能在全球范围引发连锁反应。</p>
 <p>在上述风险中，AI泡沫破裂的潜在冲击尤为受到关注。据彭博经济学测算， 若AI投资崩溃演变为类似2008年全球金融危机的信贷紧缩，全球GDP增速可能被削减近3个百分点，使全球经济实际陷入衰退。</p>
@@ -85,6 +87,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>&quot;我们面临的是前所未有的风险，但我们的风险模型仍建立在历史收益的基础之上——这套模型并非为此而设计。&quot;</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华尔街见闻 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+2027%E5%B9%B4%EF%BC%8C%E5%8D%81%E5%A4%A7%E6%BD%9C%E5%9C%A8%E2%80%9C%E9%BB%91%E5%A4%A9%E9%B9%85%E2%80%9D" target="_blank" rel="noopener noreferrer">2027年，十大潜在“黑天鹅”</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -98,10 +101,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

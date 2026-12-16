@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="有一位学生则说，他因为携带违规电器被取消保研名额，而刚好室友就顺延到了这个名额，于是，他问，要不要举报这位室友体育期末考试体测找人代考……甚至，还创造了一个新词汇：“舍敌”......">
 <title>【404文库】“你找了代课，我举报你，你之前逃过课，我记录下来，以后好举报你”（外二篇）</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】“你找了代课，我举报你，你之前逃过课，我记录下来，以后好举报你”（外二篇）</h1>
-<div class="meta">2026-10-06 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-10-06 · 中国数字时代·404文库 · 单源未证实</p>
 <p>有一位学生则说，他因为携带违规电器被取消保研名额，而刚好室友就顺延到了这个名额，于是，他问，要不要举报这位室友体育期末考试体测找人代考……甚至，还创造了一个新词汇：“舍敌”......</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-10-06 <a href="https://chinadigitaltimes.net/chinese/732511.html" target="_blank" rel="noopener noreferrer">【404文库】“你找了代课，我举报你，你之前逃过课，我记录下来，以后好举报你”（外二篇）</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="王飞和刘素敏夫妇，是河南新蔡县诸多普通的猪场老板之一。猪是王飞先要养的，养猪是为了赚钱，赚钱是为了改变贫穷的命运。从1995年开始，两人如此一养28年。直到第28年的某一天，他们被告知涉嫌骗取100万元国家补贴，警方以诈骗罪将两人带走。">
 <title>【404文库】正面连接｜猪无所依</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】正面连接｜猪无所依</h1>
-<div class="meta">2026-12-01 · 中国数字时代·404文库 · 单源未证实</div>
+<p class="meta">2026-12-01 · 中国数字时代·404文库 · 单源未证实</p>
 <p>王飞和刘素敏夫妇，是河南新蔡县诸多普通的猪场老板之一。猪是王飞先要养的，养猪是为了赚钱，赚钱是为了改变贫穷的命运。从1995年开始，两人如此一养28年。直到第28年的某一天，他们被告知涉嫌骗取100万元国家补贴，警方以诈骗罪将两人带走。</p>
 <p>从接受审讯到刑事拘留，只花了不到24小时。第二天，两人就被关进不同看守所。227天后，刘素敏先被放出来。此后又过了258天，2024年5月16日，王飞也被放出来。随后，县城检察院决定不再起诉王飞，因为“事实不清，证据不足”。</p>
 <p>因为这段“事实不清、证据不足”的羁押，两人获得约41万元国家赔偿。但28年奋斗的猪场已经空无一物。这期间，他们经营的两个猪场里，共计三千一百多头猪，经历了饥饿、疾病，最后死亡。</p>
@@ -102,6 +104,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>“看不见了。看不见了，不知道哪个是我。”</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代·404文库 2026-12-01 <a href="https://chinadigitaltimes.net/chinese/734494.html" target="_blank" rel="noopener noreferrer">【404文库】正面连接｜猪无所依</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -115,10 +118,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，指引中国经济航船始终沿着正确方向稳步前进。">
 <title>中央财办有关负责同志详解2026年中央经济工作会议精神</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>中央财办有关负责同志详解2026年中央经济工作会议精神</h1>
-<div class="meta">2026-12-14 · 人民网、北京日报、四川在线 · 多源一致报道</div>
+<p class="meta">2026-12-14 · 人民网、北京日报、四川在线 · 多源一致报道</p>
 <p>中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，指引中国经济航船始终沿着正确方向稳步前进。</p>
 <p>当前经济形势怎么看？明年经济工作如何推进？聚焦舆论热点关切，中央财办有关负责同志会后第一时间接受中央主要媒体采访，通过十问十答深入解读中央经济工作会议精神。</p>
 <p>一问：“十五五”开局之年中国经济运行总体态势如何？</p>
@@ -132,6 +134,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>我们相信，只要把问题一个一个解决好，把政策一项一项落实到位，明年经济工作就一定能在攻坚克难中打开新的局面。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fb234e4b0e42f8f04224c" target="_blank" rel="noopener noreferrer">中央财办有关负责同志详解2026年中央经济工作会议精神</a></li><li>人民网 2026-12-14 <a href="http://politics.people.com.cn/n1/2026/1214/c1001-40851223.html" target="_blank" rel="noopener noreferrer">李干杰受中共中央委托向党外人士通报中央经济工作会议精神</a></li><li>人民网 2026-12-14 <a href="http://politics.people.com.cn/n1/2026/1214/c461001-40851177.html" target="_blank" rel="noopener noreferrer">中央财办有关负责同志详解2026年中央经济工作会议精神</a></li><li>四川在线 2026-12-11 <a href="https://sichuan.scol.com.cn/gcdt/202612/83372948.html" target="_blank" rel="noopener noreferrer">省委常委会召开会议传达学习中央经济工作会议精神：扛牢经济大省挑大梁重任，坚定信心做好明年经济工作</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -145,10 +148,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

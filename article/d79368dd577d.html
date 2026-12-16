@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="北京日报客户端记者从北京市公园管理中心获悉， 2027年北京市公园游览年票将于12月15日正式启动发售， 发售工作继续采用线上线下相结合的方式，充分满足不同购票习惯的市民需求。其中， 线下集中发售将持续至2027年1月15日，市民可前往各公园指定售票窗口或合作网点办理；线上发售通">
 <title>2027年北京公园年票明日起发售，200元可逛京津冀158家景区</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>2027年北京公园年票明日起发售，200元可逛京津冀158家景区</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>北京日报客户端记者从北京市公园管理中心获悉， 2027年北京市公园游览年票将于12月15日正式启动发售， 发售工作继续采用线上线下相结合的方式，充分满足不同购票习惯的市民需求。其中， 线下集中发售将持续至2027年1月15日，市民可前往各公园指定售票窗口或合作网点办理；线上发售通道则开放至2027年10月20日，购票时间更加充裕灵活。</p>
 <p>两大票种覆盖16家重点公园及京津冀140余家名胜景区</p>
 <p>2027年北京市公园游览年票继续推出两个票种，满足不同群体的游园需求。</p>
@@ -51,6 +53,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>咨询请拨打公园年票专线：010-96066。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1fd346e4b039a8e2f4cc7b" target="_blank" rel="noopener noreferrer">2027年北京公园年票明日起发售，200元可逛京津冀158家景区</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -64,10 +67,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

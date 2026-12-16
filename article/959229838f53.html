@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="主题归类： 告洋状 、 冤假错案 、 电诈 CDS收藏： 时间馆 版权说明： 该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。 详细版权说明 。 《404档案馆》 讲述中国审查与反审查的故事，同时以文字、音频和视频的形式发布。播客节目可在 Apple ">
 <title>【404文库】“为什么有些投诉，国内解决很慢，海外反而反应很快”（外二篇）</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>【404文库】“为什么有些投诉，国内解决很慢，海外反而反应很快”（外二篇）</h1>
-<div class="meta">2026-12-13 · 中国数字时代 · 单源未证实</div>
+<p class="meta">2026-12-13 · 中国数字时代 · 单源未证实</p>
 <p>主题归类： 告洋状 、 冤假错案 、 电诈 CDS收藏： 时间馆 版权说明： 该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。 详细版权说明 。 《404档案馆》 讲述中国审查与反审查的故事，同时以文字、音频和视频的形式发布。播客节目可在 Apple Podcasts, Google Podcasts, Spotify 或泛用型播客客户端搜索“ 404档案馆 ”进行收听，视频节目可在Youtube“ 中国数字时代· 404档案馆 ”频道收看。</p>
 <p>* 播客、视频中含中国数字时代AI制作内容</p>
 <p>欢迎来到404档案馆，在这里，我们一起穿越 中国数字高墙 。</p>
@@ -111,6 +113,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>欢迎读者访问 CDT播客 和 CDT视频 收听/观看更多相关内容。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-12-13 <a href="https://chinadigitaltimes.net/chinese/734942.html" target="_blank" rel="noopener noreferrer">【404文库】“为什么有些投诉，国内解决很慢，海外反而反应很快”（外二篇）</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -124,10 +127,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

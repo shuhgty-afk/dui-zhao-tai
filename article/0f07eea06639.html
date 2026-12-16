@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="2026年12月11日 16:41 来源： 第1眼TV-华龙网">
 <title>Hi重庆项目整体建设进度超90% 多个首店品牌宣布入驻</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>Hi重庆项目整体建设进度超90% 多个首店品牌宣布入驻</h1>
-<div class="meta">2026-12-14 · 华龙网 · 单源未证实</div>
+<p class="meta">2026-12-14 · 华龙网 · 单源未证实</p>
 <p>2026年12月11日 16:41 来源： 第1眼TV-华龙网</p>
 <p>第1眼TV-华龙网讯（记者 董进）12月10日，记者获悉，位于重庆市两江新区的Hi重庆超级文旅MALL项目（以下简称Hi重庆项目）建设已进入最后冲刺阶段，整体建设进度超90％，室内乐园、主题街区、游乐设备及配套工程陆续进入收尾和深化阶段。</p>
 <p>该项目由重庆保税港区集团与复星旅游文化集团联合打造，总建筑面积约50万平方米，定位“城市中心文化旅游目的地”，融合文化体验、沉浸娱乐、特色餐饮、主题零售、演艺互动、亲子休闲等多元业态。</p>
@@ -45,6 +47,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>据了解，作为两江新区推动文旅消费提质升级的重点项目，Hi重庆项目建成后，将与周边商圈和文旅资源形成联动，构建起集文化体验、休闲度假、消费娱乐于一体的文旅消费新场景。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>华龙网 2026-12-14 <a href="https://www.cqnews.net/web/content_1580988454233047040.html" target="_blank" rel="noopener noreferrer">Hi重庆项目整体建设进度超90% 多个首店品牌宣布入驻</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -58,10 +61,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="重读20世纪80年代，二十年后">
 <title>二十年后重读《八十年代访谈录》：那场漫长的潜伏与爆发</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>二十年后重读《八十年代访谈录》：那场漫长的潜伏与爆发</h1>
-<div class="meta">2026-09-10 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-09-10 · 中国民间档案馆 · 单源未证实</p>
 <p>重读20世纪80年代，二十年后</p>
 <p>查的这本书于2006年由北京的生活·读书·新知三联书店出版。由于中国的审查制度，访谈的部分内容在出版前被删减。最年轻的受访者、电影导演刘奋斗因删减过多而拒绝发表对其的访谈。因此，原计划的十二篇访谈中只有十一篇得以发表。香港牛津大学出版社后来出版了完整的繁体中文版，其中收录了对刘奋斗的访谈。</p>
 <p>在简体中文版序言中，查写道：“1980年代是中国当代史上一个短暂而脆弱，却特色鲜明、令人心潮澎湃的浪漫年代。……过去十余年里，中国人的经济生活正经历令人目眩的飞速变化。人们应付‘现在’已疲于奔命，又能有多少精力去认真梳理‘过去’呢？”</p>
@@ -55,6 +57,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>相比之下，北岛离开中国标志着一种艰难命运的开始：流亡。北岛后来在海外写了一系列诗歌和散文，其中许多记录了他多年在欧洲和北美漂泊的经历。在访谈中，他谈到这种漂泊带来的益处。曾经简单的东方与西方二元对立开始失效，取而代之的是一种更复杂的视角，并由此产生对任何权力和话语体系的必要警惕。在这个意义上，他既不认同民族国家，也不认同国际化的种种混乱含义，甚至拒绝被称为一位国际化的中国诗人。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-09-10 <a href="https://chinaunofficialarchives.substack.com/p/086" target="_blank" rel="noopener noreferrer">二十年后重读《八十年代访谈录》：那场漫长的潜伏与爆发</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -68,10 +71,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

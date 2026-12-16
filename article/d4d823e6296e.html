@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="（维权网信息中心报道）2026年11月28日，本网获悉：今天是获刑12年的著名人权捍卫者黄琦先生入狱10周年。 黄琦因从事人权事业多次被捕入狱，三次被判刑，2003年因为弱势群体维权，呼吁保护人权，被判刑5年；2009年因曝光豆腐渣工程致死学生，被判刑3年。2016年11月28日">
 <title>获刑12年的著名人权捍卫者的黄琦入狱10周年</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>获刑12年的著名人权捍卫者的黄琦入狱10周年</h1>
-<div class="meta">2026-11-28 · 维权网 · 单源未证实</div>
+<p class="meta">2026-11-28 · 维权网 · 单源未证实</p>
 <p>（维权网信息中心报道）2026年11月28日，本网获悉：今天是获刑12年的著名人权捍卫者黄琦先生入狱10周年。 黄琦因从事人权事业多次被捕入狱，三次被判刑，2003年因为弱势群体维权，呼吁保护人权，被判刑5年；2009年因曝光豆腐渣工程致死学生，被判刑3年。2016年11月28日再遭抓捕，2019年被判刑12年，刑期累计达20年。其九十多岁的母亲蒲文清长期遭软禁，多次申请会见未果。黄琦有肾功能衰竭、冠心病、脑积水等多种严重疾病，保外就医申请屡遭拒绝；维权网多次敦促中国政府从人道主义出发，允许黄琦保外就医。 黄琦简历：1963年4月7日出生，四川省内江市人 “六四天网”网站创办人、中国天网人权事务中心负责人，人权捍卫者，中国在押良心犯</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>维权网 2026-11-28 <a href="https://www.blogger.com/feeds/751033951089627103/posts/default/6464309493501052142" target="_blank" rel="noopener noreferrer">获刑12年的著名人权捍卫者的黄琦入狱10周年</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。">
 <title>从“资产阶级宠物”到“境外势力”：动物保护与中国政治</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>从“资产阶级宠物”到“境外势力”：动物保护与中国政治</h1>
-<div class="meta">2026-10-01 · 中国民间档案馆 · 单源未证实</div>
+<p class="meta">2026-10-01 · 中国民间档案馆 · 单源未证实</p>
 <p>中国民间档案馆依靠读者的支持。我们的简报供大家免费浏览。若想进一步支持我们的工作，请考虑成为免费或付费会员。</p>
 <p>2026年夏天，中国罕见地发生了两起关于动物保护的群体抗议事件。先是在重庆，数百人聚集在虐猫者的楼下抗议，最终警察介入清场，数十人被警察带走。接着是流浪狗“旺旺”被四名男童施虐的视频，以及警方的处理态度，引发巨大民愤，从国内到国外、从线上到线下，出现遍地开花的纪念流浪狗“旺旺”、呼吁中国政府尽快推进《反虐待动物法》立法的抗议行动。</p>
 <p>这两起抗议事件，指向的都是官方对虐待动物行为暧昧不明的态度。有趣的是，随着公民们为动物保护而聚集在一起，抗议行为很快就被官方贴上了“境外势力”的标签。</p>
@@ -121,6 +123,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>[The views expressed by the author of this article do not necessarily reflect the position of the China Unofficial Archives.]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>中国民间档案馆 2026-10-01 <a href="https://chinaunofficialarchives.substack.com/p/8b3" target="_blank" rel="noopener noreferrer">从“资产阶级宠物”到“境外势力”：动物保护与中国政治</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -134,10 +137,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

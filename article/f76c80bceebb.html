@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="本文原载于《新周刊》总第718期《中国式离婚2026》，来自微信公众号： 新周刊 ，嘉宾：计迎春，作者：钱雨朦，编辑：桃子酱，题图来自：AI生成">
 <title>年轻人越来越不敢结婚，却越来越离不开家庭</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>年轻人越来越不敢结婚，却越来越离不开家庭</h1>
-<div class="meta">2026-12-14 · 虎嗅 · 单源未证实</div>
+<p class="meta">2026-12-14 · 虎嗅 · 单源未证实</p>
 <p>本文原载于《新周刊》总第718期《中国式离婚2026》，来自微信公众号： 新周刊 ，嘉宾：计迎春，作者：钱雨朦，编辑：桃子酱，题图来自：AI生成</p>
 <p>中国年轻人与原生家庭的关系，往往比或独立或依赖的二元选择更复杂。</p>
 <p>最近，上海房价回落、楼市政策调整，我开始考虑买个二手房。但独立生活多年的我，仍然需要父母的经济支持。预算、地段、贷款⋯⋯我们有了比过往10年都频繁的互动，分歧也在所难免。</p>
@@ -72,6 +74,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>点击下方【 虎嗅AI100 小程序】，获取 AI 行业最新变化 。看完记得【添加到我的小程序】中哦~</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>虎嗅 2026-12-14 <a href="http://weixin.sogou.com/weixin?type=2&amp;query=%E8%99%8E%E5%97%85%E7%BD%91+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%B8%8D%E6%95%A2%E7%BB%93%E5%A9%9A%EF%BC%8C%E5%8D%B4%E8%B6%8A%E6%9D%A5%E8%B6%8A%E7%A6%BB%E4%B8%8D%E5%BC%80%E5%AE%B6%E5%BA%AD" target="_blank" rel="noopener noreferrer">年轻人越来越不敢结婚，却越来越离不开家庭</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -85,10 +88,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="编者按 ：经济不是报表上的抽象数据，而是直接影响着每个人的衣食住行。对于中国经济，你是不是有很多关切、很多问题？“经济热点·你问我答”评论专栏，将围绕大家关心的话题，作出客观理性、深入浅出的阐释。敬请关注，也请在评论区留下你的声音。">
 <title>• 该省省该花花，消费正在发生怎样的变化？</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,15 +26,16 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>• 该省省该花花，消费正在发生怎样的变化？</h1>
-<div class="meta">2026-12-14 · 北京日报 · 单源未证实</div>
+<p class="meta">2026-12-14 · 北京日报 · 单源未证实</p>
 <p>编者按 ：经济不是报表上的抽象数据，而是直接影响着每个人的衣食住行。对于中国经济，你是不是有很多关切、很多问题？“经济热点·你问我答”评论专栏，将围绕大家关心的话题，作出客观理性、深入浅出的阐释。敬请关注，也请在评论区留下你的声音。</p>
 <p>网友说： 大家都在津津乐道“薅羊毛”、凑优惠，可为何演唱会还是一票难求，假日景区还是“人从众”？这究竟是在省钱，还是花钱？</p>
 <p>就此问题，评论员对话对外经济贸易大学国际发展合作学院黄宇轩、潘高畅。</p>
@@ -62,6 +64,7 @@ main p{margin:0 0 .9em;word-break:break-word}
 <p>回到开头的问题，你没抢到的那张票，其实对应着还没被满足的内需潜力。等到想看的演出多排几场，平日也能抽出空来出趟门，花钱时心里又踏实，心底的遗憾与期盼，都会变成实实在在的经济增长。</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>北京日报 2026-12-14 <a href="https://pc.bjd.com.cn/detail?id=s6b1f4459e4b0e42f8f041b2d" target="_blank" rel="noopener noreferrer">• 该省省该花花，消费正在发生怎样的变化？</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -75,10 +78,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>

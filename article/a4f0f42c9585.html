@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="人权在中国（HRIC）10 月 28 日发布的周报汇编了过去一周多项涉华人权动态：江西萍乡一家庭教会 10 月 18 日遭突袭、至少 20 人被拘；土地维权者陈建芳出狱三年仍被软禁；中共中央五中全会 10 月 26 至 29 日召开；保护卫士（Safeguard Defender">
 <title>人权在中国周报：萍乡教会突袭、陈建芳出狱三年仍被软禁、五中全会、黑监狱新书与香港记者查册新规</title>
 <style>
 :root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
@@ -25,18 +26,20 @@ main p{margin:0 0 .9em;word-break:break-word}
 </style>
 </head>
 <body>
-<header><div class="bar">
+<header><nav class="bar" aria-label="文章工具">
 <a href="../index.html">← 返回列表</a>
 <button id="fontDown" aria-label="字体调小">A-</button>
 <button id="fontUp" aria-label="字体调大">A+</button>
 <button id="readBtn">已看完</button>
-</div></header>
+</nav></header>
 <main>
+<article>
 <h1>人权在中国周报：萍乡教会突袭、陈建芳出狱三年仍被软禁、五中全会、黑监狱新书与香港记者查册新规</h1>
-<div class="meta">2026-10-28 · 明证中国 · 单源未证实</div>
+<p class="meta">2026-10-28 · 明证中国 · 单源未证实</p>
 <p>人权在中国（HRIC）10 月 28 日发布的周报汇编了过去一周多项涉华人权动态：江西萍乡一家庭教会 10 月 18 日遭突袭、至少 20 人被拘；土地维权者陈建芳出狱三年仍被软禁；中共中央五中全会 10 月 26 至 29 日召开；保护卫士（Safeguard Defenders）发布新书揭露“指定居所监视居住”的黑监狱体系；以及香港记者查册新规、跨境镇压与 AI 等条目。[1]</p>
 
 <div class="links"><div class="meta">原文链接：</div><ul><li>明证中国 2026-10-28 <a href="https://www.chinarightsrecord.org/article/hric-weekly-brief-2026-10-28" target="_blank" rel="noopener noreferrer">人权在中国周报：萍乡教会突袭、陈建芳出狱三年仍被软禁、五中全会、黑监狱新书与香港记者查册新规</a></li></ul></div>
+</article>
 </main>
 <script>
 "use strict";
@@ -50,10 +53,10 @@ document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont
 document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
 var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
 var rb=document.getElementById("readBtn");
-function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":""}
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
 paint();
 rb.onclick=function(){
- if(READ[RK])delete READ[RK];else READ[RK]=1;
+ READ[RK]=1;
  try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
  paint()};
 </script>
