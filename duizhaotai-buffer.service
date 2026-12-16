@@ -1,0 +1,6 @@
+[Unit]
+Description=Static list front100 buffer auto refill/sort/push (pure script)
+After=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/home/hatch/workspace/scripts/venv/bin/python /home/hatch/workspace/duizhaotai-static/auto_buffer.py

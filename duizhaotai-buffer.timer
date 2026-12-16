@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily 06:30 Asia/Shanghai maintain front100 buffer
+[Timer]
+OnCalendar=*-*-* 06:30:00 Asia/Shanghai
+Persistent=true
+[Install]
+WantedBy=timers.target
