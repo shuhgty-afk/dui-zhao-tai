@@ -79,7 +79,9 @@ function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.classNam
 paint();
 rb.onclick=function(){
  READ[RK]=1;
- try{localStorage.setItem("dzt-read",JSON.stringify(READ))}catch(e){}
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ));
+ var q=JSON.parse(localStorage.getItem("dzt-read-sync-queue")||"[]");
+ q.push({rk:RK,at:Date.now()});localStorage.setItem("dzt-read-sync-queue",JSON.stringify(q))}catch(e){}
  paint();
  location.href="../index.html"};
 var topBtn=document.getElementById("topBtn");
